@@ -1,7 +1,7 @@
 {
   "malware_id": "unknown_rat",
   "family": "Unknown RAT",
-  "generated": "2026-11-21T20:12:15.355309+00:00",
+  "generated": "2026-11-28T21:12:50.304447+00:00",
   "recent_window_ioc_count": 68,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat",
   "description": null,
@@ -10,27 +10,22 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-08-25",
-      "latest": "2026-11-21"
+      "earliest": "2026-09-04",
+      "latest": "2026-11-28"
     },
     "ioc_type_breakdown": {
-      "domain": 179,
-      "ip:port": 141,
-      "url": 128,
-      "sha256_hash": 52
+      "domain": 172,
+      "ip:port": 158,
+      "url": 99,
+      "sha256_hash": 71
     },
     "confidence_distribution": {
-      "high": 465,
-      "medium": 35,
+      "high": 466,
+      "medium": 34,
       "low": 0
     },
     "activity_timeline": {
-      "2026-08-25": 4,
-      "2026-08-26": 18,
-      "2026-08-27": 32,
-      "2026-08-30": 2,
-      "2026-09-02": 9,
-      "2026-09-04": 10,
+      "2026-09-04": 7,
       "2026-09-05": 1,
       "2026-09-07": 4,
       "2026-09-08": 6,
@@ -93,32 +88,47 @@
       "2026-11-18": 4,
       "2026-11-19": 16,
       "2026-11-20": 14,
-      "2026-11-21": 5
+      "2026-11-21": 5,
+      "2026-11-22": 3,
+      "2026-11-23": 1,
+      "2026-11-24": 8,
+      "2026-11-25": 3,
+      "2026-11-26": 7,
+      "2026-11-27": 23,
+      "2026-11-28": 23
     },
     "top_ports": [
       {
         "port": "8041",
-        "count": 28
+        "count": 31
       },
       {
         "port": "443",
-        "count": 23
+        "count": 30
       },
       {
         "port": "80",
-        "count": 10
+        "count": 11
       },
       {
         "port": "8080",
-        "count": 9
+        "count": 10
       },
       {
         "port": "43592",
-        "count": 6
+        "count": 8
       },
       {
         "port": "8443",
-        "count": 4
+        "count": 5
+      },
+      {
+        "port": "47443",
+        "count": 5
+      },
+      {
+        "port": "4444",
+        "count": 3
       },
       {
         "port": "9000",
@@ -127,106 +137,98 @@
       {
         "port": "15152",
         "count": 2
-      },
-      {
-        "port": "8151",
-        "count": 2
-      },
-      {
-        "port": "4444",
-        "count": 2
       }
     ],
     "sample_iocs": [
       {
-        "ioc": "bnaksm25rk.anondns.net",
+        "ioc": "146.185.241.45:8443",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-11-28 20:12:35 UTC"
+      },
+      {
+        "ioc": "146.185.241.45:443",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-11-28 20:12:35 UTC"
+      },
+      {
+        "ioc": "146.185.241.45:47443",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-11-28 20:12:34 UTC"
+      },
+      {
+        "ioc": "relfnru.com",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-11-21 07:59:51 UTC"
+        "first_seen": "2026-11-28 20:12:33 UTC"
       },
       {
-        "ioc": "79.110.49.63:8041",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-11-21 07:59:50 UTC"
-      },
-      {
-        "ioc": "23.94.82.9:8041",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-11-21 07:50:31 UTC"
-      },
-      {
-        "ioc": "add93044eaa6e3c2817cfdc53afc94812abd1bca1c99477211bc58ddd94443f3",
-        "type": "sha256_hash",
-        "confidence": 100,
-        "first_seen": "2026-11-21 07:46:42 UTC"
-      },
-      {
-        "ioc": "b4a6c2cb9da0d98129ea463b377028adfcc0fbd1f3ca9a3fef19e387b95aa177",
-        "type": "sha256_hash",
-        "confidence": 100,
-        "first_seen": "2026-11-21 07:46:41 UTC"
-      },
-      {
-        "ioc": "https://www.dropbox.com/scl/fi/5f9qmzjfv0h5e1rqteufy/31.zip?rlkey=0ksy687dpqhjblsocxo5xpdtw&st=qhgqyd1q&dl=1",
-        "type": "url",
-        "confidence": 90,
-        "first_seen": "2026-11-20 18:33:56 UTC"
-      },
-      {
-        "ioc": "https://85.202.161.17/ws/device",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-20 18:31:07 UTC"
-      },
-      {
-        "ioc": "https://193.24.123.243/ws/device",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-20 18:31:07 UTC"
-      },
-      {
-        "ioc": "https://45.147.28.43/ws/device",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-20 18:21:41 UTC"
-      },
-      {
-        "ioc": "http://172.232.34.164:8080/cloud/um5jxxgo.dll",
-        "type": "url",
-        "confidence": 50,
-        "first_seen": "2026-11-20 16:06:48 UTC"
-      },
-      {
-        "ioc": "http://172.232.34.164:8080/cloud/5bqet.dll",
-        "type": "url",
-        "confidence": 50,
-        "first_seen": "2026-11-20 16:06:47 UTC"
-      },
-      {
-        "ioc": "http://172.232.34.164:8080/cloud/agent.bin",
-        "type": "url",
-        "confidence": 50,
-        "first_seen": "2026-11-20 16:06:45 UTC"
-      },
-      {
-        "ioc": "172.232.34.164:8766",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-11-20 16:06:44 UTC"
-      },
-      {
-        "ioc": "2.27.160.45:48108",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-11-20 15:10:34 UTC"
-      },
-      {
-        "ioc": "duckroad.net",
+        "ioc": "ruvkffek.com",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-11-20 07:41:00 UTC"
+        "first_seen": "2026-11-28 20:12:33 UTC"
+      },
+      {
+        "ioc": "relay-85768.screenconnect.pro",
+        "type": "domain",
+        "confidence": 75,
+        "first_seen": "2026-11-28 14:01:11 UTC"
+      },
+      {
+        "ioc": "62.182.102.24:443",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-11-28 07:24:59 UTC"
+      },
+      {
+        "ioc": "104.156.154.8:47443",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-11-28 07:24:59 UTC"
+      },
+      {
+        "ioc": "104.156.154.8:443",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-11-28 07:24:59 UTC"
+      },
+      {
+        "ioc": "45.145.12.195:47443",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-11-28 07:24:58 UTC"
+      },
+      {
+        "ioc": "45.145.12.195:443",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-11-28 07:24:58 UTC"
+      },
+      {
+        "ioc": "62.182.102.24:47443",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-11-28 07:24:58 UTC"
+      },
+      {
+        "ioc": "193.47.43.39:443",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-11-28 07:24:56 UTC"
+      },
+      {
+        "ioc": "realdwda.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-11-28 07:24:55 UTC"
+      },
+      {
+        "ioc": "soedf.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-11-28 07:24:55 UTC"
       }
     ]
   }

@@ -1,8 +1,8 @@
 {
   "malware_id": "win.agent_tesla",
   "family": "Agent Tesla",
-  "generated": "2026-11-27T22:15:18.781377+00:00",
-  "recent_window_ioc_count": 73,
+  "generated": "2026-11-28T21:12:49.079768+00:00",
+  "recent_window_ioc_count": 72,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.agent_tesla",
   "description": "According to Palo Alto Networks Unit 42, Agent Tesla is a widely used .NET-based (C#) commercial keylogger and information stealer whose leaked builders have made it easily obtainable for many threat actors. It can log keystrokes, capture clipboard contents, take screenshots, and harvest credentials or other valuable data from browsers, email clients and local files, then exfiltrate this information via HTTP(S), SMTP, FTP or Telegram channels. Unit 42\u2019s analysis shows that OriginLogger is a direct evolution and variant of Agent Tesla, heavily reusing its code and configuration-handling techniques so that many Agent Tesla-focused detection rules still catch OriginLogger. This tight relationship positions Agent Tesla as the predecessor in a closely related family of .NET stealers, with OriginLogger continuing and expanding its functionality.",
   "alt_names": [
@@ -17,14 +17,14 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-07-14",
-      "latest": "2026-11-26"
+      "latest": "2026-11-28"
     },
     "ioc_type_breakdown": {
-      "sha256_hash": 162,
-      "md5_hash": 129,
-      "sha1_hash": 129,
+      "sha256_hash": 164,
+      "md5_hash": 128,
+      "sha1_hash": 127,
       "domain": 59,
-      "url": 18,
+      "url": 19,
       "ip:port": 3
     },
     "confidence_distribution": {
@@ -33,7 +33,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-07-14": 5,
+      "2026-07-14": 1,
       "2026-07-15": 1,
       "2026-07-20": 12,
       "2026-07-23": 15,
@@ -105,7 +105,8 @@
       "2026-11-21": 2,
       "2026-11-22": 2,
       "2026-11-23": 27,
-      "2026-11-26": 39
+      "2026-11-26": 39,
+      "2026-11-28": 4
     },
     "top_ports": [
       {
@@ -114,6 +115,30 @@
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "http://185.29.10.121/26/cleaning.hta",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-28 13:18:25 UTC"
+      },
+      {
+        "ioc": "638d09b0c44f5caeb4efad9188c195e343879be4909add8c356544b756ffcc27",
+        "type": "sha256_hash",
+        "confidence": 75,
+        "first_seen": "2026-11-28 07:23:11 UTC"
+      },
+      {
+        "ioc": "a694fb11cdb6e1c8a10caa0c2a78542478c4602b731c768e3af0579d799ba323",
+        "type": "sha256_hash",
+        "confidence": 75,
+        "first_seen": "2026-11-28 07:23:10 UTC"
+      },
+      {
+        "ioc": "64fe92d83db4cbcc914c6406d802a082bdd48a174a702e1bea1a3b0d5c295bbf",
+        "type": "sha256_hash",
+        "confidence": 75,
+        "first_seen": "2026-11-28 07:23:10 UTC"
+      },
       {
         "ioc": "0042775e84fd3186a718bf653fcd0136",
         "type": "md5_hash",
@@ -179,30 +204,6 @@
         "type": "sha1_hash",
         "confidence": 95,
         "first_seen": "2026-11-26 18:39:00 UTC"
-      },
-      {
-        "ioc": "74a5ddeb4ba368a82963256b59f255e04f2abb2b5a19d440c2326345c2a8e917",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-11-26 18:38:59 UTC"
-      },
-      {
-        "ioc": "118a877df503bf9c97951099ee292ab9",
-        "type": "md5_hash",
-        "confidence": 95,
-        "first_seen": "2026-11-26 18:38:58 UTC"
-      },
-      {
-        "ioc": "469515d5a69bed3f1ed8f206e3d00dd2d227c27f",
-        "type": "sha1_hash",
-        "confidence": 95,
-        "first_seen": "2026-11-26 18:38:57 UTC"
-      },
-      {
-        "ioc": "1d45eb945952cb08dd9f03320c05ddb4bd95425fb6341b1f4fc1593b31a87863",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-11-26 18:38:57 UTC"
       }
     ]
   }

@@ -1,8 +1,8 @@
 {
   "malware_id": "win.asyncrat",
   "family": "AsyncRAT",
-  "generated": "2026-11-27T22:15:08.870001+00:00",
-  "recent_window_ioc_count": 105,
+  "generated": "2026-11-28T21:12:41.141392+00:00",
+  "recent_window_ioc_count": 107,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.asyncrat",
   "description": "AsyncRAT is a Remote Access Tool (RAT) designed to remotely monitor and control other computers through a secure encrypted connection. It is an open source remote administration tool, however, it could also be used maliciously because it provides functionality such as keylogger, remote desktop control, and many other functions that may cause harm to the victim\u2019s computer. In addition, AsyncRAT can be delivered via various methods such as spear-phishing, malvertising, exploit kit and other techniques.",
   "alt_names": [],
@@ -10,25 +10,24 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-10-25",
-      "latest": "2026-11-27"
+      "earliest": "2026-10-26",
+      "latest": "2026-11-28"
     },
     "ioc_type_breakdown": {
-      "ip:port": 337,
-      "sha256_hash": 62,
-      "md5_hash": 35,
-      "sha1_hash": 35,
+      "ip:port": 340,
+      "sha256_hash": 61,
+      "md5_hash": 34,
+      "sha1_hash": 34,
       "domain": 30,
       "url": 1
     },
     "confidence_distribution": {
-      "high": 278,
-      "medium": 222,
+      "high": 280,
+      "medium": 220,
       "low": 0
     },
     "activity_timeline": {
-      "2026-10-25": 4,
-      "2026-10-26": 19,
+      "2026-10-26": 18,
       "2026-10-27": 10,
       "2026-10-28": 6,
       "2026-10-29": 11,
@@ -60,12 +59,13 @@
       "2026-11-24": 14,
       "2026-11-25": 12,
       "2026-11-26": 13,
-      "2026-11-27": 39
+      "2026-11-27": 39,
+      "2026-11-28": 5
     },
     "top_ports": [
       {
         "port": "6606",
-        "count": 26
+        "count": 25
       },
       {
         "port": "7707",
@@ -73,11 +73,15 @@
       },
       {
         "port": "8808",
-        "count": 20
+        "count": 21
       },
       {
         "port": "443",
-        "count": 11
+        "count": 12
+      },
+      {
+        "port": "8080",
+        "count": 5
       },
       {
         "port": "7777",
@@ -98,13 +102,39 @@
       {
         "port": "1931",
         "count": 4
-      },
-      {
-        "port": "9067",
-        "count": 4
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "a1e4c3ebe72e6530f0711de3da8f5a4278b055b6cdb894bf43d7930a4add18d6",
+        "type": "sha256_hash",
+        "confidence": 90,
+        "first_seen": "2026-11-28 20:11:56 UTC"
+      },
+      {
+        "ioc": "180.93.109.34:9999",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-11-28 19:43:49 UTC"
+      },
+      {
+        "ioc": "103.160.2.13:443",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-11-28 19:43:06 UTC"
+      },
+      {
+        "ioc": "103.160.2.13:8080",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-11-28 15:05:05 UTC"
+      },
+      {
+        "ioc": "156.228.4.157:8808",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-11-28 13:05:07 UTC"
+      },
       {
         "ioc": "107.175.246.31:50",
         "type": "ip:port",
@@ -164,36 +194,6 @@
         "type": "ip:port",
         "confidence": 50,
         "first_seen": "2026-11-27 05:17:07 UTC"
-      },
-      {
-        "ioc": "198.147.203.21:9992",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-11-27 05:17:06 UTC"
-      },
-      {
-        "ioc": "198.147.203.21:8989",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-11-27 05:17:06 UTC"
-      },
-      {
-        "ioc": "198.147.203.21:4442",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-11-27 05:17:06 UTC"
-      },
-      {
-        "ioc": "198.147.203.21:1330",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-11-27 05:17:05 UTC"
-      },
-      {
-        "ioc": "198.147.203.21:8816",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-11-27 05:17:05 UTC"
       }
     ]
   }

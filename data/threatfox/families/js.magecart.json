@@ -1,8 +1,8 @@
 {
   "malware_id": "js.magecart",
   "family": "magecart",
-  "generated": "2026-11-27T22:15:14.270357+00:00",
-  "recent_window_ioc_count": 92,
+  "generated": "2026-11-28T21:12:44.591968+00:00",
+  "recent_window_ioc_count": 93,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.magecart",
   "description": "Magecart is a malware framework intended to steal credit card information from compromised eCommerce websites. Used in criminal activities, it's a sophisticated implant built on top of relays, command and controls and anonymizers used to steal eCommerce customers' credit card information. The first stage is typically implemented in Javascript included into a compromised checkout page. It copies data from \"input fields\" and send them to a relay which collects credit cards coming from a subset of compromised eCommerces and forwards them to Command and Control servers.",
   "alt_names": [],
@@ -11,18 +11,18 @@
     "MageCart"
   ],
   "stats": {
-    "total_iocs": 236,
+    "total_iocs": 237,
     "date_range": {
       "earliest": "2021-01-11",
-      "latest": "2026-11-23"
+      "latest": "2026-11-28"
     },
     "ioc_type_breakdown": {
-      "domain": 211,
+      "domain": 212,
       "url": 21,
       "ip:port": 4
     },
     "confidence_distribution": {
-      "high": 189,
+      "high": 190,
       "medium": 47,
       "low": 0
     },
@@ -57,7 +57,8 @@
       "2026-11-04": 1,
       "2026-11-11": 1,
       "2026-11-14": 4,
-      "2026-11-23": 92
+      "2026-11-23": 92,
+      "2026-11-28": 1
     },
     "top_ports": [
       {
@@ -66,6 +67,12 @@
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "googleinput.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-11-28 07:22:56 UTC"
+      },
       {
         "ioc": "alverique.shop",
         "type": "domain",
@@ -146,12 +153,6 @@
       },
       {
         "ioc": "flavis.shop",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-11-23 12:52:10 UTC"
-      },
-      {
-        "ioc": "fi7ntm6uiyb5s.shop",
         "type": "domain",
         "confidence": 100,
         "first_seen": "2026-11-23 12:52:10 UTC"

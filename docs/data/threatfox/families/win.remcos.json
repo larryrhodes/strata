@@ -1,8 +1,8 @@
 {
   "malware_id": "win.remcos",
   "family": "Remcos",
-  "generated": "2026-11-12T21:00:50.759170+00:00",
-  "recent_window_ioc_count": 95,
+  "generated": "2026-11-28T21:12:47.956454+00:00",
+  "recent_window_ioc_count": 74,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos",
   "description": "Remcos (acronym of Remote Control & Surveillance Software) is a commercial Remote Access Tool to remotely control computers.\r\n\r\nRemcos is advertised as legitimate software which can be used for surveillance and penetration testing purposes, but has been used in numerous hacking campaigns.\r\nRemcos, once installed, opens a backdoor on the computer, granting full access to the remote user.\r\nRemcos is developed by the cybersecurity company BreakingSecurity.",
   "alt_names": [
@@ -18,29 +18,22 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-10-07",
-      "latest": "2026-11-12"
+      "earliest": "2026-10-14",
+      "latest": "2026-11-28"
     },
     "ioc_type_breakdown": {
-      "ip:port": 370,
-      "domain": 115,
-      "sha256_hash": 14,
-      "url": 1
+      "ip:port": 309,
+      "domain": 119,
+      "url": 36,
+      "sha256_hash": 36
     },
     "confidence_distribution": {
-      "high": 439,
-      "medium": 61,
+      "high": 436,
+      "medium": 64,
       "low": 0
     },
     "activity_timeline": {
-      "2026-10-07": 11,
-      "2026-10-08": 13,
-      "2026-10-09": 13,
-      "2026-10-10": 2,
-      "2026-10-11": 18,
-      "2026-10-12": 29,
-      "2026-10-13": 27,
-      "2026-10-14": 38,
+      "2026-10-14": 11,
       "2026-10-15": 34,
       "2026-10-16": 23,
       "2026-10-17": 11,
@@ -68,140 +61,154 @@
       "2026-11-09": 9,
       "2026-11-10": 18,
       "2026-11-11": 10,
-      "2026-11-12": 4
+      "2026-11-12": 4,
+      "2026-11-13": 3,
+      "2026-11-14": 3,
+      "2026-11-16": 11,
+      "2026-11-17": 7,
+      "2026-11-18": 9,
+      "2026-11-19": 15,
+      "2026-11-20": 16,
+      "2026-11-21": 2,
+      "2026-11-22": 2,
+      "2026-11-24": 11,
+      "2026-11-25": 18,
+      "2026-11-26": 4,
+      "2026-11-27": 1,
+      "2026-11-28": 38
     },
     "top_ports": [
       {
         "port": "2404",
-        "count": 108
+        "count": 105
       },
       {
         "port": "14641",
-        "count": 11
-      },
-      {
-        "port": "14645",
         "count": 9
       },
       {
-        "port": "14647",
-        "count": 9
-      },
-      {
-        "port": "3000",
-        "count": 9
-      },
-      {
-        "port": "14642",
-        "count": 8
-      },
-      {
-        "port": "2424",
+        "port": "443",
         "count": 8
       },
       {
         "port": "14643",
-        "count": 7
+        "count": 8
       },
       {
-        "port": "14649",
+        "port": "14647",
         "count": 7
       },
       {
         "port": "14646",
-        "count": 7
+        "count": 6
+      },
+      {
+        "port": "14648",
+        "count": 6
+      },
+      {
+        "port": "14642",
+        "count": 6
+      },
+      {
+        "port": "14645",
+        "count": 5
+      },
+      {
+        "port": "3000",
+        "count": 5
       }
     ],
     "sample_iocs": [
       {
-        "ioc": "45.141.148.75:23030",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-11-12 09:45:20 UTC"
+        "ioc": "https://pzc.za.com/php/marleee.exe",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-28 13:18:59 UTC"
       },
       {
-        "ioc": "kingremcos2026duckdns.com",
-        "type": "domain",
-        "confidence": 75,
-        "first_seen": "2026-11-12 09:35:08 UTC"
+        "ioc": "https://217.154.188.255/35/goodthingsarecomingfromthebestplacescomingforme.hta",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-28 13:18:56 UTC"
       },
       {
-        "ioc": "www.osamaphplogistices1.com",
-        "type": "domain",
-        "confidence": 75,
-        "first_seen": "2026-11-12 05:50:09 UTC"
+        "ioc": "https://sivrex.click/obi/Obi-64Bit-remcos_a.bin",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-28 13:18:52 UTC"
       },
       {
-        "ioc": "6008e63639c9d09724ea8df3fe28d67d216cdeee07a1be1e833884b55cc1eaba",
-        "type": "sha256_hash",
-        "confidence": 90,
-        "first_seen": "2026-11-12 00:58:25 UTC"
+        "ioc": "https://tmcksa.com/bebe/BEBELN.exe",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-28 13:18:49 UTC"
       },
       {
-        "ioc": "23.132.164.124:2404",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-11-11 14:55:37 UTC"
+        "ioc": "https://smarthomy.cl/svchost/64bitxxblessings.exe",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-28 13:18:44 UTC"
       },
       {
-        "ioc": "31.57.184.246:2404",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-11-11 14:54:16 UTC"
+        "ioc": "https://cdn.discordapp.com/attachments/1416559796815003772/1543776944942743574/kZIYzgXxmUyUPOG.exe?ex=6a9619d1&is=6a94c851&hm=470a6b16a3bcc6a3e7bef167ec71673e4ddec20a9bc48a36b55474510a582241&",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-28 13:18:39 UTC"
       },
       {
-        "ioc": "31.57.216.162:2404",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-11-11 14:25:18 UTC"
+        "ioc": "https://geoxsecurity.ro/images/xxwealthnow.exe",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-28 13:18:37 UTC"
       },
       {
-        "ioc": "141.98.10.201:24041",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-11-11 14:25:17 UTC"
+        "ioc": "https://zimzar.site/Info.exe",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-28 13:18:32 UTC"
       },
       {
-        "ioc": "196.251.102.160:7070",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-11-11 14:25:17 UTC"
+        "ioc": "http://198.12.126.186/23/updated.hta",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-28 13:18:29 UTC"
       },
       {
-        "ioc": "t0rm3ntor.kozow.com",
-        "type": "domain",
-        "confidence": 75,
-        "first_seen": "2026-11-11 14:25:15 UTC"
+        "ioc": "http://23.95.103.222/11/workonfixed.hta",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-28 13:18:22 UTC"
       },
       {
-        "ioc": "45.141.148.72:14560",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-11-11 14:18:02 UTC"
+        "ioc": "http://107.175.88.30/24/gui.hta",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-28 13:18:20 UTC"
       },
       {
-        "ioc": "196.251.102.172:1511",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-11-11 07:10:17 UTC"
+        "ioc": "http://172.245.209.249/18/Cleanest.hta",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-28 13:18:15 UTC"
       },
       {
-        "ioc": "102.220.162.170:2404",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-11-11 03:25:10 UTC"
+        "ioc": "https://graficaminascard.com.br/nxs/nxs64.exe",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-28 13:18:10 UTC"
       },
       {
-        "ioc": "31.57.216.22:2404",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-11-11 00:10:18 UTC"
+        "ioc": "https://vintageeventos.com.mx/CHAPO/CHAPO2.exe",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-28 13:17:54 UTC"
       },
       {
-        "ioc": "141.98.10.188:2409",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-11-10 17:33:49 UTC"
+        "ioc": "https://209.54.101.171/42/givemebest.hta",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-28 13:17:37 UTC"
       }
     ]
   }
