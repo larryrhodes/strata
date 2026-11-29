@@ -1,8 +1,8 @@
 {
   "malware_id": "osx.amos",
   "family": "AMOS",
-  "generated": "2026-11-14T18:48:33.222617+00:00",
-  "recent_window_ioc_count": 128,
+  "generated": "2026-11-29T21:26:04.609224+00:00",
+  "recent_window_ioc_count": 68,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos",
   "description": null,
   "alt_names": [
@@ -13,12 +13,13 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-11-06",
-      "latest": "2026-11-14"
+      "latest": "2026-11-29"
     },
     "ioc_type_breakdown": {
-      "sha256_hash": 474,
-      "url": 17,
-      "domain": 9
+      "sha256_hash": 438,
+      "url": 33,
+      "domain": 24,
+      "ip:port": 5
     },
     "confidence_distribution": {
       "high": 500,
@@ -26,106 +27,125 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-11-06": 148,
+      "2026-11-06": 44,
       "2026-11-07": 284,
       "2026-11-08": 33,
       "2026-11-09": 6,
       "2026-11-10": 6,
       "2026-11-11": 5,
       "2026-11-12": 11,
-      "2026-11-14": 7
+      "2026-11-14": 7,
+      "2026-11-15": 5,
+      "2026-11-16": 6,
+      "2026-11-17": 4,
+      "2026-11-18": 5,
+      "2026-11-20": 6,
+      "2026-11-21": 4,
+      "2026-11-22": 6,
+      "2026-11-23": 6,
+      "2026-11-28": 35,
+      "2026-11-29": 27
     },
-    "top_ports": [],
+    "top_ports": [
+      {
+        "port": "80",
+        "count": 4
+      },
+      {
+        "port": "1337",
+        "count": 1
+      }
+    ],
     "sample_iocs": [
       {
-        "ioc": "04a6c4f691286d4c6c6ed280a484931d1cede33b91d0c3611cb4b2ac1928e99f",
+        "ioc": "1d0480258e2ba3ee6d7caac2d4808df5ba2bf933997c8f2a0943d48d9c18c2a8",
         "type": "sha256_hash",
         "confidence": 100,
-        "first_seen": "2026-11-14 17:25:30 UTC"
+        "first_seen": "2026-11-29 19:31:57 UTC"
       },
       {
-        "ioc": "https://boost-19.com/f/zh2s2xptaamrnzpdyiq0ng/vj1ury4s",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-14 17:25:29 UTC"
-      },
-      {
-        "ioc": "https://boost-19.com/curl/irdxh38dlz/r9yq8jgse57g57oi190.dat",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-14 17:25:29 UTC"
-      },
-      {
-        "ioc": "boost-19.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-11-14 17:25:29 UTC"
-      },
-      {
-        "ioc": "e5566d680f0c6484b51bceb7d737340bd43aff97164b24bff8b326d02c038af4",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-11-14 01:58:41 UTC"
-      },
-      {
-        "ioc": "ae4f1b9547db90636514df913a422eff22ebf1cf60712e1f1ec5753b6e26a9e8",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-11-14 01:58:40 UTC"
-      },
-      {
-        "ioc": "2d352712cad9e47d9c8ce0b62589e7c09c2a5dd97bd35bf72140a252cc600ea3",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-11-14 01:58:39 UTC"
-      },
-      {
-        "ioc": "a7ee1f22901dd6eaec41cffa820dc066fdcaeab33759c738e4de83b956edeba9",
+        "ioc": "bd853a26439446f16c7d467dd910104825dc35e9605c298375b34b238f33c795",
         "type": "sha256_hash",
         "confidence": 100,
-        "first_seen": "2026-11-12 08:28:35 UTC"
+        "first_seen": "2026-11-29 19:15:01 UTC"
       },
       {
-        "ioc": "ddb555708051fe0beddb901aeab6c5ba63399800aa04bda88b280a52a23e4d3a",
+        "ioc": "a63dad7ca8fda3d1dc7ce72f61af746f1bdebb86d8b1005644e36ab95652a62e",
         "type": "sha256_hash",
         "confidence": 100,
-        "first_seen": "2026-11-12 08:28:35 UTC"
+        "first_seen": "2026-11-29 19:14:05 UTC"
       },
       {
-        "ioc": "49bb591365dccbc37275d61d7a25e2a80cf7b436ca5a7fd86b2777b168a063b4",
+        "ioc": "7eab69660124dcb9ef43e5aaa388cc389aab0cf2c109be26d7d3f73b0195460c",
         "type": "sha256_hash",
         "confidence": 100,
-        "first_seen": "2026-11-12 08:28:34 UTC"
+        "first_seen": "2026-11-29 19:12:49 UTC"
       },
       {
-        "ioc": "https://feedweave14.com/f/qrgwm7vg0b6mutyniayyca/pffymiz9",
-        "type": "url",
+        "ioc": "292382ba02c7943b3bfa696baa464cd84a751d7b1dd446a6736595bb6ee9fa25",
+        "type": "sha256_hash",
         "confidence": 100,
-        "first_seen": "2026-11-12 08:28:34 UTC"
+        "first_seen": "2026-11-29 19:12:49 UTC"
       },
       {
-        "ioc": "https://feedweave14.com/f/yhzuuxkyytoc-pr6sqaaqa/lvitjpau",
-        "type": "url",
+        "ioc": "12fbed4215063e3e5c25122d6c170ef244b96db09206db0f465d5336f8ea452c",
+        "type": "sha256_hash",
         "confidence": 100,
-        "first_seen": "2026-11-12 08:28:34 UTC"
+        "first_seen": "2026-11-29 19:11:34 UTC"
       },
       {
-        "ioc": "https://feedweave14.com/curl/v9iuq0rfkx/w7r944nbpnomfkxrjlr.json",
-        "type": "url",
+        "ioc": "88a8c6bc62e1b226f21afbfc7fcbd4bfead6586559e9246a5d1e353a909d9ec6",
+        "type": "sha256_hash",
         "confidence": 100,
-        "first_seen": "2026-11-12 08:28:34 UTC"
+        "first_seen": "2026-11-29 13:27:33 UTC"
       },
       {
-        "ioc": "feedweave14.com",
-        "type": "domain",
+        "ioc": "cc997a80217e114b3b59869dc92d8f7fd9c8b59a4da2a97ddb94038018a95f05",
+        "type": "sha256_hash",
         "confidence": 100,
-        "first_seen": "2026-11-12 08:28:34 UTC"
+        "first_seen": "2026-11-29 13:02:29 UTC"
       },
       {
-        "ioc": "http://seohumanoid.com/gate",
-        "type": "url",
-        "confidence": 90,
-        "first_seen": "2026-11-12 06:49:35 UTC"
+        "ioc": "ae2162f58313287959cf1d73e36835bc6fb07ad9e748a8fbbf750f243023dfb9",
+        "type": "sha256_hash",
+        "confidence": 100,
+        "first_seen": "2026-11-29 13:02:28 UTC"
+      },
+      {
+        "ioc": "7cb420d5003d8267f1f61f4e0da25671f608211ad8850eb9ffa3d7203c29384a",
+        "type": "sha256_hash",
+        "confidence": 100,
+        "first_seen": "2026-11-29 13:02:28 UTC"
+      },
+      {
+        "ioc": "21dd0a3a2b515c3e4f50119c396c1899373c39c4cda26cef43a0ba1e705073c6",
+        "type": "sha256_hash",
+        "confidence": 100,
+        "first_seen": "2026-11-29 13:01:55 UTC"
+      },
+      {
+        "ioc": "1f85469fa68c942adae01e378aafe8bea2bf42daea0afa9fe8c96e64fbac43c5",
+        "type": "sha256_hash",
+        "confidence": 100,
+        "first_seen": "2026-11-29 13:01:55 UTC"
+      },
+      {
+        "ioc": "e54b0fd59d8541b9ec8a4ad519ba310358d7ba1f6433eff0964f05a246dbeaab",
+        "type": "sha256_hash",
+        "confidence": 100,
+        "first_seen": "2026-11-29 08:03:04 UTC"
+      },
+      {
+        "ioc": "ade204a74eb9d799049c25b88bcf1090932496ea3cf80a00b9fb7293dae89ab0",
+        "type": "sha256_hash",
+        "confidence": 100,
+        "first_seen": "2026-11-29 08:02:09 UTC"
+      },
+      {
+        "ioc": "72ab9da750f3ebf8faa2fffc317d4ab5a08a53517aed66e30ce6f6c089facfae",
+        "type": "sha256_hash",
+        "confidence": 100,
+        "first_seen": "2026-11-29 08:00:52 UTC"
       }
     ]
   }

@@ -1,8 +1,8 @@
 {
   "malware_id": "win.agent_tesla",
   "family": "Agent Tesla",
-  "generated": "2026-11-28T21:12:49.079768+00:00",
-  "recent_window_ioc_count": 72,
+  "generated": "2026-11-29T21:26:01.529644+00:00",
+  "recent_window_ioc_count": 73,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.agent_tesla",
   "description": "According to Palo Alto Networks Unit 42, Agent Tesla is a widely used .NET-based (C#) commercial keylogger and information stealer whose leaked builders have made it easily obtainable for many threat actors. It can log keystrokes, capture clipboard contents, take screenshots, and harvest credentials or other valuable data from browsers, email clients and local files, then exfiltrate this information via HTTP(S), SMTP, FTP or Telegram channels. Unit 42\u2019s analysis shows that OriginLogger is a direct evolution and variant of Agent Tesla, heavily reusing its code and configuration-handling techniques so that many Agent Tesla-focused detection rules still catch OriginLogger. This tight relationship positions Agent Tesla as the predecessor in a closely related family of .NET stealers, with OriginLogger continuing and expanding its functionality.",
   "alt_names": [
@@ -16,15 +16,15 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-07-14",
-      "latest": "2026-11-28"
+      "earliest": "2026-07-20",
+      "latest": "2026-11-29"
     },
     "ioc_type_breakdown": {
-      "sha256_hash": 164,
-      "md5_hash": 128,
+      "sha256_hash": 163,
+      "md5_hash": 127,
       "sha1_hash": 127,
-      "domain": 59,
-      "url": 19,
+      "domain": 58,
+      "url": 22,
       "ip:port": 3
     },
     "confidence_distribution": {
@@ -33,9 +33,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-07-14": 1,
-      "2026-07-15": 1,
-      "2026-07-20": 12,
+      "2026-07-20": 11,
       "2026-07-23": 15,
       "2026-07-24": 12,
       "2026-07-25": 12,
@@ -106,7 +104,8 @@
       "2026-11-22": 2,
       "2026-11-23": 27,
       "2026-11-26": 39,
-      "2026-11-28": 4
+      "2026-11-28": 4,
+      "2026-11-29": 3
     },
     "top_ports": [
       {
@@ -115,6 +114,24 @@
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "https://209.54.103.153/50/givingbesthingsforbetterforme.hta",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-29 07:29:49 UTC"
+      },
+      {
+        "ioc": "https://104.168.70.178/187/updated.hta",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-29 07:29:48 UTC"
+      },
+      {
+        "ioc": "https://studiogioeli.it/trichloroflouromethane/Order.js",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-29 07:29:47 UTC"
+      },
       {
         "ioc": "http://185.29.10.121/26/cleaning.hta",
         "type": "url",
@@ -186,24 +203,6 @@
         "type": "sha1_hash",
         "confidence": 95,
         "first_seen": "2026-11-26 18:39:03 UTC"
-      },
-      {
-        "ioc": "91dd5a87f794f9a3f021865305884b457a1a23f84f0f4af3a9b51bec96a8cd3c",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-11-26 18:39:03 UTC"
-      },
-      {
-        "ioc": "df603e63f979d42b422b356191822b74",
-        "type": "md5_hash",
-        "confidence": 95,
-        "first_seen": "2026-11-26 18:39:00 UTC"
-      },
-      {
-        "ioc": "82b3d7574de8852b6d82a231832b6b430a4aff26",
-        "type": "sha1_hash",
-        "confidence": 95,
-        "first_seen": "2026-11-26 18:39:00 UTC"
       }
     ]
   }

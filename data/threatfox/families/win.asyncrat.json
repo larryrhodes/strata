@@ -1,8 +1,8 @@
 {
   "malware_id": "win.asyncrat",
   "family": "AsyncRAT",
-  "generated": "2026-11-28T21:12:41.141392+00:00",
-  "recent_window_ioc_count": 107,
+  "generated": "2026-11-29T21:25:48.601932+00:00",
+  "recent_window_ioc_count": 121,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.asyncrat",
   "description": "AsyncRAT is a Remote Access Tool (RAT) designed to remotely monitor and control other computers through a secure encrypted connection. It is an open source remote administration tool, however, it could also be used maliciously because it provides functionality such as keylogger, remote desktop control, and many other functions that may cause harm to the victim\u2019s computer. In addition, AsyncRAT can be delivered via various methods such as spear-phishing, malvertising, exploit kit and other techniques.",
   "alt_names": [],
@@ -10,25 +10,24 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-10-26",
-      "latest": "2026-11-28"
+      "earliest": "2026-10-27",
+      "latest": "2026-11-29"
     },
     "ioc_type_breakdown": {
-      "ip:port": 340,
-      "sha256_hash": 61,
-      "md5_hash": 34,
-      "sha1_hash": 34,
-      "domain": 30,
-      "url": 1
+      "ip:port": 333,
+      "sha256_hash": 55,
+      "md5_hash": 39,
+      "sha1_hash": 39,
+      "domain": 31,
+      "url": 3
     },
     "confidence_distribution": {
-      "high": 280,
-      "medium": 220,
+      "high": 294,
+      "medium": 206,
       "low": 0
     },
     "activity_timeline": {
-      "2026-10-26": 18,
-      "2026-10-27": 10,
+      "2026-10-27": 7,
       "2026-10-28": 6,
       "2026-10-29": 11,
       "2026-10-30": 3,
@@ -39,7 +38,7 @@
       "2026-11-04": 14,
       "2026-11-05": 4,
       "2026-11-06": 8,
-      "2026-11-07": 11,
+      "2026-11-07": 9,
       "2026-11-08": 18,
       "2026-11-09": 46,
       "2026-11-10": 19,
@@ -60,12 +59,13 @@
       "2026-11-25": 12,
       "2026-11-26": 13,
       "2026-11-27": 39,
-      "2026-11-28": 5
+      "2026-11-28": 5,
+      "2026-11-29": 23
     },
     "top_ports": [
       {
         "port": "6606",
-        "count": 25
+        "count": 27
       },
       {
         "port": "7707",
@@ -84,16 +84,12 @@
         "count": 5
       },
       {
-        "port": "7777",
-        "count": 5
-      },
-      {
         "port": "8081",
         "count": 5
       },
       {
-        "port": "80",
-        "count": 5
+        "port": "7777",
+        "count": 4
       },
       {
         "port": "2030",
@@ -102,98 +98,102 @@
       {
         "port": "1931",
         "count": 4
+      },
+      {
+        "port": "9067",
+        "count": 4
       }
     ],
     "sample_iocs": [
       {
-        "ioc": "a1e4c3ebe72e6530f0711de3da8f5a4278b055b6cdb894bf43d7930a4add18d6",
+        "ioc": "64.89.161.181:6606",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-11-29 19:45:02 UTC"
+      },
+      {
+        "ioc": "912204b16eb23576053b4b09a315da4e",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-11-29 14:27:33 UTC"
+      },
+      {
+        "ioc": "029261ab77e9b9b8bff668606b928ef3deb94c92",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-11-29 14:27:33 UTC"
+      },
+      {
+        "ioc": "454681a641c6911dfec828fa3befe52aa2a7af390532a94af2446ae1ac679be8",
         "type": "sha256_hash",
-        "confidence": 90,
-        "first_seen": "2026-11-28 20:11:56 UTC"
+        "confidence": 95,
+        "first_seen": "2026-11-29 14:27:33 UTC"
       },
       {
-        "ioc": "180.93.109.34:9999",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-11-28 19:43:49 UTC"
+        "ioc": "f23f90c5d118b331ea17dfa99d996804",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-11-29 14:27:18 UTC"
       },
       {
-        "ioc": "103.160.2.13:443",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-11-28 19:43:06 UTC"
+        "ioc": "85c9a0729bb8a163dc825b21dae786f79f54c006",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-11-29 14:27:18 UTC"
       },
       {
-        "ioc": "103.160.2.13:8080",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-11-28 15:05:05 UTC"
+        "ioc": "ed3dddd5cadf795219ca8d88d07e2addecd3dd29e8b43a8af28bb89f62fd2688",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-11-29 14:27:18 UTC"
       },
       {
-        "ioc": "156.228.4.157:8808",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-11-28 13:05:07 UTC"
+        "ioc": "be9adae9a5e91f4912318b29f11dde45",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-11-29 14:27:18 UTC"
       },
       {
-        "ioc": "107.175.246.31:50",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-11-27 19:43:13 UTC"
+        "ioc": "1d85fe162ac3cc13426f6707202e75cad2bd9a40",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-11-29 14:27:17 UTC"
       },
       {
-        "ioc": "151.241.30.242:8808",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-11-27 11:05:06 UTC"
+        "ioc": "97f93390f06a0177e2c99e46d8e86a39c7db2505812dd33b93c19568f7d70e36",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-11-29 14:27:17 UTC"
       },
       {
-        "ioc": "84.247.187.47:8880",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-11-27 09:45:28 UTC"
+        "ioc": "804e3627afdbf6cbca6b2fa40221b7a8",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-11-29 14:27:17 UTC"
       },
       {
-        "ioc": "45.143.196.200:7777",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-11-27 05:20:12 UTC"
+        "ioc": "724bcf995aef5147379ffe9864dc2ccbb797abe6",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-11-29 14:27:16 UTC"
       },
       {
-        "ioc": "198.147.203.21:2030",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-11-27 05:17:09 UTC"
+        "ioc": "820660ccd241c8685d6ef7b4c6b1a3b84bedff4c8f228a7bc0529a0df3a21a91",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-11-29 14:27:16 UTC"
       },
       {
-        "ioc": "198.147.203.21:1931",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-11-27 05:17:09 UTC"
+        "ioc": "f9a5e6b91006051b9dc0c28223b5b5b5",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-11-29 14:27:10 UTC"
       },
       {
-        "ioc": "198.147.203.21:9067",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-11-27 05:17:08 UTC"
-      },
-      {
-        "ioc": "198.147.203.21:8067",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-11-27 05:17:08 UTC"
-      },
-      {
-        "ioc": "198.147.203.21:1948",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-11-27 05:17:08 UTC"
-      },
-      {
-        "ioc": "198.147.203.21:9696",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-11-27 05:17:07 UTC"
+        "ioc": "a8e2695573c0b7aae0a6ca1f655d3d0f852ec282",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-11-29 14:27:10 UTC"
       }
     ]
   }
