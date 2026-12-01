@@ -1,8 +1,8 @@
 {
   "malware_id": "win.coinminer",
   "family": "Coinminer",
-  "generated": "2026-11-29T21:25:57.210001+00:00",
-  "recent_window_ioc_count": 78,
+  "generated": "2026-12-01T04:05:26.189720+00:00",
+  "recent_window_ioc_count": 68,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.coinminer",
   "description": "Coinminer is an unwanted malicious software which uses the victim's computational power (CPU and RAM mostly) to mine for coins (for example Monero or Zcash). The malware achieves persistence by adding one of the opensource miners on startup without the victim's consensus. Most sophisticated coin miners use timer settings or cap the CPU usage in order to remain stealthy.",
   "alt_names": [],
@@ -11,7 +11,7 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-10-05",
-      "latest": "2026-11-29"
+      "latest": "2026-11-30"
     },
     "ioc_type_breakdown": {
       "sha256_hash": 184,
@@ -27,7 +27,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-10-05": 14,
+      "2026-10-05": 11,
       "2026-10-06": 14,
       "2026-10-08": 1,
       "2026-10-09": 5,
@@ -69,7 +69,8 @@
       "2026-11-24": 2,
       "2026-11-27": 3,
       "2026-11-28": 7,
-      "2026-11-29": 54
+      "2026-11-29": 54,
+      "2026-11-30": 3
     },
     "top_ports": [
       {
@@ -82,6 +83,24 @@
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "fd284a1b77d68e395397d8c5ed2a6cbe",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-11-30 14:39:41 UTC"
+      },
+      {
+        "ioc": "2351e9a9bbd8c1e9ec5676de8a5e0a87aed9f6d9",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-11-30 14:39:41 UTC"
+      },
+      {
+        "ioc": "97558051355bdad0570d09ef1f14997680fc8a0e00ddd1213a44676bdf955fdc",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-11-30 14:39:40 UTC"
+      },
       {
         "ioc": "69884e77ae9000caa863c15a5947eea4",
         "type": "md5_hash",
@@ -153,24 +172,6 @@
         "type": "sha256_hash",
         "confidence": 95,
         "first_seen": "2026-11-29 14:28:00 UTC"
-      },
-      {
-        "ioc": "35d56c35bf1d0cd5ded8c3b3836fe046",
-        "type": "md5_hash",
-        "confidence": 95,
-        "first_seen": "2026-11-29 14:27:57 UTC"
-      },
-      {
-        "ioc": "2fb08ceae2a95a2cbcd2e5d6baa2514ba3409979",
-        "type": "sha1_hash",
-        "confidence": 95,
-        "first_seen": "2026-11-29 14:27:56 UTC"
-      },
-      {
-        "ioc": "c56cdf67fac498cc1d75ef3735ea0a530160a7cef5200407ad7bf775d111c925",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-11-29 14:27:56 UTC"
       }
     ]
   }

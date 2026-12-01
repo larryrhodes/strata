@@ -1,8 +1,8 @@
 {
   "malware_id": "elf.jackskid",
   "family": "Jackskid",
-  "generated": "2026-11-29T21:26:03.114829+00:00",
-  "recent_window_ioc_count": 70,
+  "generated": "2026-12-01T04:05:17.899510+00:00",
+  "recent_window_ioc_count": 101,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.jackskid",
   "description": "Jackskid is a Mirai-derived Linux/IoT DDoS botnet, first publicly documented by Foresiet in November 2025 and tracked by CNCERT/SecrSS as RCtea. It encrypts its configuration with a custom RC4 cipher post-processed by an LCG (key DEADBEEF CAFEBABE E0A4CBD6 BADC0DE5) and negotiates per-session ChaCha20 keys via XXTEA (passphrase FrshPckBnnnSplit). The same RC4+LCG modification appears in Aisuru, indicating a shared code lineage, and the family sits within the CatDDoS-derivative ecosystem. Later builds add ENS-based C2 resolution, an anti-competition module (0clKiller) backed by a NETLINK process monitor, and a pivot toward Android/ADB-exposed TV boxes. Jackskid and several related botnets were disrupted by law enforcement in March 2026.",
   "alt_names": [
@@ -10,23 +10,23 @@
   ],
   "associated_groups": [],
   "stats": {
-    "total_iocs": 496,
+    "total_iocs": 500,
     "date_range": {
       "earliest": "2026-07-26",
-      "latest": "2026-11-29"
+      "latest": "2026-12-01"
     },
     "ioc_type_breakdown": {
-      "ip:port": 431,
-      "sha256_hash": 52,
+      "ip:port": 462,
+      "sha256_hash": 25,
       "domain": 13
     },
     "confidence_distribution": {
-      "high": 496,
+      "high": 500,
       "medium": 0,
       "low": 0
     },
     "activity_timeline": {
-      "2026-07-26": 52,
+      "2026-07-26": 25,
       "2026-07-27": 1,
       "2026-07-28": 12,
       "2026-07-31": 10,
@@ -80,7 +80,9 @@
       "2026-11-26": 17,
       "2026-11-27": 13,
       "2026-11-28": 28,
-      "2026-11-29": 12
+      "2026-11-29": 14,
+      "2026-11-30": 21,
+      "2026-12-01": 8
     },
     "top_ports": [
       {
@@ -89,131 +91,131 @@
       },
       {
         "port": "2052",
-        "count": 11
+        "count": 17
       },
       {
         "port": "2082",
-        "count": 10
+        "count": 13
       },
       {
         "port": "2083",
-        "count": 6
+        "count": 10
       },
       {
         "port": "4444",
-        "count": 5
-      },
-      {
-        "port": "5060",
-        "count": 4
-      },
-      {
-        "port": "3000",
-        "count": 4
+        "count": 8
       },
       {
         "port": "6969",
-        "count": 4
+        "count": 6
       },
       {
-        "port": "17384",
-        "count": 4
+        "port": "6881",
+        "count": 6
       },
       {
-        "port": "8443",
-        "count": 3
+        "port": "5555",
+        "count": 5
+      },
+      {
+        "port": "3000",
+        "count": 5
+      },
+      {
+        "port": "16385",
+        "count": 4
       }
     ],
     "sample_iocs": [
       {
-        "ioc": "165.245.188.251:5060",
+        "ioc": "64.227.168.171:2082",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-11-29 21:17:31 UTC"
+        "first_seen": "2026-12-01 02:07:45 UTC"
       },
       {
-        "ioc": "172.233.0.253:3000",
+        "ioc": "206.189.182.32:2052",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-11-29 21:00:22 UTC"
+        "first_seen": "2026-12-01 02:07:45 UTC"
       },
       {
-        "ioc": "172.233.0.253:9999",
+        "ioc": "64.227.168.171:2083",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-11-29 20:08:07 UTC"
+        "first_seen": "2026-12-01 01:04:07 UTC"
       },
       {
-        "ioc": "103.163.214.228:6969",
+        "ioc": "206.189.182.32:2083",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-11-29 20:08:07 UTC"
+        "first_seen": "2026-12-01 01:04:07 UTC"
       },
       {
-        "ioc": "172.235.255.8:4444",
+        "ioc": "143.246.222.206:2052",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-11-29 19:55:52 UTC"
+        "first_seen": "2026-12-01 01:04:07 UTC"
       },
       {
-        "ioc": "139.162.23.215:8008",
+        "ioc": "64.227.168.171:16385",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-11-29 19:55:52 UTC"
+        "first_seen": "2026-12-01 00:04:23 UTC"
       },
       {
-        "ioc": "103.163.214.232:6969",
+        "ioc": "64.205.78.95:4444",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-11-29 19:49:20 UTC"
+        "first_seen": "2026-12-01 00:04:23 UTC"
       },
       {
-        "ioc": "172.232.114.205:3000",
+        "ioc": "140.150.232.128:6969",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-11-29 19:37:15 UTC"
+        "first_seen": "2026-12-01 00:04:23 UTC"
       },
       {
-        "ioc": "24.144.124.237:5555",
+        "ioc": "64.227.168.171:5555",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-11-29 17:55:17 UTC"
+        "first_seen": "2026-11-30 23:51:03 UTC"
       },
       {
-        "ioc": "192.53.123.23:2052",
+        "ioc": "206.189.182.32:8388",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-11-29 11:45:32 UTC"
+        "first_seen": "2026-11-30 23:51:03 UTC"
       },
       {
-        "ioc": "172.235.196.12:2052",
+        "ioc": "64.205.78.95:6881",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-11-29 07:41:11 UTC"
+        "first_seen": "2026-11-30 23:15:11 UTC"
       },
       {
-        "ioc": "178.128.119.134:2086",
+        "ioc": "143.246.222.206:9308",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-11-29 06:39:18 UTC"
+        "first_seen": "2026-11-30 23:03:16 UTC"
       },
       {
-        "ioc": "172.232.46.87:2052",
+        "ioc": "140.150.232.128:16385",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-11-28 20:29:36 UTC"
+        "first_seen": "2026-11-30 23:03:15 UTC"
       },
       {
-        "ioc": "172.232.114.205:8443",
+        "ioc": "172.232.114.205:2052",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-11-28 19:28:23 UTC"
+        "first_seen": "2026-11-30 22:04:10 UTC"
       },
       {
-        "ioc": "172.235.196.12:2082",
+        "ioc": "103.163.214.230:2083",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-11-28 18:08:39 UTC"
+        "first_seen": "2026-11-30 21:06:01 UTC"
       }
     ]
   }

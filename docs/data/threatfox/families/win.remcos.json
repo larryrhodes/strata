@@ -1,8 +1,8 @@
 {
   "malware_id": "win.remcos",
   "family": "Remcos",
-  "generated": "2026-11-29T21:26:00.000845+00:00",
-  "recent_window_ioc_count": 73,
+  "generated": "2026-12-01T04:05:20.876201+00:00",
+  "recent_window_ioc_count": 89,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos",
   "description": "Remcos (acronym of Remote Control & Surveillance Software) is a commercial Remote Access Tool to remotely control computers.\r\n\r\nRemcos is advertised as legitimate software which can be used for surveillance and penetration testing purposes, but has been used in numerous hacking campaigns.\r\nRemcos, once installed, opens a backdoor on the computer, granting full access to the remote user.\r\nRemcos is developed by the cybersecurity company BreakingSecurity.",
   "alt_names": [
@@ -18,23 +18,22 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-10-14",
-      "latest": "2026-11-29"
+      "earliest": "2026-10-15",
+      "latest": "2026-11-30"
     },
     "ioc_type_breakdown": {
-      "ip:port": 309,
-      "domain": 119,
+      "ip:port": 311,
+      "domain": 117,
       "url": 36,
       "sha256_hash": 36
     },
     "confidence_distribution": {
-      "high": 436,
-      "medium": 64,
+      "high": 438,
+      "medium": 62,
       "low": 0
     },
     "activity_timeline": {
-      "2026-10-14": 10,
-      "2026-10-15": 34,
+      "2026-10-15": 28,
       "2026-10-16": 23,
       "2026-10-17": 11,
       "2026-10-18": 33,
@@ -76,28 +75,37 @@
       "2026-11-26": 4,
       "2026-11-27": 1,
       "2026-11-28": 38,
-      "2026-11-29": 1
+      "2026-11-29": 1,
+      "2026-11-30": 16
     },
     "top_ports": [
       {
         "port": "2404",
-        "count": 106
+        "count": 104
       },
       {
         "port": "14641",
-        "count": 9
-      },
-      {
-        "port": "443",
-        "count": 8
+        "count": 10
       },
       {
         "port": "14643",
         "count": 8
       },
       {
+        "port": "443",
+        "count": 8
+      },
+      {
+        "port": "14642",
+        "count": 7
+      },
+      {
         "port": "14647",
         "count": 7
+      },
+      {
+        "port": "14645",
+        "count": 6
       },
       {
         "port": "14646",
@@ -108,108 +116,100 @@
         "count": 6
       },
       {
-        "port": "14642",
-        "count": 6
-      },
-      {
-        "port": "14645",
-        "count": 5
-      },
-      {
         "port": "3000",
         "count": 5
       }
     ],
     "sample_iocs": [
       {
-        "ioc": "102.220.163.67:2404",
+        "ioc": "43.142.141.201:21921",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-11-29 21:20:17 UTC"
+        "first_seen": "2026-11-30 19:45:29 UTC"
       },
       {
-        "ioc": "https://pzc.za.com/php/marleee.exe",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-28 13:18:59 UTC"
+        "ioc": "217.12.210.36:6913",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-11-30 19:45:08 UTC"
       },
       {
-        "ioc": "https://217.154.188.255/35/goodthingsarecomingfromthebestplacescomingforme.hta",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-28 13:18:56 UTC"
+        "ioc": "207.89.18.70:1202",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-11-30 19:44:43 UTC"
       },
       {
-        "ioc": "https://sivrex.click/obi/Obi-64Bit-remcos_a.bin",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-28 13:18:52 UTC"
+        "ioc": "203.86.123.7:21987",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-11-30 19:44:41 UTC"
       },
       {
-        "ioc": "https://tmcksa.com/bebe/BEBELN.exe",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-28 13:18:49 UTC"
+        "ioc": "203.86.123.7:21947",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-11-30 19:44:41 UTC"
       },
       {
-        "ioc": "https://smarthomy.cl/svchost/64bitxxblessings.exe",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-28 13:18:44 UTC"
+        "ioc": "172.93.211.213:2404",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-11-30 19:44:13 UTC"
       },
       {
-        "ioc": "https://cdn.discordapp.com/attachments/1416559796815003772/1543776944942743574/kZIYzgXxmUyUPOG.exe?ex=6a9619d1&is=6a94c851&hm=470a6b16a3bcc6a3e7bef167ec71673e4ddec20a9bc48a36b55474510a582241&",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-28 13:18:39 UTC"
+        "ioc": "155.103.71.242:14641",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-11-30 19:43:55 UTC"
       },
       {
-        "ioc": "https://geoxsecurity.ro/images/xxwealthnow.exe",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-28 13:18:37 UTC"
+        "ioc": "155.103.69.57:14642",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-11-30 19:43:55 UTC"
       },
       {
-        "ioc": "https://zimzar.site/Info.exe",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-28 13:18:32 UTC"
+        "ioc": "154.39.97.223:3604",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-11-30 19:43:54 UTC"
       },
       {
-        "ioc": "http://198.12.126.186/23/updated.hta",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-28 13:18:29 UTC"
+        "ioc": "129.28.26.202:21911",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-11-30 19:43:21 UTC"
       },
       {
-        "ioc": "http://23.95.103.222/11/workonfixed.hta",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-28 13:18:22 UTC"
+        "ioc": "128.90.102.203:7778",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-11-30 19:43:20 UTC"
       },
       {
-        "ioc": "http://107.175.88.30/24/gui.hta",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-28 13:18:20 UTC"
+        "ioc": "103.83.87.173:14643",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-11-30 19:43:10 UTC"
       },
       {
-        "ioc": "http://172.245.209.249/18/Cleanest.hta",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-28 13:18:15 UTC"
+        "ioc": "102.220.163.126:14645",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-11-30 19:43:05 UTC"
       },
       {
-        "ioc": "https://graficaminascard.com.br/nxs/nxs64.exe",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-28 13:18:10 UTC"
+        "ioc": "107.182.130.24:2404",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-11-30 15:05:17 UTC"
       },
       {
-        "ioc": "https://vintageeventos.com.mx/CHAPO/CHAPO2.exe",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-28 13:17:54 UTC"
+        "ioc": "fatalpoint.didns.ru",
+        "type": "domain",
+        "confidence": 75,
+        "first_seen": "2026-11-30 06:55:12 UTC"
       }
     ]
   }
