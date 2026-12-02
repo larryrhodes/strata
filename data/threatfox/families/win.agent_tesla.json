@@ -1,8 +1,8 @@
 {
   "malware_id": "win.agent_tesla",
   "family": "Agent Tesla",
-  "generated": "2026-11-29T21:26:01.529644+00:00",
-  "recent_window_ioc_count": 73,
+  "generated": "2026-12-02T11:56:58.697716+00:00",
+  "recent_window_ioc_count": 67,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.agent_tesla",
   "description": "According to Palo Alto Networks Unit 42, Agent Tesla is a widely used .NET-based (C#) commercial keylogger and information stealer whose leaked builders have made it easily obtainable for many threat actors. It can log keystrokes, capture clipboard contents, take screenshots, and harvest credentials or other valuable data from browsers, email clients and local files, then exfiltrate this information via HTTP(S), SMTP, FTP or Telegram channels. Unit 42\u2019s analysis shows that OriginLogger is a direct evolution and variant of Agent Tesla, heavily reusing its code and configuration-handling techniques so that many Agent Tesla-focused detection rules still catch OriginLogger. This tight relationship positions Agent Tesla as the predecessor in a closely related family of .NET stealers, with OriginLogger continuing and expanding its functionality.",
   "alt_names": [
@@ -16,8 +16,8 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-07-20",
-      "latest": "2026-11-29"
+      "earliest": "2026-07-23",
+      "latest": "2026-12-01"
     },
     "ioc_type_breakdown": {
       "sha256_hash": 163,
@@ -33,8 +33,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-07-20": 11,
-      "2026-07-23": 15,
+      "2026-07-23": 5,
       "2026-07-24": 12,
       "2026-07-25": 12,
       "2026-07-29": 6,
@@ -105,7 +104,9 @@
       "2026-11-23": 27,
       "2026-11-26": 39,
       "2026-11-28": 4,
-      "2026-11-29": 3
+      "2026-11-29": 3,
+      "2026-11-30": 9,
+      "2026-12-01": 12
     },
     "top_ports": [
       {
@@ -115,94 +116,94 @@
     ],
     "sample_iocs": [
       {
-        "ioc": "https://209.54.103.153/50/givingbesthingsforbetterforme.hta",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-29 07:29:49 UTC"
-      },
-      {
-        "ioc": "https://104.168.70.178/187/updated.hta",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-29 07:29:48 UTC"
-      },
-      {
-        "ioc": "https://studiogioeli.it/trichloroflouromethane/Order.js",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-29 07:29:47 UTC"
-      },
-      {
-        "ioc": "http://185.29.10.121/26/cleaning.hta",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-11-28 13:18:25 UTC"
-      },
-      {
-        "ioc": "638d09b0c44f5caeb4efad9188c195e343879be4909add8c356544b756ffcc27",
-        "type": "sha256_hash",
-        "confidence": 75,
-        "first_seen": "2026-11-28 07:23:11 UTC"
-      },
-      {
-        "ioc": "a694fb11cdb6e1c8a10caa0c2a78542478c4602b731c768e3af0579d799ba323",
-        "type": "sha256_hash",
-        "confidence": 75,
-        "first_seen": "2026-11-28 07:23:10 UTC"
-      },
-      {
-        "ioc": "64fe92d83db4cbcc914c6406d802a082bdd48a174a702e1bea1a3b0d5c295bbf",
-        "type": "sha256_hash",
-        "confidence": 75,
-        "first_seen": "2026-11-28 07:23:10 UTC"
-      },
-      {
-        "ioc": "0042775e84fd3186a718bf653fcd0136",
+        "ioc": "27430eb1555d38e57302e0bf802c8cf9",
         "type": "md5_hash",
         "confidence": 95,
-        "first_seen": "2026-11-26 18:39:39 UTC"
+        "first_seen": "2026-12-01 14:37:26 UTC"
       },
       {
-        "ioc": "8e46b32f18c7eddac653d9a88bd3bbc1b95b094b",
+        "ioc": "bf0fa3af74472bdd78ddacb31e5630c64f6f9dc6",
         "type": "sha1_hash",
         "confidence": 95,
-        "first_seen": "2026-11-26 18:39:38 UTC"
+        "first_seen": "2026-12-01 14:37:26 UTC"
       },
       {
-        "ioc": "0cd2125af44bbc0c91d35f474c8e9d6409f96d68669e19a23b9c4bf707fd749c",
+        "ioc": "596bcf846b3b05d9698252d0e0f29f5c4f2e82a90ff4fe7530b80784256c3714",
         "type": "sha256_hash",
         "confidence": 95,
-        "first_seen": "2026-11-26 18:39:38 UTC"
+        "first_seen": "2026-12-01 14:37:25 UTC"
       },
       {
-        "ioc": "b9844aca79ff242069b1ae8ca17e7351",
+        "ioc": "48e6162abe76171511a6f73f05998fce",
         "type": "md5_hash",
         "confidence": 95,
-        "first_seen": "2026-11-26 18:39:33 UTC"
+        "first_seen": "2026-12-01 14:36:43 UTC"
       },
       {
-        "ioc": "858b1aaaab11af6d1134df0184f553a69abac098",
+        "ioc": "3481a7cfaeedc417ace19fef11b31e49d1ef9320",
         "type": "sha1_hash",
         "confidence": 95,
-        "first_seen": "2026-11-26 18:39:33 UTC"
+        "first_seen": "2026-12-01 14:36:42 UTC"
       },
       {
-        "ioc": "a61aeafbc93dac025daabf33521f7d7f0bd6d5ade363000263ee6e6314de505e",
+        "ioc": "157430c8d73820be87014dc5635475d2a663667c7178934f6f874aebe74951cd",
         "type": "sha256_hash",
         "confidence": 95,
-        "first_seen": "2026-11-26 18:39:32 UTC"
+        "first_seen": "2026-12-01 14:36:42 UTC"
       },
       {
-        "ioc": "9b614ab9fc8954977aad353ee69d1f3a",
+        "ioc": "f10fd8d4e4dfec6774cf38b84aeae174",
         "type": "md5_hash",
         "confidence": 95,
-        "first_seen": "2026-11-26 18:39:03 UTC"
+        "first_seen": "2026-12-01 14:36:37 UTC"
       },
       {
-        "ioc": "89c8a64f8cf4298652ceaea47455b21ea798d414",
+        "ioc": "cc33b89b393a5668b566e73cb24a2ec7aafcdecf",
         "type": "sha1_hash",
         "confidence": 95,
-        "first_seen": "2026-11-26 18:39:03 UTC"
+        "first_seen": "2026-12-01 14:36:37 UTC"
+      },
+      {
+        "ioc": "e6ec8020e6e43f8f297de429a73b0d7c591154e83be10c28c8a08e3e9e7f2e56",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-01 14:36:37 UTC"
+      },
+      {
+        "ioc": "4694dadc3c3d1a9cc2857e0ebeda6721",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-01 14:36:33 UTC"
+      },
+      {
+        "ioc": "0fea660de51456ee9f7bf0986cd2d84d51630daf",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-01 14:36:33 UTC"
+      },
+      {
+        "ioc": "890f32378d300ea3fb8b392ccb1421e212d388be0784f72bcb3b85c1292c4bdc",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-01 14:36:32 UTC"
+      },
+      {
+        "ioc": "376d1aaf811982f564a68e2690a710b5",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-11-30 14:39:37 UTC"
+      },
+      {
+        "ioc": "3fb04d8742d8837e7a3c1e6c7f1e577e3a2f47cb",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-11-30 14:39:37 UTC"
+      },
+      {
+        "ioc": "1e15ba90f0dfa86163197521a8351d08bc767aaec3dcfd0055aeaa3378f9604e",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-11-30 14:39:37 UTC"
       }
     ]
   }

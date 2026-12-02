@@ -1517,7 +1517,7 @@
     "associated_groups": [],
     "common_name": "MacSync",
     "description": "According to Zscaler, MacSync (also tracked as MacSync Stealer) is a macOS information stealer likely developed by a Russian-speaking threat actor, as evidenced by Russian-language comments found in its third-stage AppleScript payload. It is distributed through a multi-stage ClickFix campaign that abuses shared Claude chats, ultimately delivering the core stealer via osascript, which leaves no file trace on disk. Its capabilities include stealing keychain data, browser credentials, cookies, and autofill information from Chromium- and Gecko-based browsers, harvesting cryptocurrency wallet data (both browser extensions and desktop applications), and collecting sensitive files such as cloud keys, shell history, and high-value documents, all of which are compressed and exfiltrated in 10MB HTTP PUT chunks. The malware also implements persistence by appending a curl command to ~/.zshrc, prompts the user for full disk access, and may drop additional trojanized payloads targeting hardware-wallet users.",
-    "enriched_at": "2026-09-02T17:15:15.571020+00:00",
+    "enriched_at": "2026-12-02T11:56:21.934384+00:00",
     "source": "malpedia",
     "status": "ok"
   },
@@ -4528,7 +4528,7 @@
     ],
     "common_name": "Rhadamanthys",
     "description": "According to PCrisk, Rhadamanthys is a stealer-type malware, and as its name implies - it is designed to extract data from infected machines.\r\n\r\nAt the time of writing, this malware is spread through malicious websites mirroring those of genuine software such as AnyDesk, Zoom, Notepad++, and others. Rhadamanthys is downloaded alongside the real program, thus diminishing immediate user suspicion. These sites were promoted through Google ads, which superseded the legitimate search results on the Google search engine.",
-    "enriched_at": "2026-07-20T15:29:38.421883+00:00",
+    "enriched_at": "2026-12-02T11:56:20.481017+00:00",
     "source": "malpedia",
     "status": "ok"
   },
@@ -4864,6 +4864,15 @@
     "common_name": "SprySOCKS",
     "description": "According to ESET, SprySOCKS is a backdoor originally developed for Linux and later ported to Windows, implemented as DLLs whose code is based on the open-source Trochilus RAT and written in a C/C++ style using third\u2011party networking and crypto libraries. The malware supports TCP, UDP, and WebSocket C2 channels and more than 30 commands for system information collection, process and service control, file management, keylogging, and SOCKS proxying. The WIN_DRV Windows variant additionally uses a custom kernel driver to hide processes, files, registry entries, and network connections and to stealthily divert selected TCP traffic to the backdoor. On Windows, SprySOCKS relies on techniques such as encrypted on-disk containers, process injection, abuse of system services and print processors for persistence, and in some cases may be combined with a UEFI bootkit for deeper stealth.",
     "enriched_at": "2026-11-29T21:25:25.513040+00:00",
+    "source": "malpedia",
+    "status": "ok"
+  },
+  "win.stadia": {
+    "alt_names": [],
+    "associated_groups": [],
+    "common_name": "Stadia",
+    "description": "Stadia is a Windows remote access trojan, stealer and loader sold as a subscription (Basic/Team/Pro tiers) since September 2026 by \"plymouth\", the seller previously behind Stealc.\r\n\r\nThe agent is a native C++ (MSVC) executable, built for x86 and x64, that imports only KERNEL32 and resolves all other APIs at runtime by name. Every sensitive string (API names, DLL names, JSON keys, task XML) is stored as Base64(RC4(plaintext)) with a per-build 18-character key placed in `.rdata` immediately after a `00..99` digit-pair table. C2 URLs and the nine install names are stored in plaintext.",
+    "enriched_at": "2026-12-02T11:56:19.084923+00:00",
     "source": "malpedia",
     "status": "ok"
   },

@@ -1,8 +1,8 @@
 {
   "malware_id": "win.njrat",
   "family": "NjRAT",
-  "generated": "2026-12-01T04:05:27.343559+00:00",
-  "recent_window_ioc_count": 63,
+  "generated": "2026-12-02T11:56:57.047162+00:00",
+  "recent_window_ioc_count": 67,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.njrat",
   "description": "RedPacket Security describes NJRat as \"a remote access trojan (RAT) has capabilities to log keystrokes, access the victim's camera, steal credentials stored in browsers, open a reverse shell, upload/download files, view the victim's desktop, perform process, file, and registry manipulations, and capabilities to let the attacker update, uninstall, restart, close, disconnect the RAT and rename its campaign ID. Through the Command & Control (CnC) server software, the attacker has capabilities to create and configure the malware to spread through USB drives.\"\r\n\r\nIt is supposedly popular with actors in the Middle East. Similar to other RATs, many leaked builders may be backdoored.",
   "alt_names": [
@@ -18,16 +18,16 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-08-16",
-      "latest": "2026-11-30"
+      "earliest": "2026-08-25",
+      "latest": "2026-12-02"
     },
     "ioc_type_breakdown": {
       "sha256_hash": 132,
       "md5_hash": 128,
       "sha1_hash": 128,
-      "ip:port": 92,
-      "url": 11,
-      "domain": 9
+      "ip:port": 86,
+      "domain": 15,
+      "url": 11
     },
     "confidence_distribution": {
       "high": 470,
@@ -35,10 +35,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-08-16": 1,
-      "2026-08-19": 1,
-      "2026-08-23": 2,
-      "2026-08-25": 12,
+      "2026-08-25": 10,
       "2026-08-26": 1,
       "2026-08-27": 1,
       "2026-08-31": 1,
@@ -100,7 +97,8 @@
       "2026-11-27": 11,
       "2026-11-28": 3,
       "2026-11-29": 15,
-      "2026-11-30": 10
+      "2026-11-30": 10,
+      "2026-12-02": 6
     },
     "top_ports": [
       {
@@ -128,23 +126,59 @@
         "count": 2
       },
       {
-        "port": "7777",
-        "count": 2
-      },
-      {
-        "port": "8080",
-        "count": 2
-      },
-      {
         "port": "28512",
         "count": 1
       },
       {
         "port": "59981",
         "count": 1
+      },
+      {
+        "port": "3399",
+        "count": 1
+      },
+      {
+        "port": "13391",
+        "count": 1
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "m.sekabet612.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-02 06:44:45 UTC"
+      },
+      {
+        "ioc": "xz.00282.co",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-02 06:44:43 UTC"
+      },
+      {
+        "ioc": "member.zeegame10.vip",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-02 06:44:34 UTC"
+      },
+      {
+        "ioc": "m.jasminbet706.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-02 06:44:33 UTC"
+      },
+      {
+        "ioc": "m.perabet921.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-02 06:44:32 UTC"
+      },
+      {
+        "ioc": "m.nerobet188.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-02 06:44:30 UTC"
+      },
       {
         "ioc": "2224589e87d1b3af539ab4676e0a1e05",
         "type": "md5_hash",
@@ -198,42 +232,6 @@
         "type": "sha256_hash",
         "confidence": 95,
         "first_seen": "2026-11-30 14:39:29 UTC"
-      },
-      {
-        "ioc": "89.190.158.116:28512",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-11-30 05:55:19 UTC"
-      },
-      {
-        "ioc": "159.223.110.159:59981",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-11-29 21:30:04 UTC"
-      },
-      {
-        "ioc": "2faf48b20670747605dd71d5c86b43cd",
-        "type": "md5_hash",
-        "confidence": 95,
-        "first_seen": "2026-11-29 14:27:30 UTC"
-      },
-      {
-        "ioc": "fce991171d0cf3fae5cb7cada449fed706968cae",
-        "type": "sha1_hash",
-        "confidence": 95,
-        "first_seen": "2026-11-29 14:27:29 UTC"
-      },
-      {
-        "ioc": "085e5bd44ca0fd15f69c1ca1669f45d038b90fdfe0d8167db8ae19d38ae59439",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-11-29 14:27:29 UTC"
-      },
-      {
-        "ioc": "a528cd62c82b169d64b70d1a6c5559ec",
-        "type": "md5_hash",
-        "confidence": 95,
-        "first_seen": "2026-11-29 14:27:29 UTC"
       }
     ]
   }
