@@ -1,8 +1,8 @@
 {
   "malware_id": "win.vshell",
   "family": "VShell",
-  "generated": "2026-12-02T11:56:38.871219+00:00",
-  "recent_window_ioc_count": 170,
+  "generated": "2026-12-03T16:00:53.639691+00:00",
+  "recent_window_ioc_count": 227,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell",
   "description": "VShell is an OST framework written in Go, enabling availability of implants for multiple platforms (Windows, Linux, macOS).",
   "alt_names": [],
@@ -10,15 +10,15 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-11-06",
-      "latest": "2026-12-02"
+      "earliest": "2026-11-07",
+      "latest": "2026-12-03"
     },
     "ioc_type_breakdown": {
-      "ip:port": 242,
-      "sha256_hash": 86,
-      "md5_hash": 67,
-      "sha1_hash": 67,
-      "url": 38
+      "ip:port": 249,
+      "sha256_hash": 70,
+      "url": 69,
+      "md5_hash": 56,
+      "sha1_hash": 56
     },
     "confidence_distribution": {
       "high": 490,
@@ -26,12 +26,11 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-11-06": 36,
-      "2026-11-07": 61,
+      "2026-11-07": 33,
       "2026-11-08": 39,
       "2026-11-09": 6,
       "2026-11-10": 2,
-      "2026-11-11": 7,
+      "2026-11-11": 2,
       "2026-11-12": 5,
       "2026-11-13": 8,
       "2026-11-14": 5,
@@ -52,7 +51,8 @@
       "2026-11-29": 14,
       "2026-11-30": 13,
       "2026-12-01": 14,
-      "2026-12-02": 43
+      "2026-12-02": 66,
+      "2026-12-03": 46
     },
     "top_ports": [
       {
@@ -61,131 +61,131 @@
       },
       {
         "port": "80",
-        "count": 27
+        "count": 28
       },
       {
         "port": "8080",
-        "count": 22
+        "count": 23
       },
       {
         "port": "8443",
-        "count": 14
+        "count": 15
       },
       {
         "port": "8082",
-        "count": 10
-      },
-      {
-        "port": "8083",
-        "count": 8
-      },
-      {
-        "port": "443",
-        "count": 8
+        "count": 11
       },
       {
         "port": "8088",
         "count": 7
       },
       {
-        "port": "8085",
-        "count": 6
+        "port": "8083",
+        "count": 7
       },
       {
-        "port": "8090",
+        "port": "443",
+        "count": 7
+      },
+      {
+        "port": "8085",
         "count": 5
+      },
+      {
+        "port": "5454",
+        "count": 4
       }
     ],
     "sample_iocs": [
       {
-        "ioc": "11184d09fa9b8660dce759666b035a6bffa2c315608ad0e16cc0da4f7fea069f",
+        "ioc": "fc7f6dfd520207f9a11fcfcb0874d24d",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-03 15:34:04 UTC"
+      },
+      {
+        "ioc": "72d55718e8afbead666b51edaf777f8f07d78da6",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-03 15:34:04 UTC"
+      },
+      {
+        "ioc": "d2da5bee482b4c22056a2e016db3894e3a5df0185ee86d453a202671a5dd90e7",
         "type": "sha256_hash",
-        "confidence": 90,
-        "first_seen": "2026-12-02 11:01:48 UTC"
+        "confidence": 95,
+        "first_seen": "2026-12-03 15:34:03 UTC"
       },
       {
-        "ioc": "87ee5bb83257199c30758dd61e71ea8d32f4c2d972e56006482a34aa155b4a77",
-        "type": "sha256_hash",
-        "confidence": 90,
-        "first_seen": "2026-12-02 11:01:47 UTC"
+        "ioc": "47.236.204.56:3695",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-03 13:05:06 UTC"
       },
       {
-        "ioc": "http://182.16.98.87:8081/?h=182.16.98.87&p=8081&t=ws&a=a32&stage=true",
+        "ioc": "139.224.72.151:80",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-03 08:05:06 UTC"
+      },
+      {
+        "ioc": "139.159.217.241:20086",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-03 07:05:08 UTC"
+      },
+      {
+        "ioc": "http://182.16.98.87:21/?h=182.16.98.87&p=21&t=ws&a=m64&stage=true",
         "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-02 10:23:06 UTC"
+        "first_seen": "2026-12-03 06:11:08 UTC"
       },
       {
-        "ioc": "http://18.139.222.223:443/?h=18.139.222.223&p=443&t=tcp&a=w64&stage=true",
+        "ioc": "http://182.16.98.87:8081/?h=182.16.98.87&p=8081&t=tcp&a=a32&stage=true",
         "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-02 10:23:05 UTC"
+        "first_seen": "2026-12-03 06:11:07 UTC"
       },
       {
-        "ioc": "http://119.42.148.189:8081/?h=119.42.148.189&p=8081&t=ws&a=a32&stage=true",
+        "ioc": "http://182.16.98.87:21/?h=182.16.98.87&p=21&t=tcp&a=l64&stage=true",
         "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-02 10:23:04 UTC"
+        "first_seen": "2026-12-03 06:11:07 UTC"
       },
       {
-        "ioc": "http://18.139.222.223:443/?h=18.139.222.223&p=443&t=ws&a=w32&stage=true",
+        "ioc": "http://119.42.148.189:8081/?h=119.42.148.189&p=8081&t=ws&a=d64&stage=true",
         "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-02 10:23:04 UTC"
+        "first_seen": "2026-12-03 06:11:06 UTC"
       },
       {
-        "ioc": "http://18.139.222.223:443/?h=18.139.222.223&p=443&t=ws&a=w64&stage=true",
+        "ioc": "http://103.75.190.47:7788/?h=103.75.190.47&p=7788&t=tcp&a=a64&stage=true",
         "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-02 10:23:04 UTC"
+        "first_seen": "2026-12-03 06:11:04 UTC"
       },
       {
-        "ioc": "http://18.139.222.223:443/?h=18.139.222.223&p=443&t=tcp&a=w32&stage=true",
+        "ioc": "http://103.75.190.47:49152/?h=103.75.190.47&p=49152&t=ws&a=d64&stage=true",
         "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-02 10:23:03 UTC"
+        "first_seen": "2026-12-03 06:11:03 UTC"
       },
       {
-        "ioc": "http://110.173.53.99/?h=110.173.53.99&p=80&t=ws&a=a32&stage=true",
+        "ioc": "http://103.75.190.47:7788/?h=103.75.190.47&p=7788&t=tcp&a=a32&stage=true",
         "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-02 10:23:02 UTC"
+        "first_seen": "2026-12-03 06:11:00 UTC"
       },
       {
-        "ioc": "http://120.24.31.212:443/?h=120.24.31.212&p=443&t=tcp&a=w32&stage=true",
+        "ioc": "http://103.75.190.47:49152/?h=103.75.190.47&p=49152&t=tcp&a=m64&stage=true",
         "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-02 10:23:02 UTC"
+        "first_seen": "2026-12-03 06:11:00 UTC"
       },
       {
-        "ioc": "http://124.222.104.163:8084/?h=124.222.104.163&p=8084&t=ws&a=l64&stage=true",
+        "ioc": "http://103.75.190.47:7788/?h=103.75.190.47&p=7788&t=tcp&a=l64&stage=true",
         "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-02 10:23:01 UTC"
-      },
-      {
-        "ioc": "http://120.24.31.212:443/?h=120.24.31.212&p=443&t=ws&a=w32&stage=true",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-02 10:23:01 UTC"
-      },
-      {
-        "ioc": "http://110.173.53.101/?h=110.173.53.101&p=80&t=ws&a=a32&stage=true",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-02 10:23:01 UTC"
-      },
-      {
-        "ioc": "http://8.210.131.228:443/?h=8.210.131.228&p=443&t=tcp&a=w64&stage=true",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-02 10:23:00 UTC"
-      },
-      {
-        "ioc": "http://8.135.46.127:443/?h=8.135.46.127&p=443&t=ws&a=w64&stage=true",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-02 10:23:00 UTC"
+        "first_seen": "2026-12-03 06:10:59 UTC"
       }
     ]
   }
