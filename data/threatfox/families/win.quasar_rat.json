@@ -1,8 +1,8 @@
 {
   "malware_id": "win.quasar_rat",
   "family": "Quasar RAT",
-  "generated": "2026-12-03T16:01:15.515796+00:00",
-  "recent_window_ioc_count": 69,
+  "generated": "2026-12-04T21:34:59.115952+00:00",
+  "recent_window_ioc_count": 64,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.quasar_rat",
   "description": "Quasar RAT is a malware family written in .NET which is used by a variety of attackers. The malware is fully functional and open source, and is often packed to make analysis of the source more difficult.",
   "alt_names": [
@@ -19,15 +19,15 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2025-11-14",
-      "latest": "2026-12-03"
+      "earliest": "2025-08-22",
+      "latest": "2026-12-04"
     },
     "ioc_type_breakdown": {
-      "ip:port": 248,
+      "ip:port": 247,
       "sha256_hash": 82,
+      "domain": 56,
       "md5_hash": 55,
       "sha1_hash": 55,
-      "domain": 55,
       "url": 5
     },
     "confidence_distribution": {
@@ -36,6 +36,8 @@
       "low": 0
     },
     "activity_timeline": {
+      "2025-08-22": 1,
+      "2025-08-25": 1,
       "2025-11-14": 1,
       "2025-11-23": 1,
       "2025-11-25": 1,
@@ -133,7 +135,6 @@
       "2026-11-08": 4,
       "2026-11-09": 1,
       "2026-11-10": 6,
-      "2026-11-12": 3,
       "2026-11-13": 1,
       "2026-11-14": 1,
       "2026-11-15": 1,
@@ -152,23 +153,24 @@
       "2026-11-30": 3,
       "2026-12-01": 1,
       "2026-12-02": 15,
-      "2026-12-03": 3
+      "2026-12-03": 3,
+      "2026-12-04": 1
     },
     "top_ports": [
       {
         "port": "4782",
-        "count": 86
+        "count": 87
       },
       {
         "port": "1604",
         "count": 9
       },
       {
-        "port": "8080",
-        "count": 7
+        "port": "4444",
+        "count": 6
       },
       {
-        "port": "4444",
+        "port": "8080",
         "count": 6
       },
       {
@@ -197,6 +199,12 @@
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "rortyfivev.twilightparadox.com",
+        "type": "domain",
+        "confidence": 75,
+        "first_seen": "2026-12-04 09:05:11 UTC"
+      },
       {
         "ioc": "c6cbf46b607385896cf20a2560537bc1",
         "type": "md5_hash",
@@ -280,12 +288,6 @@
         "type": "domain",
         "confidence": 100,
         "first_seen": "2026-12-02 06:44:27 UTC"
-      },
-      {
-        "ioc": "http://vip.niupilao.vip/payload-tls.bin",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-02 06:44:23 UTC"
       }
     ]
   }
