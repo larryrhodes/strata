@@ -1,8 +1,8 @@
 {
   "malware_id": "win.strelastealer",
   "family": "StrelaStealer",
-  "generated": "2026-11-24T01:08:55.990048+00:00",
-  "recent_window_ioc_count": 74,
+  "generated": "2026-12-05T21:25:58.931537+00:00",
+  "recent_window_ioc_count": 86,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer",
   "description": "According to PCRisk, StrelaStealer seeks to extract email account log-in credentials. At the time of writing, this program targets Microsoft Outlook and Mozilla Thunderbird email clients.\r\n\r\nFollowing successful infiltration, StrelaStealer searches for \"logins.json\" (account/password) and \"key4.db\" (password database) within the \"%APPDATA%\\Thunderbird\\Profiles\\\" directory - by doing so, it can acquire the credentials for Thunderbird.\r\n\r\nAlternatively, if Outlook credentials are targeted - StrelaStealer seeks out the Windows Registry from where it can retrieve the program's key and \"IMAP User\", \"IMAP Server\", as well as the \"IMAP Password\" values. Since the latter is kept in an encrypted form, the malicious program employs the Windows CryptUnprotectData feature to decrypt it prior to exfiltration.",
   "alt_names": [],
@@ -10,12 +10,12 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-10-28",
-      "latest": "2026-11-23"
+      "earliest": "2026-10-25",
+      "latest": "2026-12-05"
     },
     "ioc_type_breakdown": {
-      "domain": 498,
-      "url": 2
+      "domain": 497,
+      "url": 3
     },
     "confidence_distribution": {
       "high": 500,
@@ -23,120 +23,128 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-10-28": 19,
-      "2026-10-29": 27,
-      "2026-10-30": 36,
-      "2026-10-31": 28,
-      "2026-11-01": 20,
-      "2026-11-02": 25,
-      "2026-11-03": 115,
+      "2026-10-25": 20,
+      "2026-10-26": 33,
+      "2026-10-27": 42,
+      "2026-10-28": 37,
+      "2026-10-29": 26,
+      "2026-10-30": 32,
+      "2026-10-31": 23,
+      "2026-11-01": 17,
+      "2026-11-02": 24,
+      "2026-11-03": 17,
       "2026-11-04": 13,
-      "2026-11-05": 8,
-      "2026-11-06": 21,
-      "2026-11-07": 16,
-      "2026-11-08": 6,
+      "2026-11-05": 7,
+      "2026-11-06": 18,
+      "2026-11-07": 10,
+      "2026-11-08": 5,
       "2026-11-09": 7,
       "2026-11-10": 6,
-      "2026-11-11": 77,
       "2026-11-13": 2,
       "2026-11-17": 56,
       "2026-11-18": 3,
       "2026-11-19": 6,
       "2026-11-20": 1,
       "2026-11-21": 7,
-      "2026-11-23": 1
+      "2026-11-23": 1,
+      "2026-11-25": 1,
+      "2026-11-29": 1,
+      "2026-11-30": 26,
+      "2026-12-01": 2,
+      "2026-12-03": 1,
+      "2026-12-05": 56
     },
     "top_ports": [],
     "sample_iocs": [
       {
-        "ioc": "www.torfi.djammari.is",
+        "ioc": "catalinahillsbcs.com",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-11-23 18:07:25 UTC"
+        "first_seen": "2026-12-05 21:20:06 UTC"
       },
       {
-        "ioc": "www.beerstreetfest.it",
+        "ioc": "carlease-miyakonojo.jp",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-11-21 04:22:15 UTC"
+        "first_seen": "2026-12-05 21:10:29 UTC"
       },
       {
-        "ioc": "tokashiki.co.jp",
+        "ioc": "bumradio018.rs",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-11-21 04:22:14 UTC"
+        "first_seen": "2026-12-05 20:57:50 UTC"
       },
       {
-        "ioc": "terredominicaine.com",
+        "ioc": "brcaps.net",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-11-21 04:22:14 UTC"
+        "first_seen": "2026-12-05 20:34:01 UTC"
       },
       {
-        "ioc": "gulnaazgroup.com",
+        "ioc": "bprdutaadiarta.co.id",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-11-21 04:22:14 UTC"
+        "first_seen": "2026-12-05 20:29:06 UTC"
       },
       {
-        "ioc": "goredes.com.mx",
+        "ioc": "botmastermedia.com",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-11-21 04:22:14 UTC"
+        "first_seen": "2026-12-05 20:17:11 UTC"
       },
       {
-        "ioc": "ewik.com.pl",
+        "ioc": "bosna2021.boucek.cz",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-11-21 04:22:14 UTC"
+        "first_seen": "2026-12-05 20:10:32 UTC"
       },
       {
-        "ioc": "boekhoudingemmen.nl",
+        "ioc": "bonus.cuti.page",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-11-21 04:22:14 UTC"
+        "first_seen": "2026-12-05 19:58:37 UTC"
       },
       {
-        "ioc": "kickzorggroep.nl",
+        "ioc": "bombomb.net",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-11-20 09:30:58 UTC"
+        "first_seen": "2026-12-05 19:52:05 UTC"
       },
       {
-        "ioc": "www.nue-immobilien.de",
+        "ioc": "bmpconstrucoes.com.br",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-11-19 14:01:38 UTC"
+        "first_seen": "2026-12-05 19:48:26 UTC"
       },
       {
-        "ioc": "www.formulario.inpulsestore.com.br",
+        "ioc": "blog.melvinyeo.com",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-11-19 13:11:39 UTC"
+        "first_seen": "2026-12-05 19:34:14 UTC"
       },
       {
-        "ioc": "www.bytecraftid.com",
+        "ioc": "blog.jmarrinan.com",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-11-19 07:42:26 UTC"
+        "first_seen": "2026-12-05 19:11:21 UTC"
       },
       {
-        "ioc": "www.braddugdalejr.com",
+        "ioc": "blog.filmmusic.dk",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-11-19 07:21:45 UTC"
+        "first_seen": "2026-12-05 19:03:23 UTC"
       },
       {
-        "ioc": "agentinternational.org",
+        "ioc": "bioneurohealth.com",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-11-19 05:19:34 UTC"
+        "first_seen": "2026-12-05 19:00:25 UTC"
       },
       {
-        "ioc": "szyby.oskar-info.pl",
+        "ioc": "bine.knienieder.com",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-11-19 02:34:06 UTC"
+        "first_seen": "2026-12-05 18:46:47 UTC"
       }
     ]
   }

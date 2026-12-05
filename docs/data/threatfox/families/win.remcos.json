@@ -1,8 +1,8 @@
 {
   "malware_id": "win.remcos",
   "family": "Remcos",
-  "generated": "2026-12-04T21:34:39.497888+00:00",
-  "recent_window_ioc_count": 243,
+  "generated": "2026-12-05T21:25:41.924819+00:00",
+  "recent_window_ioc_count": 240,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos",
   "description": "Remcos (acronym of Remote Control & Surveillance Software) is a commercial Remote Access Tool to remotely control computers.\r\n\r\nRemcos is advertised as legitimate software which can be used for surveillance and penetration testing purposes, but has been used in numerous hacking campaigns.\r\nRemcos, once installed, opens a backdoor on the computer, granting full access to the remote user.\r\nRemcos is developed by the cybersecurity company BreakingSecurity.",
   "alt_names": [
@@ -18,25 +18,22 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-10-26",
-      "latest": "2026-12-04"
+      "earliest": "2026-10-29",
+      "latest": "2026-12-05"
     },
     "ioc_type_breakdown": {
-      "ip:port": 324,
-      "domain": 94,
+      "ip:port": 343,
+      "domain": 75,
       "url": 49,
       "sha256_hash": 33
     },
     "confidence_distribution": {
-      "high": 476,
-      "medium": 24,
+      "high": 475,
+      "medium": 25,
       "low": 0
     },
     "activity_timeline": {
-      "2026-10-26": 14,
-      "2026-10-27": 5,
-      "2026-10-28": 11,
-      "2026-10-29": 13,
+      "2026-10-29": 8,
       "2026-10-30": 8,
       "2026-10-31": 2,
       "2026-11-01": 1,
@@ -70,12 +67,13 @@
       "2026-12-01": 66,
       "2026-12-02": 47,
       "2026-12-03": 36,
-      "2026-12-04": 39
+      "2026-12-04": 39,
+      "2026-12-05": 35
     },
     "top_ports": [
       {
         "port": "2404",
-        "count": 71
+        "count": 60
       },
       {
         "port": "443",
@@ -83,7 +81,15 @@
       },
       {
         "port": "3514",
-        "count": 6
+        "count": 8
+      },
+      {
+        "port": "21947",
+        "count": 7
+      },
+      {
+        "port": "21995",
+        "count": 5
       },
       {
         "port": "14642",
@@ -94,116 +100,108 @@
         "count": 5
       },
       {
+        "port": "21889",
+        "count": 4
+      },
+      {
+        "port": "21909",
+        "count": 4
+      },
+      {
         "port": "21911",
-        "count": 4
-      },
-      {
-        "port": "14647",
-        "count": 4
-      },
-      {
-        "port": "14649",
-        "count": 4
-      },
-      {
-        "port": "14645",
-        "count": 4
-      },
-      {
-        "port": "21931",
         "count": 4
       }
     ],
     "sample_iocs": [
       {
-        "ioc": "8.136.49.197:10443",
+        "ioc": "43.142.141.201:21933",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-04 19:45:55 UTC"
+        "first_seen": "2026-12-05 19:45:17 UTC"
       },
       {
-        "ioc": "64.205.179.88:21995",
+        "ioc": "43.129.87.131:21899",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-04 19:45:48 UTC"
+        "first_seen": "2026-12-05 19:45:15 UTC"
       },
       {
-        "ioc": "47.105.85.156:700",
+        "ioc": "40.183.154.46:444",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-04 19:45:39 UTC"
+        "first_seen": "2026-12-05 19:45:14 UTC"
       },
       {
-        "ioc": "45.63.43.138:443",
+        "ioc": "211.159.223.14:21947",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-04 19:45:34 UTC"
+        "first_seen": "2026-12-05 19:44:38 UTC"
       },
       {
-        "ioc": "43.142.141.201:21895",
+        "ioc": "207.89.18.38:5122",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-04 19:45:23 UTC"
+        "first_seen": "2026-12-05 19:44:36 UTC"
       },
       {
-        "ioc": "43.129.87.131:21929",
+        "ioc": "203.86.123.7:21885",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-04 19:45:22 UTC"
+        "first_seen": "2026-12-05 19:44:33 UTC"
       },
       {
-        "ioc": "211.159.223.14:22007",
+        "ioc": "20.204.61.204:21995",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-04 19:44:43 UTC"
+        "first_seen": "2026-12-05 19:44:31 UTC"
       },
       {
-        "ioc": "211.159.223.14:21911",
+        "ioc": "199.190.45.20:22007",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-04 19:44:42 UTC"
+        "first_seen": "2026-12-05 19:44:28 UTC"
       },
       {
-        "ioc": "203.86.123.7:21909",
+        "ioc": "180.184.140.46:10443",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-04 19:44:38 UTC"
+        "first_seen": "2026-12-05 19:44:13 UTC"
       },
       {
-        "ioc": "20.204.61.204:21897",
+        "ioc": "154.39.97.60:3514",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-04 19:44:35 UTC"
+        "first_seen": "2026-12-05 19:43:53 UTC"
       },
       {
-        "ioc": "199.190.45.20:21987",
+        "ioc": "154.39.97.50:3514",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-04 19:44:32 UTC"
+        "first_seen": "2026-12-05 19:43:53 UTC"
       },
       {
-        "ioc": "196.251.102.41:1114",
+        "ioc": "150.129.42.197:21905",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-04 19:44:28 UTC"
+        "first_seen": "2026-12-05 19:43:34 UTC"
       },
       {
-        "ioc": "162.128.72.203:21989",
+        "ioc": "129.28.26.202:21947",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-04 19:44:03 UTC"
+        "first_seen": "2026-12-05 19:43:22 UTC"
       },
       {
-        "ioc": "162.128.165.11:21911",
+        "ioc": "123.207.71.183:21889",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-04 19:44:02 UTC"
+        "first_seen": "2026-12-05 19:43:18 UTC"
       },
       {
-        "ioc": "116.169.115.231:5507",
+        "ioc": "106.13.248.97:39641",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-04 19:43:19 UTC"
+        "first_seen": "2026-12-05 19:43:11 UTC"
       }
     ]
   }

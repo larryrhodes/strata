@@ -1,8 +1,8 @@
 {
   "malware_id": "win.asyncrat",
   "family": "AsyncRAT",
-  "generated": "2026-12-04T21:34:55.023516+00:00",
-  "recent_window_ioc_count": 78,
+  "generated": "2026-12-05T21:26:01.635728+00:00",
+  "recent_window_ioc_count": 79,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.asyncrat",
   "description": "AsyncRAT is a Remote Access Tool (RAT) designed to remotely monitor and control other computers through a secure encrypted connection. It is an open source remote administration tool, however, it could also be used maliciously because it provides functionality such as keylogger, remote desktop control, and many other functions that may cause harm to the victim\u2019s computer. In addition, AsyncRAT can be delivered via various methods such as spear-phishing, malvertising, exploit kit and other techniques.",
   "alt_names": [],
@@ -11,13 +11,13 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-11-02",
-      "latest": "2026-12-04"
+      "latest": "2026-12-05"
     },
     "ioc_type_breakdown": {
-      "ip:port": 328,
+      "ip:port": 326,
       "sha256_hash": 48,
-      "md5_hash": 40,
-      "sha1_hash": 40,
+      "md5_hash": 41,
+      "sha1_hash": 41,
       "domain": 33,
       "url": 11
     },
@@ -27,7 +27,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-11-02": 22,
+      "2026-11-02": 17,
       "2026-11-03": 10,
       "2026-11-04": 14,
       "2026-11-05": 4,
@@ -38,7 +38,7 @@
       "2026-11-10": 19,
       "2026-11-11": 12,
       "2026-11-12": 15,
-      "2026-11-13": 7,
+      "2026-11-13": 6,
       "2026-11-14": 7,
       "2026-11-15": 8,
       "2026-11-16": 9,
@@ -59,12 +59,13 @@
       "2026-12-01": 10,
       "2026-12-02": 18,
       "2026-12-03": 9,
-      "2026-12-04": 6
+      "2026-12-04": 6,
+      "2026-12-05": 6
     },
     "top_ports": [
       {
         "port": "6606",
-        "count": 27
+        "count": 26
       },
       {
         "port": "7707",
@@ -72,11 +73,11 @@
       },
       {
         "port": "8808",
-        "count": 22
+        "count": 21
       },
       {
         "port": "443",
-        "count": 12
+        "count": 13
       },
       {
         "port": "8080",
@@ -99,11 +100,47 @@
         "count": 4
       },
       {
-        "port": "7777",
+        "port": "2030",
         "count": 4
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "88055a57a7eaf955b0e1e8ffa02fa94a",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-05 16:32:57 UTC"
+      },
+      {
+        "ioc": "b15e7b4920a4922068a74a192923d9a9ede58289",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-05 16:32:57 UTC"
+      },
+      {
+        "ioc": "103.112.97.60:8808",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-05 13:05:05 UTC"
+      },
+      {
+        "ioc": "77f2f4dc1ea9a7974485bfa75f22141dfd2e23085cd7352a1b1370e3a9a469ad",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-05 11:02:21 UTC"
+      },
+      {
+        "ioc": "wipbet400.com",
+        "type": "domain",
+        "confidence": 75,
+        "first_seen": "2026-12-05 10:45:13 UTC"
+      },
+      {
+        "ioc": "168.93.198.19:443",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-05 05:09:12 UTC"
+      },
       {
         "ioc": "38.246.94.57:7707",
         "type": "ip:port",
@@ -157,42 +194,6 @@
         "type": "url",
         "confidence": 90,
         "first_seen": "2026-12-03 20:59:40 UTC"
-      },
-      {
-        "ioc": "65a576581078ba89f79b1b3f7033776a",
-        "type": "md5_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-03 15:34:10 UTC"
-      },
-      {
-        "ioc": "0d4f4b381b6b79f30b4a690aa0b47e75cb0cceb1",
-        "type": "sha1_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-03 15:34:10 UTC"
-      },
-      {
-        "ioc": "07e3fb1ab64b52ccd31861c4d64e3caed4e877094fe265b01425452cbbe395d3",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-03 15:34:10 UTC"
-      },
-      {
-        "ioc": "128.90.59.134:6161",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-03 10:12:17 UTC"
-      },
-      {
-        "ioc": "version.ydns.eu",
-        "type": "domain",
-        "confidence": 75,
-        "first_seen": "2026-12-03 10:10:16 UTC"
-      },
-      {
-        "ioc": "mayo2020.duckdns.org",
-        "type": "domain",
-        "confidence": 75,
-        "first_seen": "2026-12-03 08:25:13 UTC"
       }
     ]
   }
