@@ -1,0 +1,187 @@
+{
+  "malware_id": "win.amadey",
+  "family": "Amadey",
+  "generated": "2026-12-06T21:26:49.560928+00:00",
+  "recent_window_ioc_count": 137,
+  "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.amadey",
+  "description": "Amadey is a botnet that appeared around October 2018 and is being sold for about $500 on Russian-speaking hacking forums. It periodically sends information about the system and installed AV software to its C2 server and polls to receive orders from it. Its main functionality is that it can load other payloads (called \"tasks\") for all or specifically targeted computers compromised by the malware.",
+  "alt_names": [],
+  "associated_groups": [],
+  "stats": {
+    "total_iocs": 128,
+    "date_range": {
+      "earliest": "2021-08-18",
+      "latest": "2026-12-04"
+    },
+    "ioc_type_breakdown": {
+      "url": 36,
+      "sha256_hash": 35,
+      "md5_hash": 20,
+      "sha1_hash": 20,
+      "domain": 9,
+      "ip:port": 8
+    },
+    "confidence_distribution": {
+      "high": 112,
+      "medium": 16,
+      "low": 0
+    },
+    "activity_timeline": {
+      "2021-08-18": 1,
+      "2021-09-28": 1,
+      "2021-12-24": 1,
+      "2023-04-26": 1,
+      "2023-11-21": 1,
+      "2024-05-30": 2,
+      "2024-06-22": 1,
+      "2024-07-10": 1,
+      "2024-08-25": 1,
+      "2024-09-28": 1,
+      "2025-06-05": 1,
+      "2025-10-10": 1,
+      "2025-11-12": 1,
+      "2026-02-05": 1,
+      "2026-04-23": 1,
+      "2026-04-26": 2,
+      "2026-06-05": 1,
+      "2026-06-06": 2,
+      "2026-06-09": 2,
+      "2026-06-13": 3,
+      "2026-06-16": 2,
+      "2026-06-20": 3,
+      "2026-06-26": 3,
+      "2026-06-28": 2,
+      "2026-06-29": 3,
+      "2026-07-08": 2,
+      "2026-07-19": 2,
+      "2026-07-20": 6,
+      "2026-07-24": 3,
+      "2026-08-01": 6,
+      "2026-08-10": 2,
+      "2026-08-25": 6,
+      "2026-08-28": 3,
+      "2026-09-02": 3,
+      "2026-09-10": 1,
+      "2026-09-11": 1,
+      "2026-09-12": 6,
+      "2026-09-14": 1,
+      "2026-09-20": 1,
+      "2026-09-21": 1,
+      "2026-09-30": 3,
+      "2026-10-01": 1,
+      "2026-10-09": 2,
+      "2026-10-13": 1,
+      "2026-10-15": 4,
+      "2026-10-17": 3,
+      "2026-10-18": 1,
+      "2026-10-24": 1,
+      "2026-10-25": 9,
+      "2026-11-01": 1,
+      "2026-11-15": 2,
+      "2026-11-16": 3,
+      "2026-11-17": 2,
+      "2026-11-25": 7,
+      "2026-11-28": 1,
+      "2026-12-03": 3,
+      "2026-12-04": 1
+    },
+    "top_ports": [
+      {
+        "port": "80",
+        "count": 8
+      }
+    ],
+    "sample_iocs": [
+      {
+        "ioc": "http://62.60.226.140/amka/file.exe",
+        "type": "url",
+        "confidence": 90,
+        "first_seen": "2026-12-04 19:28:00 UTC"
+      },
+      {
+        "ioc": "https://au-cdn.action1.com/builtin/00000000-0000-0000-0000-000000000000_0000000000000_builtin/file.dat",
+        "type": "url",
+        "confidence": 90,
+        "first_seen": "2026-12-03 20:59:54 UTC"
+      },
+      {
+        "ioc": "https://eu-cdn.action1.com/builtin/00000000-0000-0000-0000-000000000000_0000000000000_builtin/file.dat",
+        "type": "url",
+        "confidence": 90,
+        "first_seen": "2026-12-03 20:59:53 UTC"
+      },
+      {
+        "ioc": "https://us-cdn.action1.com/builtin/00000000-0000-0000-0000-000000000000_0000000000000_builtin/file.dat",
+        "type": "url",
+        "confidence": 90,
+        "first_seen": "2026-12-03 20:59:52 UTC"
+      },
+      {
+        "ioc": "315d8f38446fe6ef75493116fe3104d1c512c9ebbed76dec87a5204521ecbc37",
+        "type": "sha256_hash",
+        "confidence": 90,
+        "first_seen": "2026-11-28 03:01:10 UTC"
+      },
+      {
+        "ioc": "http://62.60.226.140/files/com/kliulij.exe",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-25 06:24:13 UTC"
+      },
+      {
+        "ioc": "http://62.60.226.140/vid/random.exe",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-25 06:24:12 UTC"
+      },
+      {
+        "ioc": "http://62.60.226.140/test/random.exe",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-25 06:24:12 UTC"
+      },
+      {
+        "ioc": "http://62.60.226.140/files/unique2/file.exe",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-25 06:24:12 UTC"
+      },
+      {
+        "ioc": "http://62.60.226.140/files/sad/file.exe",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-25 06:24:11 UTC"
+      },
+      {
+        "ioc": "https://b2b.gojegpot.com/+YLZtDN3noVQ4N2My/index.php",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-25 06:24:09 UTC"
+      },
+      {
+        "ioc": "http://45.115.27.47/+4_hTj20y86JkY2Fi/index.php",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-25 06:24:09 UTC"
+      },
+      {
+        "ioc": "http://128.140.83.36/+4_hTj20y86JkY2Fi/index.php",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-11-17 09:07:31 UTC"
+      },
+      {
+        "ioc": "128.140.83.36:80",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-11-17 09:07:15 UTC"
+      },
+      {
+        "ioc": "d5f75dd55e324cc65a87720f458ca3df",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-11-16 16:28:46 UTC"
+      }
+    ]
+  }
+}

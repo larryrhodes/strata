@@ -1,8 +1,8 @@
 {
   "malware_id": "win.strelastealer",
   "family": "StrelaStealer",
-  "generated": "2026-12-05T21:25:58.931537+00:00",
-  "recent_window_ioc_count": 86,
+  "generated": "2026-12-06T21:26:39.661969+00:00",
+  "recent_window_ioc_count": 273,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer",
   "description": "According to PCRisk, StrelaStealer seeks to extract email account log-in credentials. At the time of writing, this program targets Microsoft Outlook and Mozilla Thunderbird email clients.\r\n\r\nFollowing successful infiltration, StrelaStealer searches for \"logins.json\" (account/password) and \"key4.db\" (password database) within the \"%APPDATA%\\Thunderbird\\Profiles\\\" directory - by doing so, it can acquire the credentials for Thunderbird.\r\n\r\nAlternatively, if Outlook credentials are targeted - StrelaStealer seeks out the Windows Registry from where it can retrieve the program's key and \"IMAP User\", \"IMAP Server\", as well as the \"IMAP Password\" values. Since the latter is kept in an encrypted form, the malicious program employs the Windows CryptUnprotectData feature to decrypt it prior to exfiltration.",
   "alt_names": [],
@@ -10,12 +10,12 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-10-25",
-      "latest": "2026-12-05"
+      "earliest": "2026-10-30",
+      "latest": "2026-12-06"
     },
     "ioc_type_breakdown": {
-      "domain": 497,
-      "url": 3
+      "domain": 498,
+      "url": 2
     },
     "confidence_distribution": {
       "high": 500,
@@ -23,16 +23,11 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-10-25": 20,
-      "2026-10-26": 33,
-      "2026-10-27": 42,
-      "2026-10-28": 37,
-      "2026-10-29": 26,
-      "2026-10-30": 32,
+      "2026-10-30": 1,
       "2026-10-31": 23,
       "2026-11-01": 17,
       "2026-11-02": 24,
-      "2026-11-03": 17,
+      "2026-11-03": 18,
       "2026-11-04": 13,
       "2026-11-05": 7,
       "2026-11-06": 18,
@@ -52,99 +47,100 @@
       "2026-11-30": 26,
       "2026-12-01": 2,
       "2026-12-03": 1,
-      "2026-12-05": 56
+      "2026-12-05": 73,
+      "2026-12-06": 171
     },
     "top_ports": [],
     "sample_iocs": [
       {
-        "ioc": "catalinahillsbcs.com",
+        "ioc": "repassesbr.com.br",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-12-05 21:20:06 UTC"
+        "first_seen": "2026-12-06 21:11:44 UTC"
       },
       {
-        "ioc": "carlease-miyakonojo.jp",
+        "ioc": "renoveacabamentos.com.br",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-12-05 21:10:29 UTC"
+        "first_seen": "2026-12-06 21:00:09 UTC"
       },
       {
-        "ioc": "bumradio018.rs",
+        "ioc": "recogesrl.it",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-12-05 20:57:50 UTC"
+        "first_seen": "2026-12-06 20:46:27 UTC"
       },
       {
-        "ioc": "brcaps.net",
+        "ioc": "recimass.cl",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-12-05 20:34:01 UTC"
+        "first_seen": "2026-12-06 20:39:50 UTC"
       },
       {
-        "ioc": "bprdutaadiarta.co.id",
+        "ioc": "rebeccaparry.co.uk",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-12-05 20:29:06 UTC"
+        "first_seen": "2026-12-06 20:26:17 UTC"
       },
       {
-        "ioc": "botmastermedia.com",
+        "ioc": "raptureinsight.patchdriverdevelopment.ca",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-12-05 20:17:11 UTC"
+        "first_seen": "2026-12-06 20:18:04 UTC"
       },
       {
-        "ioc": "bosna2021.boucek.cz",
+        "ioc": "qrpoint.io",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-12-05 20:10:32 UTC"
+        "first_seen": "2026-12-06 20:00:18 UTC"
       },
       {
-        "ioc": "bonus.cuti.page",
+        "ioc": "qpostex.com",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-12-05 19:58:37 UTC"
+        "first_seen": "2026-12-06 19:55:05 UTC"
       },
       {
-        "ioc": "bombomb.net",
+        "ioc": "puntakana.dcusp.com",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-12-05 19:52:05 UTC"
+        "first_seen": "2026-12-06 19:35:12 UTC"
       },
       {
-        "ioc": "bmpconstrucoes.com.br",
+        "ioc": "publica.w3i.app",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-12-05 19:48:26 UTC"
+        "first_seen": "2026-12-06 19:30:35 UTC"
       },
       {
-        "ioc": "blog.melvinyeo.com",
+        "ioc": "przychodniavivet.pl",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-12-05 19:34:14 UTC"
+        "first_seen": "2026-12-06 19:16:45 UTC"
       },
       {
-        "ioc": "blog.jmarrinan.com",
+        "ioc": "przychodnia-saluber.pl",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-12-05 19:11:21 UTC"
+        "first_seen": "2026-12-06 19:10:36 UTC"
       },
       {
-        "ioc": "blog.filmmusic.dk",
+        "ioc": "profi-therm.ro",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-12-05 19:03:23 UTC"
+        "first_seen": "2026-12-06 18:47:03 UTC"
       },
       {
-        "ioc": "bioneurohealth.com",
+        "ioc": "pro.prd.ru",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-12-05 19:00:25 UTC"
+        "first_seen": "2026-12-06 18:46:36 UTC"
       },
       {
-        "ioc": "bine.knienieder.com",
+        "ioc": "printhustle.ro",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-12-05 18:46:47 UTC"
+        "first_seen": "2026-12-06 18:34:00 UTC"
       }
     ]
   }
