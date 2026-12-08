@@ -1,0 +1,135 @@
+{
+  "malware_id": "vbs.gammaload",
+  "family": "GammaLoad",
+  "generated": "2026-12-08T03:07:29.015776+00:00",
+  "recent_window_ioc_count": 249,
+  "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/vbs.gammaload",
+  "description": "According to HarfangLab, GammaLoad is a second-stage VBScript/HTA payload that serves as a persistent beacon and downloader for the next payload. It runs in a two-layer VBScript framework, with an outer installer enabling RunOnce-style persistence and the inner layer using MSXML2.XMLHTTP to beacon to its C2 over Cloudflare-proxied infrastructure.",
+  "alt_names": [],
+  "associated_groups": [
+    "Gamaredon Group"
+  ],
+  "stats": {
+    "total_iocs": 259,
+    "date_range": {
+      "earliest": "2026-10-17",
+      "latest": "2026-12-07"
+    },
+    "ioc_type_breakdown": {
+      "domain": 226,
+      "ip:port": 33
+    },
+    "confidence_distribution": {
+      "high": 259,
+      "medium": 0,
+      "low": 0
+    },
+    "activity_timeline": {
+      "2026-10-17": 1,
+      "2026-11-16": 9,
+      "2026-12-07": 249
+    },
+    "top_ports": [
+      {
+        "port": "80",
+        "count": 31
+      },
+      {
+        "port": "443",
+        "count": 2
+      }
+    ],
+    "sample_iocs": [
+      {
+        "ioc": "168.100.8.18:80",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-07 07:00:16 UTC"
+      },
+      {
+        "ioc": "168.100.8.99:80",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-07 07:00:16 UTC"
+      },
+      {
+        "ioc": "45.61.136.242:80",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-07 07:00:15 UTC"
+      },
+      {
+        "ioc": "162.33.179.77:80",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-07 07:00:15 UTC"
+      },
+      {
+        "ioc": "65.20.97.33:80",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-07 07:00:14 UTC"
+      },
+      {
+        "ioc": "144.202.84.159:80",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-07 07:00:14 UTC"
+      },
+      {
+        "ioc": "108.61.165.150:80",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-07 07:00:14 UTC"
+      },
+      {
+        "ioc": "104.156.244.102:80",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-07 07:00:12 UTC"
+      },
+      {
+        "ioc": "66.42.61.74:80",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-07 07:00:11 UTC"
+      },
+      {
+        "ioc": "64.95.13.27:80",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-07 07:00:11 UTC"
+      },
+      {
+        "ioc": "70.34.208.87:80",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-07 07:00:10 UTC"
+      },
+      {
+        "ioc": "64.95.11.23:80",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-07 07:00:10 UTC"
+      },
+      {
+        "ioc": "65.38.121.82:80",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-07 07:00:09 UTC"
+      },
+      {
+        "ioc": "70.34.243.75:80",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-07 07:00:09 UTC"
+      },
+      {
+        "ioc": "45.76.60.229:80",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-07 07:00:08 UTC"
+      }
+    ]
+  }
+}

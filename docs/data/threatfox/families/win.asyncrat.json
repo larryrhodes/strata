@@ -1,8 +1,8 @@
 {
   "malware_id": "win.asyncrat",
   "family": "AsyncRAT",
-  "generated": "2026-12-06T21:26:54.980382+00:00",
-  "recent_window_ioc_count": 77,
+  "generated": "2026-12-08T03:07:40.301516+00:00",
+  "recent_window_ioc_count": 71,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.asyncrat",
   "description": "AsyncRAT is a Remote Access Tool (RAT) designed to remotely monitor and control other computers through a secure encrypted connection. It is an open source remote administration tool, however, it could also be used maliciously because it provides functionality such as keylogger, remote desktop control, and many other functions that may cause harm to the victim\u2019s computer. In addition, AsyncRAT can be delivered via various methods such as spear-phishing, malvertising, exploit kit and other techniques.",
   "alt_names": [],
@@ -11,23 +11,23 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-11-03",
-      "latest": "2026-12-06"
+      "latest": "2026-12-07"
     },
     "ioc_type_breakdown": {
-      "ip:port": 335,
+      "ip:port": 336,
       "sha256_hash": 46,
       "md5_hash": 37,
       "sha1_hash": 37,
-      "domain": 34,
+      "domain": 33,
       "url": 11
     },
     "confidence_distribution": {
-      "high": 294,
-      "medium": 206,
+      "high": 293,
+      "medium": 207,
       "low": 0
     },
     "activity_timeline": {
-      "2026-11-03": 8,
+      "2026-11-03": 7,
       "2026-11-04": 14,
       "2026-11-05": 4,
       "2026-11-06": 8,
@@ -60,7 +60,8 @@
       "2026-12-03": 9,
       "2026-12-04": 6,
       "2026-12-05": 6,
-      "2026-12-06": 21
+      "2026-12-06": 21,
+      "2026-12-07": 1
     },
     "top_ports": [
       {
@@ -68,12 +69,12 @@
         "count": 24
       },
       {
-        "port": "7707",
+        "port": "8808",
         "count": 23
       },
       {
-        "port": "8808",
-        "count": 22
+        "port": "7707",
+        "count": 23
       },
       {
         "port": "443",
@@ -105,6 +106,12 @@
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "140.235.17.125:8808",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-07 05:09:24 UTC"
+      },
       {
         "ioc": "201.171.167.100:8808",
         "type": "ip:port",
@@ -188,12 +195,6 @@
         "type": "ip:port",
         "confidence": 50,
         "first_seen": "2026-12-06 05:08:54 UTC"
-      },
-      {
-        "ioc": "84.247.187.47:7770",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-06 05:08:52 UTC"
       }
     ]
   }

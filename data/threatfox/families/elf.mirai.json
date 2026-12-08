@@ -1,8 +1,8 @@
 {
   "malware_id": "elf.mirai",
   "family": "Mirai",
-  "generated": "2026-12-06T21:26:30.442111+00:00",
-  "recent_window_ioc_count": 1051,
+  "generated": "2026-12-08T03:07:15.203264+00:00",
+  "recent_window_ioc_count": 1079,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai",
   "description": "Mirai is one of the first significant botnets targeting exposed networking devices running Linux. Found in August 2016 by MalwareMustDie, its name means \"future\" in Japanese. Nowadays it targets a wide range of networked embedded devices such as IP cameras, home routers (many vendors involved), and other IoT devices. Since the source code was published on \"Hack Forums\" many variants of the Mirai family appeared, infecting mostly home networks all around the world.",
   "alt_names": [
@@ -13,23 +13,25 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-12-04",
-      "latest": "2026-12-06"
+      "latest": "2026-12-08"
     },
     "ioc_type_breakdown": {
-      "sha256_hash": 381,
-      "ip:port": 60,
-      "url": 49,
+      "sha256_hash": 364,
+      "ip:port": 68,
+      "url": 58,
       "domain": 10
     },
     "confidence_distribution": {
-      "high": 468,
-      "medium": 31,
+      "high": 461,
+      "medium": 38,
       "low": 1
     },
     "activity_timeline": {
-      "2026-12-04": 230,
+      "2026-12-04": 133,
       "2026-12-05": 173,
-      "2026-12-06": 97
+      "2026-12-06": 97,
+      "2026-12-07": 88,
+      "2026-12-08": 9
     },
     "top_ports": [
       {
@@ -39,6 +41,10 @@
       {
         "port": "6969",
         "count": 4
+      },
+      {
+        "port": "90",
+        "count": 3
       },
       {
         "port": "40053",
@@ -67,102 +73,98 @@
       {
         "port": "80",
         "count": 2
-      },
-      {
-        "port": "90",
-        "count": 2
       }
     ],
     "sample_iocs": [
       {
-        "ioc": "196.189.104.106:25714",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-06 18:41:08 UTC"
-      },
-      {
-        "ioc": "http://198.2.85.207:34965/bin.sh",
-        "type": "url",
-        "confidence": 75,
-        "first_seen": "2026-12-06 18:19:27 UTC"
-      },
-      {
-        "ioc": "http://84.214.80.208:51296/i",
-        "type": "url",
-        "confidence": 75,
-        "first_seen": "2026-12-06 18:19:26 UTC"
-      },
-      {
-        "ioc": "http://198.2.85.207:34965/i",
-        "type": "url",
-        "confidence": 75,
-        "first_seen": "2026-12-06 18:19:25 UTC"
-      },
-      {
-        "ioc": "6218af816698689f1fe43a9ba0b4d3aa260b86a187d8c91487285c1f276d6fb0",
+        "ioc": "f3a9f3c62cf1fb3756996f6aa02aec4a83b31e84a11ff28987db912d527fc7a0",
         "type": "sha256_hash",
         "confidence": 90,
-        "first_seen": "2026-12-06 16:02:37 UTC"
+        "first_seen": "2026-12-08 03:02:56 UTC"
       },
       {
-        "ioc": "ff2324af00ee63f98bd4dfe10371351cac393a85f7c8cc53d270e4d59ee86a01",
+        "ioc": "6b251571e139d9c004b57de890917f84ee112a119e33a3d490e0010077ef2bd0",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-08 03:02:54 UTC"
+      },
+      {
+        "ioc": "http://82.89.242.50:41297/i",
+        "type": "url",
+        "confidence": 75,
+        "first_seen": "2026-12-08 00:19:16 UTC"
+      },
+      {
+        "ioc": "http://123.147.97.0:52809/i",
+        "type": "url",
+        "confidence": 75,
+        "first_seen": "2026-12-08 00:19:15 UTC"
+      },
+      {
+        "ioc": "http://183.188.149.241:33025/i",
+        "type": "url",
+        "confidence": 75,
+        "first_seen": "2026-12-08 00:19:14 UTC"
+      },
+      {
+        "ioc": "http://124.6.167.113:55121/i",
+        "type": "url",
+        "confidence": 75,
+        "first_seen": "2026-12-08 00:19:14 UTC"
+      },
+      {
+        "ioc": "http://112.250.137.138:34463/i",
+        "type": "url",
+        "confidence": 75,
+        "first_seen": "2026-12-08 00:19:13 UTC"
+      },
+      {
+        "ioc": "http://163.142.84.72:34472/i",
+        "type": "url",
+        "confidence": 75,
+        "first_seen": "2026-12-08 00:19:11 UTC"
+      },
+      {
+        "ioc": "http://163.142.78.1:58330/i",
+        "type": "url",
+        "confidence": 75,
+        "first_seen": "2026-12-08 00:19:11 UTC"
+      },
+      {
+        "ioc": "ef8a710960af85d659b691d75cf08066638dace4612ce85e2dbd147c5aefd967",
         "type": "sha256_hash",
         "confidence": 90,
-        "first_seen": "2026-12-06 15:02:36 UTC"
+        "first_seen": "2026-12-07 21:02:49 UTC"
       },
       {
-        "ioc": "152.32.218.45:30253",
+        "ioc": "http://42.239.190.228:35231/bin.sh",
+        "type": "url",
+        "confidence": 75,
+        "first_seen": "2026-12-07 18:19:09 UTC"
+      },
+      {
+        "ioc": "http://42.239.190.228:35231/i",
+        "type": "url",
+        "confidence": 75,
+        "first_seen": "2026-12-07 18:19:07 UTC"
+      },
+      {
+        "ioc": "123.147.97.0:52809",
         "type": "ip:port",
         "confidence": 50,
-        "first_seen": "2026-12-06 12:39:12 UTC"
+        "first_seen": "2026-12-07 17:50:59 UTC"
       },
       {
-        "ioc": "152.32.159.78:30253",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-06 12:39:11 UTC"
-      },
-      {
-        "ioc": "103.163.214.181:30253",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-06 12:39:11 UTC"
-      },
-      {
-        "ioc": "103.163.214.195:30253",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-06 12:39:11 UTC"
-      },
-      {
-        "ioc": "152.32.251.63:30253",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-06 12:39:10 UTC"
-      },
-      {
-        "ioc": "103.163.214.201:30253",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-06 12:39:10 UTC"
-      },
-      {
-        "ioc": "118.193.68.148:30253",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-06 12:39:09 UTC"
-      },
-      {
-        "ioc": "107.150.98.56:30253",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-06 12:39:09 UTC"
-      },
-      {
-        "ioc": "82.153.68.113:8080",
-        "type": "ip:port",
+        "ioc": "0554f1ce7a2bc992c9378859f4a1da208fb3075a33756722541676c9b4e11593",
+        "type": "sha256_hash",
         "confidence": 90,
-        "first_seen": "2026-12-06 12:39:05 UTC"
+        "first_seen": "2026-12-07 14:02:46 UTC"
+      },
+      {
+        "ioc": "ae9afd87c202aadd1f5fe2987ec929ca8905b9f09ca28ac130c0a6bc27ff6801",
+        "type": "sha256_hash",
+        "confidence": 90,
+        "first_seen": "2026-12-07 12:36:09 UTC"
       }
     ]
   }
