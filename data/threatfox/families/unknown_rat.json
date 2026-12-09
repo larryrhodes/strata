@@ -1,8 +1,8 @@
 {
   "malware_id": "unknown_rat",
   "family": "Unknown RAT",
-  "generated": "2026-12-08T03:07:27.798693+00:00",
-  "recent_window_ioc_count": 251,
+  "generated": "2026-12-09T00:15:54.665380+00:00",
+  "recent_window_ioc_count": 253,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat",
   "description": null,
   "alt_names": [],
@@ -10,24 +10,22 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-10-25",
+      "earliest": "2026-10-27",
       "latest": "2026-12-08"
     },
     "ioc_type_breakdown": {
       "url": 224,
-      "ip:port": 127,
-      "domain": 100,
-      "sha256_hash": 49
+      "ip:port": 124,
+      "domain": 101,
+      "sha256_hash": 51
     },
     "confidence_distribution": {
-      "high": 478,
-      "medium": 22,
+      "high": 481,
+      "medium": 19,
       "low": 0
     },
     "activity_timeline": {
-      "2026-10-25": 2,
-      "2026-10-26": 3,
-      "2026-10-27": 15,
+      "2026-10-27": 10,
       "2026-10-28": 4,
       "2026-10-29": 6,
       "2026-10-30": 8,
@@ -66,16 +64,16 @@
       "2026-12-05": 10,
       "2026-12-06": 53,
       "2026-12-07": 78,
-      "2026-12-08": 1
+      "2026-12-08": 11
     },
     "top_ports": [
       {
         "port": "443",
-        "count": 30
+        "count": 28
       },
       {
         "port": "8041",
-        "count": 19
+        "count": 20
       },
       {
         "port": "8080",
@@ -94,10 +92,6 @@
         "count": 4
       },
       {
-        "port": "80",
-        "count": 4
-      },
-      {
         "port": "8787",
         "count": 2
       },
@@ -106,11 +100,75 @@
         "count": 2
       },
       {
-        "port": "4444",
+        "port": "80",
+        "count": 2
+      },
+      {
+        "port": "9000",
         "count": 2
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "68361103a884069913819b561c5656eaf989ed1d531cb1c10371b87c24fea13f",
+        "type": "sha256_hash",
+        "confidence": 100,
+        "first_seen": "2026-12-08 21:02:30 UTC"
+      },
+      {
+        "ioc": "4300add5fafc725e04b7d8a7225ced31605ab015f1d923277e66f1863b9dfd12",
+        "type": "sha256_hash",
+        "confidence": 100,
+        "first_seen": "2026-12-08 21:02:29 UTC"
+      },
+      {
+        "ioc": "95.163.242.120:48396",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-08 21:02:28 UTC"
+      },
+      {
+        "ioc": "95.163.242.120:28326",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-08 21:02:27 UTC"
+      },
+      {
+        "ioc": "95.163.242.120:38987",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-08 21:02:26 UTC"
+      },
+      {
+        "ioc": "193.26.115.30:24868",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-08 21:02:21 UTC"
+      },
+      {
+        "ioc": "openport.pw",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-08 21:02:20 UTC"
+      },
+      {
+        "ioc": "91.237.124.216:8041",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-08 13:05:39 UTC"
+      },
+      {
+        "ioc": "ws://191.217.203.17/ws",
+        "type": "url",
+        "confidence": 85,
+        "first_seen": "2026-12-08 10:55:20 UTC"
+      },
+      {
+        "ioc": "31cek.sbs",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-08 08:37:53 UTC"
+      },
       {
         "ioc": "relay.biggestdbs.com",
         "type": "domain",
@@ -140,66 +198,6 @@
         "type": "url",
         "confidence": 75,
         "first_seen": "2026-12-07 07:00:50 UTC"
-      },
-      {
-        "ioc": "https://pub-9156483da38d45109355f96a7ae12cc1.r2.dev/agent-linux-arm64",
-        "type": "url",
-        "confidence": 75,
-        "first_seen": "2026-12-07 07:00:50 UTC"
-      },
-      {
-        "ioc": "https://pub-9156483da38d45109355f96a7ae12cc1.r2.dev/agent-linux",
-        "type": "url",
-        "confidence": 75,
-        "first_seen": "2026-12-07 07:00:50 UTC"
-      },
-      {
-        "ioc": "https://pub-9156483da38d45109355f96a7ae12cc1.r2.dev/agent-linux-x86",
-        "type": "url",
-        "confidence": 75,
-        "first_seen": "2026-12-07 07:00:49 UTC"
-      },
-      {
-        "ioc": "https://pub-9156483da38d45109355f96a7ae12cc1.r2.dev/agent-linux-armv6",
-        "type": "url",
-        "confidence": 75,
-        "first_seen": "2026-12-07 07:00:49 UTC"
-      },
-      {
-        "ioc": "77ec48a5c6249eaa233e610e8abb5761ab780717a2dff2c4c49557fde7cde6c4",
-        "type": "sha256_hash",
-        "confidence": 100,
-        "first_seen": "2026-12-07 07:00:48 UTC"
-      },
-      {
-        "ioc": "35a0825edc5078234d30bf2283ff297bc0fad87cef0779f92c8a6b6de30199b7",
-        "type": "sha256_hash",
-        "confidence": 100,
-        "first_seen": "2026-12-07 07:00:47 UTC"
-      },
-      {
-        "ioc": "http://118.196.123.204:8092/?a=w64&h=118.196.123.204&t=ws_&p=8092",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-07 06:57:21 UTC"
-      },
-      {
-        "ioc": "http://121.37.45.124:8443/?a=d64&h=121.37.45.124&t=ws_&p=8443",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-07 06:57:20 UTC"
-      },
-      {
-        "ioc": "http://121.37.45.124:8443/?a=a64&h=121.37.45.124&t=ws_&p=8443",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-07 06:57:20 UTC"
-      },
-      {
-        "ioc": "http://121.37.45.124:8443/?a=a32&h=121.37.45.124&t=ws_&p=8443",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-07 06:57:20 UTC"
       }
     ]
   }

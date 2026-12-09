@@ -1,8 +1,8 @@
 {
   "malware_id": "win.vshell",
   "family": "VShell",
-  "generated": "2026-12-08T03:07:14.036112+00:00",
-  "recent_window_ioc_count": 2184,
+  "generated": "2026-12-09T00:15:41.449306+00:00",
+  "recent_window_ioc_count": 2185,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell",
   "description": "VShell is an OST framework written in Go, enabling availability of implants for multiple platforms (Windows, Linux, macOS).",
   "alt_names": [],
@@ -14,9 +14,9 @@
       "latest": "2026-12-08"
     },
     "ioc_type_breakdown": {
-      "url": 221,
-      "sha256_hash": 206,
-      "ip:port": 29,
+      "url": 217,
+      "sha256_hash": 203,
+      "ip:port": 36,
       "md5_hash": 22,
       "sha1_hash": 22
     },
@@ -26,16 +26,28 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-12-04": 81,
+      "2026-12-04": 74,
       "2026-12-05": 240,
       "2026-12-06": 85,
       "2026-12-07": 91,
-      "2026-12-08": 3
+      "2026-12-08": 10
     },
     "top_ports": [
       {
+        "port": "8888",
+        "count": 3
+      },
+      {
+        "port": "443",
+        "count": 3
+      },
+      {
         "port": "8084",
         "count": 3
+      },
+      {
+        "port": "8081",
+        "count": 2
       },
       {
         "port": "8080",
@@ -50,31 +62,61 @@
         "count": 2
       },
       {
+        "port": "9080",
+        "count": 1
+      },
+      {
+        "port": "8085",
+        "count": 1
+      },
+      {
         "port": "8003",
-        "count": 1
-      },
-      {
-        "port": "1717",
-        "count": 1
-      },
-      {
-        "port": "64901",
-        "count": 1
-      },
-      {
-        "port": "18087",
-        "count": 1
-      },
-      {
-        "port": "18085",
-        "count": 1
-      },
-      {
-        "port": "18084",
         "count": 1
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "116.205.186.56:9080",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-08 20:05:10 UTC"
+      },
+      {
+        "ioc": "103.136.150.82:8888",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-08 13:05:50 UTC"
+      },
+      {
+        "ioc": "45.150.64.117:443",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-08 13:05:41 UTC"
+      },
+      {
+        "ioc": "114.55.194.113:8888",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-08 13:05:08 UTC"
+      },
+      {
+        "ioc": "182.92.189.22:8085",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-08 13:05:07 UTC"
+      },
+      {
+        "ioc": "8.139.253.224:443",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-08 09:46:02 UTC"
+      },
+      {
+        "ioc": "38.47.106.19:8081",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-08 07:05:06 UTC"
+      },
       {
         "ioc": "192.140.189.113:8003",
         "type": "ip:port",
@@ -122,48 +164,6 @@
         "type": "url",
         "confidence": 100,
         "first_seen": "2026-12-07 17:50:54 UTC"
-      },
-      {
-        "ioc": "http://121.196.227.84:8084/?a=d64&h=121.196.227.84&t=ws_&p=8084",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-07 17:50:54 UTC"
-      },
-      {
-        "ioc": "http://121.196.227.84:8084/?a=a64&h=121.196.227.84&t=ws_&p=8084",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-07 17:50:53 UTC"
-      },
-      {
-        "ioc": "http://121.196.227.84:8084/?a=l32&h=121.196.227.84&t=ws_&p=8084",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-07 17:50:53 UTC"
-      },
-      {
-        "ioc": "http://121.196.227.84:8084/?a=l64&h=121.196.227.84&t=tcp_&p=8084",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-07 17:50:53 UTC"
-      },
-      {
-        "ioc": "http://121.196.227.84:8084/?a=w64&h=121.196.227.84&t=ws_&p=8084",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-07 17:50:52 UTC"
-      },
-      {
-        "ioc": "http://121.196.227.84:8084/?a=a32&h=121.196.227.84&t=ws_&p=8084",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-07 17:50:52 UTC"
-      },
-      {
-        "ioc": "http://121.196.227.84:8084/?a=w32&h=121.196.227.84&t=ws_&p=8084",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-07 17:50:51 UTC"
       }
     ]
   }
