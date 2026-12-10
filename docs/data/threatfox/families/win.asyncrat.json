@@ -1,8 +1,8 @@
 {
   "malware_id": "win.asyncrat",
   "family": "AsyncRAT",
-  "generated": "2026-12-08T03:07:40.301516+00:00",
-  "recent_window_ioc_count": 71,
+  "generated": "2026-12-10T04:27:22.641898+00:00",
+  "recent_window_ioc_count": 61,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.asyncrat",
   "description": "AsyncRAT is a Remote Access Tool (RAT) designed to remotely monitor and control other computers through a secure encrypted connection. It is an open source remote administration tool, however, it could also be used maliciously because it provides functionality such as keylogger, remote desktop control, and many other functions that may cause harm to the victim\u2019s computer. In addition, AsyncRAT can be delivered via various methods such as spear-phishing, malvertising, exploit kit and other techniques.",
   "alt_names": [],
@@ -10,25 +10,24 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-11-03",
-      "latest": "2026-12-07"
+      "earliest": "2026-11-04",
+      "latest": "2026-12-10"
     },
     "ioc_type_breakdown": {
-      "ip:port": 336,
+      "ip:port": 337,
       "sha256_hash": 46,
       "md5_hash": 37,
-      "sha1_hash": 37,
+      "sha1_hash": 36,
       "domain": 33,
       "url": 11
     },
     "confidence_distribution": {
-      "high": 293,
-      "medium": 207,
+      "high": 295,
+      "medium": 205,
       "low": 0
     },
     "activity_timeline": {
-      "2026-11-03": 7,
-      "2026-11-04": 14,
+      "2026-11-04": 4,
       "2026-11-05": 4,
       "2026-11-06": 8,
       "2026-11-07": 9,
@@ -42,7 +41,7 @@
       "2026-11-15": 8,
       "2026-11-16": 9,
       "2026-11-17": 18,
-      "2026-11-18": 43,
+      "2026-11-18": 42,
       "2026-11-19": 21,
       "2026-11-20": 30,
       "2026-11-21": 3,
@@ -61,12 +60,15 @@
       "2026-12-04": 6,
       "2026-12-05": 6,
       "2026-12-06": 21,
-      "2026-12-07": 1
+      "2026-12-07": 1,
+      "2026-12-08": 9,
+      "2026-12-09": 3,
+      "2026-12-10": 6
     },
     "top_ports": [
       {
         "port": "6606",
-        "count": 24
+        "count": 26
       },
       {
         "port": "8808",
@@ -74,11 +76,15 @@
       },
       {
         "port": "7707",
-        "count": 23
+        "count": 22
       },
       {
         "port": "443",
-        "count": 13
+        "count": 15
+      },
+      {
+        "port": "7070",
+        "count": 5
       },
       {
         "port": "8080",
@@ -86,10 +92,6 @@
       },
       {
         "port": "7777",
-        "count": 4
-      },
-      {
-        "port": "7070",
         "count": 4
       },
       {
@@ -107,94 +109,94 @@
     ],
     "sample_iocs": [
       {
-        "ioc": "140.235.17.125:8808",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-07 05:09:24 UTC"
+        "ioc": "9b0f41620d05206e73c12b0c76b53cdf",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-10 03:31:39 UTC"
       },
       {
-        "ioc": "201.171.167.100:8808",
+        "ioc": "36d426909beb4e6dad5e111443762de8e9a712b8",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-10 03:31:38 UTC"
+      },
+      {
+        "ioc": "1c7e9bc668ac2950473075b4545c514e9b7c6866f480e095f2cef04bc8cba297",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-10 03:31:38 UTC"
+      },
+      {
+        "ioc": "7c2b969645775d77b8319d4c3f05266a",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-10 03:30:53 UTC"
+      },
+      {
+        "ioc": "8b3e2682a04113531408c10588ef0d44b901be7d",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-10 03:30:53 UTC"
+      },
+      {
+        "ioc": "ead060b8bc42dd15203496965af3b2e091c49bd5710c4c6a0c08953ddc0b3a8c",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-10 03:30:53 UTC"
+      },
+      {
+        "ioc": "82.29.96.102:6666",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-06 19:44:36 UTC"
+        "first_seen": "2026-12-09 19:46:01 UTC"
       },
       {
-        "ioc": "201.171.167.100:82",
+        "ioc": "195.85.115.116:6606",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-06 19:44:36 UTC"
+        "first_seen": "2026-12-09 19:44:27 UTC"
       },
       {
-        "ioc": "201.171.167.100:7707",
+        "ioc": "159.223.38.12:443",
+        "type": "ip:port",
+        "confidence": 95,
+        "first_seen": "2026-12-09 11:12:23 UTC"
+      },
+      {
+        "ioc": "38.246.94.58:6606",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-06 19:44:36 UTC"
+        "first_seen": "2026-12-08 19:45:19 UTC"
       },
       {
-        "ioc": "201.171.167.100:6606",
+        "ioc": "128.90.59.185:7070",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-06 19:44:36 UTC"
+        "first_seen": "2026-12-08 19:43:24 UTC"
       },
       {
-        "ioc": "140.235.17.125:6606",
+        "ioc": "38.246.94.58:8808",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-06 19:43:30 UTC"
+        "first_seen": "2026-12-08 09:45:24 UTC"
       },
       {
-        "ioc": "45.43.14.43:7777",
+        "ioc": "38.246.94.58:7707",
         "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-06 17:10:04 UTC"
+        "confidence": 75,
+        "first_seen": "2026-12-08 09:45:24 UTC"
       },
       {
-        "ioc": "94.59.73.243:6777",
+        "ioc": "128.90.63.107:4444",
         "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-06 05:18:46 UTC"
+        "confidence": 75,
+        "first_seen": "2026-12-08 09:43:24 UTC"
       },
       {
-        "ioc": "84.247.187.47:8807",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-06 05:09:27 UTC"
-      },
-      {
-        "ioc": "84.247.187.47:8891",
+        "ioc": "82.222.239.23:55667",
         "type": "ip:port",
         "confidence": 50,
-        "first_seen": "2026-12-06 05:09:27 UTC"
-      },
-      {
-        "ioc": "84.247.187.47:8905",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-06 05:09:27 UTC"
-      },
-      {
-        "ioc": "84.247.187.47:9900",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-06 05:09:08 UTC"
-      },
-      {
-        "ioc": "84.247.187.47:5505",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-06 05:09:07 UTC"
-      },
-      {
-        "ioc": "84.247.187.47:7675",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-06 05:09:07 UTC"
-      },
-      {
-        "ioc": "84.247.187.47:8808",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-06 05:08:54 UTC"
+        "first_seen": "2026-12-08 05:30:34 UTC"
       }
     ]
   }

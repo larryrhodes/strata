@@ -1,8 +1,8 @@
 {
   "malware_id": "win.njrat",
   "family": "NjRAT",
-  "generated": "2026-12-02T11:56:57.047162+00:00",
-  "recent_window_ioc_count": 67,
+  "generated": "2026-12-10T04:27:24.041945+00:00",
+  "recent_window_ioc_count": 60,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.njrat",
   "description": "RedPacket Security describes NJRat as \"a remote access trojan (RAT) has capabilities to log keystrokes, access the victim's camera, steal credentials stored in browsers, open a reverse shell, upload/download files, view the victim's desktop, perform process, file, and registry manipulations, and capabilities to let the attacker update, uninstall, restart, close, disconnect the RAT and rename its campaign ID. Through the Command & Control (CnC) server software, the attacker has capabilities to create and configure the malware to spread through USB drives.\"\r\n\r\nIt is supposedly popular with actors in the Middle East. Similar to other RATs, many leaked builders may be backdoored.",
   "alt_names": [
@@ -18,15 +18,15 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-08-25",
-      "latest": "2026-12-02"
+      "earliest": "2026-09-28",
+      "latest": "2026-12-10"
     },
     "ioc_type_breakdown": {
-      "sha256_hash": 132,
+      "sha256_hash": 129,
       "md5_hash": 128,
       "sha1_hash": 128,
-      "ip:port": 86,
-      "domain": 15,
+      "ip:port": 88,
+      "domain": 16,
       "url": 11
     },
     "confidence_distribution": {
@@ -35,24 +35,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-08-25": 10,
-      "2026-08-26": 1,
-      "2026-08-27": 1,
-      "2026-08-31": 1,
-      "2026-09-01": 3,
-      "2026-09-03": 1,
-      "2026-09-04": 3,
-      "2026-09-05": 5,
-      "2026-09-07": 1,
-      "2026-09-08": 3,
-      "2026-09-10": 8,
-      "2026-09-11": 8,
-      "2026-09-13": 4,
-      "2026-09-14": 4,
-      "2026-09-15": 2,
-      "2026-09-16": 3,
-      "2026-09-25": 1,
-      "2026-09-28": 2,
+      "2026-09-28": 1,
       "2026-10-02": 1,
       "2026-10-04": 1,
       "2026-10-06": 6,
@@ -98,20 +81,36 @@
       "2026-11-28": 3,
       "2026-11-29": 15,
       "2026-11-30": 10,
-      "2026-12-02": 6
+      "2026-12-02": 6,
+      "2026-12-03": 4,
+      "2026-12-04": 1,
+      "2026-12-05": 1,
+      "2026-12-06": 9,
+      "2026-12-07": 4,
+      "2026-12-08": 4,
+      "2026-12-09": 4,
+      "2026-12-10": 33
     },
     "top_ports": [
       {
         "port": "1177",
-        "count": 10
+        "count": 8
       },
       {
         "port": "443",
-        "count": 5
+        "count": 6
       },
       {
         "port": "19143",
         "count": 5
+      },
+      {
+        "port": "5553",
+        "count": 3
+      },
+      {
+        "port": "16596",
+        "count": 2
       },
       {
         "port": "8443",
@@ -122,116 +121,108 @@
         "count": 2
       },
       {
-        "port": "5553",
-        "count": 2
-      },
-      {
-        "port": "28512",
+        "port": "17383",
         "count": 1
       },
       {
-        "port": "59981",
+        "port": "1191",
         "count": 1
       },
       {
-        "port": "3399",
-        "count": 1
-      },
-      {
-        "port": "13391",
+        "port": "25",
         "count": 1
       }
     ],
     "sample_iocs": [
       {
-        "ioc": "m.sekabet612.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-02 06:44:45 UTC"
-      },
-      {
-        "ioc": "xz.00282.co",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-02 06:44:43 UTC"
-      },
-      {
-        "ioc": "member.zeegame10.vip",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-02 06:44:34 UTC"
-      },
-      {
-        "ioc": "m.jasminbet706.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-02 06:44:33 UTC"
-      },
-      {
-        "ioc": "m.perabet921.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-02 06:44:32 UTC"
-      },
-      {
-        "ioc": "m.nerobet188.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-02 06:44:30 UTC"
-      },
-      {
-        "ioc": "2224589e87d1b3af539ab4676e0a1e05",
+        "ioc": "1140fce94ff984f618925cad482627e2",
         "type": "md5_hash",
         "confidence": 95,
-        "first_seen": "2026-11-30 14:39:32 UTC"
+        "first_seen": "2026-12-10 03:31:37 UTC"
       },
       {
-        "ioc": "da9601685c53d494e79ad3fd0d6d949a2ae3bedd",
+        "ioc": "afe1cc44f4ef4059dc213c761dc8df402db26440",
         "type": "sha1_hash",
         "confidence": 95,
-        "first_seen": "2026-11-30 14:39:31 UTC"
+        "first_seen": "2026-12-10 03:31:37 UTC"
       },
       {
-        "ioc": "3ae6e2a14a5566a12e2c6d55b1af8277dd3d02f239239cabb4ec5f82b95e2929",
+        "ioc": "721fabf8882149a7f63a59c8247d65b2551562ebf740c7db6b79e66b26a5054f",
         "type": "sha256_hash",
         "confidence": 95,
-        "first_seen": "2026-11-30 14:39:31 UTC"
+        "first_seen": "2026-12-10 03:31:37 UTC"
       },
       {
-        "ioc": "838961f32e8a967059b904b97426f7cb",
+        "ioc": "feef24de002d9c030016b6078137a9cd",
         "type": "md5_hash",
         "confidence": 95,
-        "first_seen": "2026-11-30 14:39:31 UTC"
+        "first_seen": "2026-12-10 03:31:35 UTC"
       },
       {
-        "ioc": "d40369451627b2370f194d72896010a029342603",
+        "ioc": "35a32f82b0a41f3bf6b5178ac0cb0b4d0152a269",
         "type": "sha1_hash",
         "confidence": 95,
-        "first_seen": "2026-11-30 14:39:31 UTC"
+        "first_seen": "2026-12-10 03:31:34 UTC"
       },
       {
-        "ioc": "f7459051b0471b8b55d9f42fd43eb71809b3d3fc8894bde424785cd577a697d5",
+        "ioc": "76d1b613cf5e8a8962c138a39053f8432668739b89434118043f71ec0709c9d2",
         "type": "sha256_hash",
         "confidence": 95,
-        "first_seen": "2026-11-30 14:39:30 UTC"
+        "first_seen": "2026-12-10 03:31:34 UTC"
       },
       {
-        "ioc": "0167f5d39d6e6ee45cc5ed08ca1050d9",
+        "ioc": "6f48cd1f2fc855c7730045dfd24c7bd9",
         "type": "md5_hash",
         "confidence": 95,
-        "first_seen": "2026-11-30 14:39:30 UTC"
+        "first_seen": "2026-12-10 03:31:28 UTC"
       },
       {
-        "ioc": "2131e52d212552733063d3d4b804b369f69a5bb7",
+        "ioc": "0bae4a2ca5f392377fd223c98c7893b223008824",
         "type": "sha1_hash",
         "confidence": 95,
-        "first_seen": "2026-11-30 14:39:30 UTC"
+        "first_seen": "2026-12-10 03:31:28 UTC"
       },
       {
-        "ioc": "b196b4cea9922d605f9cc2e2094bb6a48b43f4ebfa0cbfa33e04a77778cf4443",
+        "ioc": "f9b9dd7699d55ab0bd3a6ea4528f7f83b3f47857dc00153f0a388bd3dcee09e1",
         "type": "sha256_hash",
         "confidence": 95,
-        "first_seen": "2026-11-30 14:39:29 UTC"
+        "first_seen": "2026-12-10 03:31:28 UTC"
+      },
+      {
+        "ioc": "12ae4b70ca5da38beacbadce44912aa1",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-10 03:31:23 UTC"
+      },
+      {
+        "ioc": "bf6705e9646f5a277e548af9c56470c899681366",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-10 03:31:22 UTC"
+      },
+      {
+        "ioc": "6da2b285731411144a2137604f5c28faf3d6eea5f92a2981434802468eaab8cd",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-10 03:31:22 UTC"
+      },
+      {
+        "ioc": "da3c12874d944115efb05a775a5ef806",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-10 03:31:20 UTC"
+      },
+      {
+        "ioc": "5d0d48a7bdcf6734cd8c1f0a6133cf8065cae6b8",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-10 03:31:19 UTC"
+      },
+      {
+        "ioc": "f7cee0d15b31a18623b4fbabfc79a1238199d1fc5fc0b293137ca1f3ae9e5c2d",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-10 03:31:19 UTC"
       }
     ]
   }

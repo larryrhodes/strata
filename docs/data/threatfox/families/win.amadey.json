@@ -1,17 +1,17 @@
 {
   "malware_id": "win.amadey",
   "family": "Amadey",
-  "generated": "2026-12-09T00:16:03.172621+00:00",
-  "recent_window_ioc_count": 137,
+  "generated": "2026-12-10T04:27:16.846490+00:00",
+  "recent_window_ioc_count": 139,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.amadey",
   "description": "Amadey is a botnet that appeared around October 2018 and is being sold for about $500 on Russian-speaking hacking forums. It periodically sends information about the system and installed AV software to its C2 server and polls to receive orders from it. Its main functionality is that it can load other payloads (called \"tasks\") for all or specifically targeted computers compromised by the malware.",
   "alt_names": [],
   "associated_groups": [],
   "stats": {
-    "total_iocs": 255,
+    "total_iocs": 257,
     "date_range": {
       "earliest": "2021-08-18",
-      "latest": "2026-12-07"
+      "latest": "2026-12-09"
     },
     "ioc_type_breakdown": {
       "domain": 126,
@@ -19,10 +19,10 @@
       "url": 37,
       "md5_hash": 20,
       "sha1_hash": 20,
-      "ip:port": 12
+      "ip:port": 14
     },
     "confidence_distribution": {
-      "high": 243,
+      "high": 245,
       "medium": 12,
       "low": 0
     },
@@ -79,12 +79,13 @@
       "2026-11-28": 1,
       "2026-12-03": 3,
       "2026-12-04": 1,
-      "2026-12-07": 133
+      "2026-12-07": 133,
+      "2026-12-09": 2
     },
     "top_ports": [
       {
         "port": "80",
-        "count": 9
+        "count": 11
       },
       {
         "port": "443",
@@ -92,6 +93,18 @@
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "89.125.188.171:80",
+        "type": "ip:port",
+        "confidence": 90,
+        "first_seen": "2026-12-09 11:12:22 UTC"
+      },
+      {
+        "ioc": "192.177.26.199:80",
+        "type": "ip:port",
+        "confidence": 90,
+        "first_seen": "2026-12-09 11:12:21 UTC"
+      },
       {
         "ioc": "cf.com-web-api.cfd",
         "type": "domain",
@@ -169,18 +182,6 @@
         "type": "domain",
         "confidence": 85,
         "first_seen": "2026-12-07 06:56:17 UTC"
-      },
-      {
-        "ioc": "www.web-api-cf.sbs",
-        "type": "domain",
-        "confidence": 85,
-        "first_seen": "2026-12-07 06:56:15 UTC"
-      },
-      {
-        "ioc": "www.restapi-cf-web.cfd",
-        "type": "domain",
-        "confidence": 85,
-        "first_seen": "2026-12-07 06:56:15 UTC"
       }
     ]
   }
