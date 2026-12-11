@@ -1,8 +1,8 @@
 {
   "malware_id": "win.vshell",
   "family": "VShell",
-  "generated": "2026-12-10T04:26:49.147392+00:00",
-  "recent_window_ioc_count": 2122,
+  "generated": "2026-12-11T06:44:21.472356+00:00",
+  "recent_window_ioc_count": 893,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell",
   "description": "VShell is an OST framework written in Go, enabling availability of implants for multiple platforms (Windows, Linux, macOS).",
   "alt_names": [],
@@ -11,12 +11,12 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-12-04",
-      "latest": "2026-12-10"
+      "latest": "2026-12-11"
     },
     "ioc_type_breakdown": {
-      "url": 214,
-      "sha256_hash": 195,
-      "ip:port": 47,
+      "sha256_hash": 196,
+      "url": 182,
+      "ip:port": 78,
       "md5_hash": 22,
       "sha1_hash": 22
     },
@@ -26,146 +26,147 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-12-04": 61,
+      "2026-12-04": 27,
       "2026-12-05": 240,
       "2026-12-06": 85,
       "2026-12-07": 91,
       "2026-12-08": 10,
       "2026-12-09": 10,
-      "2026-12-10": 3
+      "2026-12-10": 17,
+      "2026-12-11": 20
     },
     "top_ports": [
       {
+        "port": "8084",
+        "count": 10
+      },
+      {
+        "port": "443",
+        "count": 7
+      },
+      {
         "port": "8080",
+        "count": 5
+      },
+      {
+        "port": "8082",
         "count": 4
       },
       {
         "port": "8888",
+        "count": 4
+      },
+      {
+        "port": "80",
         "count": 3
       },
       {
-        "port": "443",
+        "port": "8085",
         "count": 3
       },
       {
-        "port": "8084",
-        "count": 3
+        "port": "8889",
+        "count": 2
+      },
+      {
+        "port": "18084",
+        "count": 2
       },
       {
         "port": "8443",
         "count": 2
-      },
-      {
-        "port": "8081",
-        "count": 2
-      },
-      {
-        "port": "8082",
-        "count": 2
-      },
-      {
-        "port": "81",
-        "count": 2
-      },
-      {
-        "port": "8000",
-        "count": 1
-      },
-      {
-        "port": "9876",
-        "count": 1
       }
     ],
     "sample_iocs": [
       {
-        "ioc": "140.143.157.74:8000",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-10 04:05:07 UTC"
-      },
-      {
-        "ioc": "134.175.194.17:9876",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-10 04:05:06 UTC"
-      },
-      {
-        "ioc": "1.117.77.166:8087",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-10 04:05:06 UTC"
-      },
-      {
-        "ioc": "206.119.189.208:7777",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-09 19:05:07 UTC"
-      },
-      {
-        "ioc": "202.79.169.191:8080",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-09 19:05:07 UTC"
-      },
-      {
-        "ioc": "139.159.217.241:20083",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-09 19:05:06 UTC"
-      },
-      {
-        "ioc": "8.160.112.73:18082",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-09 09:46:08 UTC"
-      },
-      {
-        "ioc": "47.92.166.59:18081",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-09 09:45:49 UTC"
-      },
-      {
-        "ioc": "103.136.150.82:8080",
+        "ioc": "47.83.171.45:8084",
         "type": "ip:port",
         "confidence": 80,
-        "first_seen": "2026-12-09 08:16:08 UTC"
+        "first_seen": "2026-12-11 06:20:51 UTC"
       },
       {
-        "ioc": "75294043ec986912f030507e7d2f4feb625f781f670b475453ca57e3a36a2939",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-09 03:03:03 UTC"
-      },
-      {
-        "ioc": "b53be1521d0878ee721efea57f7666f2d3c41c32fa302fbce7ab890f7461a381",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-09 03:03:02 UTC"
-      },
-      {
-        "ioc": "202.79.169.191:8443",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-09 02:05:06 UTC"
-      },
-      {
-        "ioc": "143.14.189.23:82",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-09 02:05:06 UTC"
-      },
-      {
-        "ioc": "116.205.186.56:9080",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-08 20:05:10 UTC"
-      },
-      {
-        "ioc": "103.136.150.82:8888",
+        "ioc": "115.191.18.57:8084",
         "type": "ip:port",
         "confidence": 80,
-        "first_seen": "2026-12-08 13:05:50 UTC"
+        "first_seen": "2026-12-11 06:20:51 UTC"
+      },
+      {
+        "ioc": "123.57.190.245:8083",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-11 06:20:47 UTC"
+      },
+      {
+        "ioc": "47.76.135.149:443",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-11 06:20:47 UTC"
+      },
+      {
+        "ioc": "139.224.186.1:8084",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-11 06:20:46 UTC"
+      },
+      {
+        "ioc": "49.232.230.9:8084",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-11 06:20:43 UTC"
+      },
+      {
+        "ioc": "120.48.79.168:80",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-11 06:20:42 UTC"
+      },
+      {
+        "ioc": "118.31.21.161:8084",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-11 06:20:40 UTC"
+      },
+      {
+        "ioc": "8.211.181.202:8082",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-11 06:20:39 UTC"
+      },
+      {
+        "ioc": "119.29.150.116:8085",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-11 06:20:36 UTC"
+      },
+      {
+        "ioc": "45.77.247.158:443",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-11 06:20:27 UTC"
+      },
+      {
+        "ioc": "43.166.7.74:8085",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-11 06:20:27 UTC"
+      },
+      {
+        "ioc": "140.143.87.68:443",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-11 06:18:50 UTC"
+      },
+      {
+        "ioc": "47.97.213.150:443",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-11 06:18:49 UTC"
+      },
+      {
+        "ioc": "212.64.0.112:8084",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-11 04:05:07 UTC"
       }
     ]
   }
