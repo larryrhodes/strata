@@ -1,8 +1,8 @@
 {
   "malware_id": "win.cobalt_strike",
   "family": "Cobalt Strike",
-  "generated": "2026-12-11T06:44:31.196084+00:00",
-  "recent_window_ioc_count": 250,
+  "generated": "2026-12-12T06:41:39.430263+00:00",
+  "recent_window_ioc_count": 318,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike",
   "description": "Cobalt Strike is a paid penetration testing product that allows an attacker to deploy an agent named 'Beacon' on the victim machine. Beacon includes a wealth of functionality to the attacker, including, but not limited to command execution, key logging, file transfer, SOCKS proxying, privilege escalation, mimikatz, port scanning and lateral movement. Beacon is in-memory/file-less, in that it consists of stageless or multi-stage shellcode that once loaded by exploiting a vulnerability or executing a shellcode loader, will reflectively load itself into the memory of a process without touching the disk. It supports C2 and staging over HTTP, HTTPS, DNS, SMB named pipes as well as forward and reverse TCP; Beacons can be daisy-chained. Cobalt Strike comes with a toolkit for developing shellcode loaders, called Artifact Kit.\r\n\r\nThe Beacon implant has become popular amongst targeted attackers and criminal users as it is well written, stable, and highly customizable.",
   "alt_names": [
@@ -37,29 +37,24 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-11-25",
-      "latest": "2026-12-11"
+      "earliest": "2026-11-30",
+      "latest": "2026-12-12"
     },
     "ioc_type_breakdown": {
-      "ip:port": 376,
+      "ip:port": 388,
       "url": 95,
-      "domain": 21,
-      "sha256_hash": 6,
+      "domain": 10,
+      "sha256_hash": 5,
       "md5_hash": 1,
       "sha1_hash": 1
     },
     "confidence_distribution": {
-      "high": 396,
-      "medium": 104,
-      "low": 0
+      "high": 367,
+      "medium": 103,
+      "low": 30
     },
     "activity_timeline": {
-      "2026-11-25": 25,
-      "2026-11-26": 51,
-      "2026-11-27": 21,
-      "2026-11-28": 52,
-      "2026-11-29": 12,
-      "2026-11-30": 26,
+      "2026-11-30": 14,
       "2026-12-01": 23,
       "2026-12-02": 18,
       "2026-12-03": 13,
@@ -70,140 +65,141 @@
       "2026-12-08": 21,
       "2026-12-09": 18,
       "2026-12-10": 31,
-      "2026-12-11": 21
+      "2026-12-11": 176,
+      "2026-12-12": 18
     },
     "top_ports": [
       {
         "port": "80",
-        "count": 50
+        "count": 168
       },
       {
         "port": "443",
-        "count": 50
+        "count": 34
       },
       {
         "port": "8080",
-        "count": 48
+        "count": 33
       },
       {
         "port": "50050",
-        "count": 44
+        "count": 24
       },
       {
         "port": "22",
-        "count": 25
+        "count": 15
       },
       {
         "port": "8443",
-        "count": 13
+        "count": 12
       },
       {
-        "port": "53",
-        "count": 6
+        "port": "9999",
+        "count": 5
+      },
+      {
+        "port": "3306",
+        "count": 3
       },
       {
         "port": "2222",
-        "count": 5
+        "count": 3
       },
       {
-        "port": "8000",
-        "count": 5
-      },
-      {
-        "port": "8888",
-        "count": 4
+        "port": "88",
+        "count": 3
       }
     ],
     "sample_iocs": [
       {
-        "ioc": "8.163.109.106:50050",
+        "ioc": "206.206.77.95:9999",
         "type": "ip:port",
-        "confidence": 80,
-        "first_seen": "2026-12-11 06:20:52 UTC"
-      },
-      {
-        "ioc": "http://46.19.140.50:9998/beacon.enc",
-        "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-11 06:18:13 UTC"
+        "first_seen": "2026-12-12 06:05:08 UTC"
       },
       {
-        "ioc": "http://46.19.140.50:9998/elev3.ps1",
-        "type": "url",
+        "ioc": "23.94.184.136:80",
+        "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-12-11 06:18:10 UTC"
+        "first_seen": "2026-12-12 06:05:06 UTC"
       },
       {
-        "ioc": "http://46.19.140.50:9998/stager.ps1",
-        "type": "url",
+        "ioc": "110.40.143.102:8443",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-12 05:25:10 UTC"
+      },
+      {
+        "ioc": "107.150.5.203:50050",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-12 05:25:07 UTC"
+      },
+      {
+        "ioc": "89.35.131.47:443",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-12 05:25:02 UTC"
+      },
+      {
+        "ioc": "47.108.227.122:50050",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-12 05:24:55 UTC"
+      },
+      {
+        "ioc": "45.76.216.220:50050",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-12 05:24:53 UTC"
+      },
+      {
+        "ioc": "8.163.1.41:23456",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-12 05:18:04 UTC"
+      },
+      {
+        "ioc": "179.236.111.110:50000",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-12 05:17:40 UTC"
+      },
+      {
+        "ioc": "23.26.251.219:443",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-12 05:14:32 UTC"
+      },
+      {
+        "ioc": "149.245.193.114:50050",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-12 05:11:01 UTC"
+      },
+      {
+        "ioc": "23.94.184.136:8443",
+        "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-12-11 06:18:10 UTC"
+        "first_seen": "2026-12-12 05:05:08 UTC"
       },
       {
-        "ioc": "http://46.19.140.50:9998/swarmer.exe",
-        "type": "url",
+        "ioc": "23.94.184.136:8080",
+        "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-12-11 06:18:09 UTC"
+        "first_seen": "2026-12-12 05:05:08 UTC"
       },
       {
-        "ioc": "http://46.19.140.50:8080/beacon.bin",
-        "type": "url",
+        "ioc": "23.94.184.136:443",
+        "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-12-11 06:18:08 UTC"
+        "first_seen": "2026-12-12 05:05:07 UTC"
       },
       {
-        "ioc": "http://46.19.140.50:9998/sys_elevate.exe",
-        "type": "url",
+        "ioc": "23.94.184.136:22",
+        "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-12-11 06:18:08 UTC"
-      },
-      {
-        "ioc": "43.142.104.184:50050",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-11 05:31:25 UTC"
-      },
-      {
-        "ioc": "152.136.30.242:50050",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-11 05:31:22 UTC"
-      },
-      {
-        "ioc": "8.163.109.106:8888",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-11 05:30:44 UTC"
-      },
-      {
-        "ioc": "47.108.227.122:80",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-11 05:30:43 UTC"
-      },
-      {
-        "ioc": "189.178.4.175:12345",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-11 05:30:42 UTC"
-      },
-      {
-        "ioc": "43.139.173.26:8036",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-11 05:30:41 UTC"
-      },
-      {
-        "ioc": "43.142.104.184:6666",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-11 05:30:28 UTC"
-      },
-      {
-        "ioc": "206.206.77.95:50050",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-11 05:12:13 UTC"
+        "first_seen": "2026-12-12 05:05:06 UTC"
       }
     ]
   }

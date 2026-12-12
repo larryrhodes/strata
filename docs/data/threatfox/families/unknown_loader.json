@@ -1,8 +1,8 @@
 {
   "malware_id": "unknown_loader",
   "family": "Unknown Loader",
-  "generated": "2026-12-11T06:44:22.724358+00:00",
-  "recent_window_ioc_count": 712,
+  "generated": "2026-12-12T06:41:29.907164+00:00",
+  "recent_window_ioc_count": 773,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader",
   "description": null,
   "alt_names": [],
@@ -11,13 +11,13 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-12-06",
-      "latest": "2026-12-11"
+      "latest": "2026-12-12"
     },
     "ioc_type_breakdown": {
-      "domain": 355,
-      "sha256_hash": 88,
-      "url": 50,
-      "ip:port": 7
+      "domain": 216,
+      "sha256_hash": 157,
+      "url": 119,
+      "ip:port": 8
     },
     "confidence_distribution": {
       "high": 499,
@@ -25,14 +25,19 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-12-06": 353,
+      "2026-12-06": 209,
       "2026-12-07": 34,
       "2026-12-08": 25,
       "2026-12-09": 33,
       "2026-12-10": 23,
-      "2026-12-11": 32
+      "2026-12-11": 159,
+      "2026-12-12": 17
     },
     "top_ports": [
+      {
+        "port": "8098",
+        "count": 1
+      },
       {
         "port": "8086",
         "count": 1
@@ -64,94 +69,94 @@
     ],
     "sample_iocs": [
       {
-        "ioc": "http://38.76.197.25:11903/decoy.xlsx",
+        "ioc": "https://fjweqfgwef.top/api/artifacts/loader.jar",
         "type": "url",
-        "confidence": 90,
-        "first_seen": "2026-12-11 06:18:45 UTC"
+        "confidence": 75,
+        "first_seen": "2026-12-12 06:22:45 UTC"
       },
       {
-        "ioc": "45.146.90.223:8086",
-        "type": "ip:port",
-        "confidence": 90,
-        "first_seen": "2026-12-11 06:18:45 UTC"
+        "ioc": "fjweqfgwef.top",
+        "type": "domain",
+        "confidence": 75,
+        "first_seen": "2026-12-12 06:22:44 UTC"
       },
       {
-        "ioc": "http://45.86.68.64/debug?m=",
+        "ioc": "https://fjweqfgwef.top/api/artifacts/client-v2.jar",
         "type": "url",
-        "confidence": 90,
-        "first_seen": "2026-12-11 06:18:44 UTC"
+        "confidence": 75,
+        "first_seen": "2026-12-12 06:22:06 UTC"
       },
       {
-        "ioc": "http://38.76.197.25:11903/update_check.ps1",
+        "ioc": "2f96b26c5f516412c5ce7793747ed0ac258d66aa76ac9f6bed44cb99fe32eece",
+        "type": "sha256_hash",
+        "confidence": 100,
+        "first_seen": "2026-12-12 06:21:39 UTC"
+      },
+      {
+        "ioc": "https://pub-9156483da38d45109355f96a7ae12cc1.r2.dev/sh-v1.txt",
         "type": "url",
-        "confidence": 90,
-        "first_seen": "2026-12-11 06:18:44 UTC"
+        "confidence": 75,
+        "first_seen": "2026-12-12 06:21:35 UTC"
       },
       {
-        "ioc": "http://2.57.122.129:9099/p/spawned",
+        "ioc": "http://45.152.167.167:8081/api/install.sh?v=1796992988",
         "type": "url",
-        "confidence": 85,
-        "first_seen": "2026-12-11 06:18:43 UTC"
+        "confidence": 75,
+        "first_seen": "2026-12-12 06:21:30 UTC"
       },
       {
-        "ioc": "http://2.57.122.129:9099/p.ps1",
+        "ioc": "198e15782e267904e78eacf4bf746079745e99e2a4a760073dddea9a8c22b6c7",
+        "type": "sha256_hash",
+        "confidence": 100,
+        "first_seen": "2026-12-12 06:21:30 UTC"
+      },
+      {
+        "ioc": "67cdbe9aa4b8a74cfd3790db57fefb9f4a06439bdbc5a27411ff5d2a4e20975c",
+        "type": "sha256_hash",
+        "confidence": 100,
+        "first_seen": "2026-12-12 06:21:29 UTC"
+      },
+      {
+        "ioc": "http://45.152.167.167:8081/api/install.sh?v=1796993057",
         "type": "url",
-        "confidence": 85,
-        "first_seen": "2026-12-11 06:18:43 UTC"
+        "confidence": 75,
+        "first_seen": "2026-12-12 06:21:28 UTC"
       },
       {
-        "ioc": "http://2.57.122.129:8881/mark",
-        "type": "url",
+        "ioc": "cbad20be27e5c845187aa7f3d317639f2a87b9c03cf0f01fa60a2565843c4416",
+        "type": "sha256_hash",
         "confidence": 85,
-        "first_seen": "2026-12-11 06:18:42 UTC"
+        "first_seen": "2026-12-12 03:03:43 UTC"
       },
       {
-        "ioc": "http://2.57.122.129:2096/mark",
-        "type": "url",
+        "ioc": "1a3c0662102828d086dc8368f4bc426b5693a4f873258e163b72e58fab4bbe51",
+        "type": "sha256_hash",
         "confidence": 85,
-        "first_seen": "2026-12-11 06:18:42 UTC"
+        "first_seen": "2026-12-12 03:03:42 UTC"
       },
       {
-        "ioc": "http://2.57.122.129:2087/mark",
-        "type": "url",
+        "ioc": "48ab891533d953cb5f586381ef8b782dd3f69f320bfa1ac28c765ac201e54646",
+        "type": "sha256_hash",
         "confidence": 85,
-        "first_seen": "2026-12-11 06:18:42 UTC"
+        "first_seen": "2026-12-12 03:03:41 UTC"
       },
       {
-        "ioc": "http://2.57.122.129:7070/mark",
-        "type": "url",
-        "confidence": 85,
-        "first_seen": "2026-12-11 06:18:41 UTC"
+        "ioc": "f0cc5f2e11dc7025434e5eee93bb7729c2433bf8c315a8b656174fd2da65ac49",
+        "type": "sha256_hash",
+        "confidence": 80,
+        "first_seen": "2026-12-12 03:03:40 UTC"
       },
       {
-        "ioc": "http://2.57.122.129:5050/mark",
-        "type": "url",
+        "ioc": "d508f444542b2d7ac44a6e3c9a7a144ce7601bdaa5fbfd2de4de0e41efc50e99",
+        "type": "sha256_hash",
         "confidence": 85,
-        "first_seen": "2026-12-11 06:18:41 UTC"
+        "first_seen": "2026-12-12 03:03:39 UTC"
       },
       {
-        "ioc": "2.57.122.129:2082",
-        "type": "ip:port",
+        "ioc": "24cb249462c7b5e10dddf9781786255f1b7d4a7ce6fd8a4b96c8fe7155f1f9a1",
+        "type": "sha256_hash",
         "confidence": 85,
-        "first_seen": "2026-12-11 06:18:40 UTC"
-      },
-      {
-        "ioc": "2.57.122.129:2052",
-        "type": "ip:port",
-        "confidence": 85,
-        "first_seen": "2026-12-11 06:18:39 UTC"
-      },
-      {
-        "ioc": "2.57.122.129:8080",
-        "type": "ip:port",
-        "confidence": 85,
-        "first_seen": "2026-12-11 06:18:39 UTC"
-      },
-      {
-        "ioc": "2.57.122.129:2086",
-        "type": "ip:port",
-        "confidence": 85,
-        "first_seen": "2026-12-11 06:18:38 UTC"
+        "first_seen": "2026-12-12 03:03:38 UTC"
       }
     ]
   }

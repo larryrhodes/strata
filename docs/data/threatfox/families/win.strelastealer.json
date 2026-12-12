@@ -1,8 +1,8 @@
 {
   "malware_id": "win.strelastealer",
   "family": "StrelaStealer",
-  "generated": "2026-12-11T06:44:23.989210+00:00",
-  "recent_window_ioc_count": 492,
+  "generated": "2026-12-12T06:41:33.460039+00:00",
+  "recent_window_ioc_count": 504,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer",
   "description": "According to PCRisk, StrelaStealer seeks to extract email account log-in credentials. At the time of writing, this program targets Microsoft Outlook and Mozilla Thunderbird email clients.\r\n\r\nFollowing successful infiltration, StrelaStealer searches for \"logins.json\" (account/password) and \"key4.db\" (password database) within the \"%APPDATA%\\Thunderbird\\Profiles\\\" directory - by doing so, it can acquire the credentials for Thunderbird.\r\n\r\nAlternatively, if Outlook credentials are targeted - StrelaStealer seeks out the Windows Registry from where it can retrieve the program's key and \"IMAP User\", \"IMAP Server\", as well as the \"IMAP Password\" values. Since the latter is kept in an encrypted form, the malicious program employs the Windows CryptUnprotectData feature to decrypt it prior to exfiltration.",
   "alt_names": [],
@@ -10,8 +10,8 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-11-30",
-      "latest": "2026-12-09"
+      "earliest": "2026-12-05",
+      "latest": "2026-12-12"
     },
     "ioc_type_breakdown": {
       "domain": 499,
@@ -23,106 +23,105 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-11-30": 5,
-      "2026-12-01": 2,
-      "2026-12-03": 1,
-      "2026-12-05": 73,
+      "2026-12-05": 67,
       "2026-12-06": 187,
       "2026-12-07": 135,
       "2026-12-08": 88,
-      "2026-12-09": 9
+      "2026-12-09": 9,
+      "2026-12-11": 2,
+      "2026-12-12": 12
     },
     "top_ports": [],
     "sample_iocs": [
+      {
+        "ioc": "andrew.theleehouse.net",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 06:29:55 UTC"
+      },
+      {
+        "ioc": "anywherewewander.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 06:27:46 UTC"
+      },
+      {
+        "ioc": "as.com.uy",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 05:59:44 UTC"
+      },
+      {
+        "ioc": "antiguo.innovatoldo.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 05:49:30 UTC"
+      },
+      {
+        "ioc": "aliwithpixels.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 05:35:08 UTC"
+      },
+      {
+        "ioc": "alimacspa.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 05:25:03 UTC"
+      },
+      {
+        "ioc": "alarmrepairliverpool.co.uk",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 04:59:49 UTC"
+      },
+      {
+        "ioc": "absservicesni.co.uk",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 04:08:51 UTC"
+      },
+      {
+        "ioc": "www.roselinebailly.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 03:22:54 UTC"
+      },
+      {
+        "ioc": "doris.oppa.page",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 02:47:02 UTC"
+      },
+      {
+        "ioc": "myo.styk.tv",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 02:22:54 UTC"
+      },
+      {
+        "ioc": "www.austinkinlerllc.stampinwithaheart.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 00:12:21 UTC"
+      },
+      {
+        "ioc": "manual.ctisistemas.com.br",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-11 22:20:07 UTC"
+      },
+      {
+        "ioc": "shimytrading.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-11 20:35:16 UTC"
+      },
       {
         "ioc": "nintendoswitch.gen.tr",
         "type": "domain",
         "confidence": 100,
         "first_seen": "2026-12-09 04:45:21 UTC"
-      },
-      {
-        "ioc": "magisteriumsummary.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-09 04:38:39 UTC"
-      },
-      {
-        "ioc": "medicatedguide.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-09 04:22:49 UTC"
-      },
-      {
-        "ioc": "missionhorsebrunch.rubyconsulting.ca",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-09 03:35:22 UTC"
-      },
-      {
-        "ioc": "lychnology.eu",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-09 03:29:54 UTC"
-      },
-      {
-        "ioc": "maugel.syprus.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-09 03:09:16 UTC"
-      },
-      {
-        "ioc": "neustart.mx",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-09 02:53:33 UTC"
-      },
-      {
-        "ioc": "maitreya-news.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-09 02:48:16 UTC"
-      },
-      {
-        "ioc": "newmillenniumburglarbars.net",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-09 01:30:57 UTC"
-      },
-      {
-        "ioc": "schankanlagenservice-laporta.de",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-08 22:29:18 UTC"
-      },
-      {
-        "ioc": "theexpensivebrand.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-08 21:40:03 UTC"
-      },
-      {
-        "ioc": "karcygraf.com.br",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-08 20:07:55 UTC"
-      },
-      {
-        "ioc": "realestate.leadsincoming.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-08 19:31:12 UTC"
-      },
-      {
-        "ioc": "paulinianaplanta.com.br",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-08 17:15:46 UTC"
-      },
-      {
-        "ioc": "camping.vonameland.de",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-08 15:41:21 UTC"
       }
     ]
   }
