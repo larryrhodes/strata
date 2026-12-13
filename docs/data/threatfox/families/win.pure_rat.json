@@ -1,8 +1,8 @@
 {
   "malware_id": "win.pure_rat",
   "family": "PureRAT",
-  "generated": "2026-12-10T04:27:21.135204+00:00",
-  "recent_window_ioc_count": 66,
+  "generated": "2026-12-13T05:20:23.503777+00:00",
+  "recent_window_ioc_count": 69,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.pure_rat",
   "description": "According to Morphisec, this RAT combines advanced in-memory execution, API and resource resolution at runtime, and layered evasion techniques. They have named it \u2018Resolver\u2019 due to its heavy reliance on runtime resolution mechanisms and dynamic resource handling, which make static and behavioral analysis significantly more difficult.",
   "alt_names": [
@@ -13,24 +13,23 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-11-04",
-      "latest": "2026-12-09"
+      "earliest": "2026-11-05",
+      "latest": "2026-12-12"
     },
     "ioc_type_breakdown": {
-      "ip:port": 455,
-      "sha256_hash": 16,
-      "md5_hash": 12,
-      "sha1_hash": 12,
-      "domain": 5
+      "ip:port": 460,
+      "sha256_hash": 13,
+      "domain": 9,
+      "md5_hash": 9,
+      "sha1_hash": 9
     },
     "confidence_distribution": {
-      "high": 357,
-      "medium": 143,
+      "high": 355,
+      "medium": 145,
       "low": 0
     },
     "activity_timeline": {
-      "2026-11-04": 15,
-      "2026-11-05": 27,
+      "2026-11-05": 5,
       "2026-11-06": 22,
       "2026-11-07": 9,
       "2026-11-08": 11,
@@ -64,36 +63,43 @@
       "2026-12-06": 4,
       "2026-12-07": 8,
       "2026-12-08": 13,
-      "2026-12-09": 8
+      "2026-12-09": 8,
+      "2026-12-10": 12,
+      "2026-12-11": 9,
+      "2026-12-12": 16
     },
     "top_ports": [
       {
         "port": "56003",
-        "count": 106
+        "count": 109
       },
       {
         "port": "443",
-        "count": 95
+        "count": 96
       },
       {
         "port": "56002",
-        "count": 83
+        "count": 84
       },
       {
         "port": "56001",
-        "count": 83
+        "count": 81
       },
       {
         "port": "6767",
-        "count": 11
+        "count": 12
       },
       {
         "port": "7222",
-        "count": 8
+        "count": 9
       },
       {
         "port": "53212",
         "count": 5
+      },
+      {
+        "port": "8080",
+        "count": 3
       },
       {
         "port": "8884",
@@ -102,102 +108,98 @@
       {
         "port": "2020",
         "count": 3
-      },
-      {
-        "port": "5000",
-        "count": 3
       }
     ],
     "sample_iocs": [
       {
-        "ioc": "87.76.205.55:56003",
+        "ioc": "87.76.205.196:56002",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-09 19:46:06 UTC"
+        "first_seen": "2026-12-12 19:46:07 UTC"
       },
       {
-        "ioc": "87.76.205.55:56002",
+        "ioc": "142.147.99.245:443",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-09 19:46:05 UTC"
+        "first_seen": "2026-12-12 19:43:33 UTC"
       },
       {
-        "ioc": "87.76.205.55:56001",
+        "ioc": "107.172.132.45:443",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-09 19:46:05 UTC"
+        "first_seen": "2026-12-12 19:43:14 UTC"
       },
       {
-        "ioc": "185.220.71.25:56003",
+        "ioc": "104.164.46.13:443",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-09 19:44:18 UTC"
+        "first_seen": "2026-12-12 19:43:10 UTC"
       },
       {
-        "ioc": "vantacore.space",
+        "ioc": "91.92.41.42:56003",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-12 09:46:13 UTC"
+      },
+      {
+        "ioc": "87.76.205.199:7008",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-12 09:46:09 UTC"
+      },
+      {
+        "ioc": "87.76.205.196:56003",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-12 09:46:09 UTC"
+      },
+      {
+        "ioc": "45.61.138.238:8080",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-12 09:45:38 UTC"
+      },
+      {
+        "ioc": "45.149.153.127:56003",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-12 09:45:33 UTC"
+      },
+      {
+        "ioc": "45.149.153.127:56002",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-12 09:45:32 UTC"
+      },
+      {
+        "ioc": "31.77.138.101:56003",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-12 09:45:17 UTC"
+      },
+      {
+        "ioc": "131.162.126.218:8080",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-12 09:43:29 UTC"
+      },
+      {
+        "ioc": "boot.kernelunk.workers.dev",
         "type": "domain",
-        "confidence": 80,
-        "first_seen": "2026-12-09 11:12:33 UTC"
+        "confidence": 100,
+        "first_seen": "2026-12-12 06:22:05 UTC"
       },
       {
-        "ioc": "82.108.210.27:56003",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-09 09:46:10 UTC"
+        "ioc": "muckcoding.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 06:22:03 UTC"
       },
       {
-        "ioc": "82.108.210.27:56001",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-09 09:46:10 UTC"
-      },
-      {
-        "ioc": "188.253.31.7:56003",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-09 09:44:27 UTC"
-      },
-      {
-        "ioc": "87.76.205.151:443",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-08 19:46:02 UTC"
-      },
-      {
-        "ioc": "82.108.210.27:56002",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-08 19:45:57 UTC"
-      },
-      {
-        "ioc": "64.20.59.175:56002",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-08 19:45:47 UTC"
-      },
-      {
-        "ioc": "64.20.59.175:56001",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-08 19:45:47 UTC"
-      },
-      {
-        "ioc": "45.139.104.152:443",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-08 19:45:26 UTC"
-      },
-      {
-        "ioc": "38.55.75.170:7222",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-08 19:45:20 UTC"
-      },
-      {
-        "ioc": "38.55.75.170:443",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-08 19:45:19 UTC"
+        "ioc": "muckanthropic.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 06:22:02 UTC"
       }
     ]
   }

@@ -1,8 +1,8 @@
 {
   "malware_id": "unknown_stealer",
   "family": "Unknown Stealer",
-  "generated": "2026-12-12T06:41:52.783348+00:00",
-  "recent_window_ioc_count": 177,
+  "generated": "2026-12-13T05:20:13.511058+00:00",
+  "recent_window_ioc_count": 160,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer",
   "description": null,
   "alt_names": [],
@@ -14,10 +14,10 @@
       "latest": "2026-12-12"
     },
     "ioc_type_breakdown": {
-      "sha256_hash": 268,
+      "sha256_hash": 266,
       "url": 142,
       "domain": 69,
-      "ip:port": 21
+      "ip:port": 23
     },
     "confidence_distribution": {
       "high": 493,
@@ -25,7 +25,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-11-29": 15,
+      "2026-11-29": 13,
       "2026-11-30": 49,
       "2026-12-01": 52,
       "2026-12-02": 87,
@@ -37,12 +37,12 @@
       "2026-12-08": 9,
       "2026-12-09": 8,
       "2026-12-10": 2,
-      "2026-12-12": 4
+      "2026-12-12": 6
     },
     "top_ports": [
       {
         "port": "443",
-        "count": 6
+        "count": 8
       },
       {
         "port": "80",
@@ -82,6 +82,18 @@
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "192.142.10.5:443",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-12 08:09:00 UTC"
+      },
+      {
+        "ioc": "192.142.10.5:443",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-12 08:08:58 UTC"
+      },
       {
         "ioc": "https://telegra.ph/Trail-fresh-spring-ledger-12-06",
         "type": "url",
@@ -159,18 +171,6 @@
         "type": "url",
         "confidence": 100,
         "first_seen": "2026-12-09 08:15:26 UTC"
-      },
-      {
-        "ioc": "668f0024636ae707f29ecfd3e7a20c1e0ddd03a90a52c0d16dcb6f73cfa4840f",
-        "type": "sha256_hash",
-        "confidence": 85,
-        "first_seen": "2026-12-09 02:03:03 UTC"
-      },
-      {
-        "ioc": "ced0dcb5cc13798ab53c262aff43c3ad769657567107406b65907824db52abcb",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-08 10:02:54 UTC"
       }
     ]
   }

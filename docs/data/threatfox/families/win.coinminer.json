@@ -1,8 +1,8 @@
 {
   "malware_id": "win.coinminer",
   "family": "Coinminer",
-  "generated": "2026-12-12T06:41:43.919303+00:00",
-  "recent_window_ioc_count": 232,
+  "generated": "2026-12-13T05:20:11.135858+00:00",
+  "recent_window_ioc_count": 217,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.coinminer",
   "description": "Coinminer is an unwanted malicious software which uses the victim's computational power (CPU and RAM mostly) to mine for coins (for example Monero or Zcash). The malware achieves persistence by adding one of the opensource miners on startup without the victim's consensus. Most sophisticated coin miners use timer settings or cap the CPU usage in order to remain stealthy.",
   "alt_names": [],
@@ -11,13 +11,14 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-10-22",
-      "latest": "2026-12-12"
+      "latest": "2026-12-13"
     },
     "ioc_type_breakdown": {
-      "sha256_hash": 183,
-      "md5_hash": 157,
-      "sha1_hash": 156,
-      "ip:port": 3,
+      "sha256_hash": 177,
+      "md5_hash": 151,
+      "sha1_hash": 150,
+      "domain": 16,
+      "ip:port": 5,
       "url": 1
     },
     "confidence_distribution": {
@@ -26,7 +27,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-10-22": 65,
+      "2026-10-22": 47,
       "2026-10-24": 3,
       "2026-10-25": 3,
       "2026-10-27": 15,
@@ -62,104 +63,113 @@
       "2026-12-06": 186,
       "2026-12-09": 3,
       "2026-12-11": 9,
-      "2026-12-12": 1
+      "2026-12-12": 16,
+      "2026-12-13": 3
     },
     "top_ports": [
       {
         "port": "3333",
         "count": 3
+      },
+      {
+        "port": "443",
+        "count": 1
+      },
+      {
+        "port": "4430",
+        "count": 1
       }
     ],
     "sample_iocs": [
       {
-        "ioc": "2deb5efa87e24c23bed6df7635d5aab87b99d73db37c0248f6e34998398a03b7",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-12 03:03:28 UTC"
+        "ioc": "c2-relay.f1push-eino.workers.dev",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-13 04:34:21 UTC"
       },
       {
-        "ioc": "e95059c159ce49d679fd65f1cacd0029",
-        "type": "md5_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-11 00:31:19 UTC"
+        "ioc": "td-gw-01.f1push-eino.workers.dev",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-13 04:34:21 UTC"
       },
       {
-        "ioc": "df53d35a967b10db7a4753cbaebec962cf7e6e20",
-        "type": "sha1_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-11 00:31:19 UTC"
+        "ioc": "87.121.52.171:443",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-13 04:33:55 UTC"
       },
       {
-        "ioc": "29034afdc04c9ba19b0c14c4f62ac3adecebd161366f4dcb511f170b47bc4faa",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-11 00:31:18 UTC"
+        "ioc": "149.104.111.81:4430",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-12 07:12:46 UTC"
       },
       {
-        "ioc": "000e8abd6ec3b6d662ecb25310efc615",
-        "type": "md5_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-11 00:31:18 UTC"
+        "ioc": "3266666.xyz",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 07:09:28 UTC"
       },
       {
-        "ioc": "93b9fd849bde08c8621f76bb7f2d90e9474db63a",
-        "type": "sha1_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-11 00:31:18 UTC"
+        "ioc": "366681.xyz",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 07:09:28 UTC"
       },
       {
-        "ioc": "28395b936574d30a1ecd3b6a4db2c37e8602b0bdfd4772c48e78ffcc626ee278",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-11 00:31:18 UTC"
+        "ioc": "368881.xyz",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 07:09:28 UTC"
       },
       {
-        "ioc": "bc997ab05ea6836670ee5b44c6883a76",
-        "type": "md5_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-11 00:31:10 UTC"
+        "ioc": "399191.xyz",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 07:09:28 UTC"
       },
       {
-        "ioc": "0f6fa845ed1e6e3e04f8b8ac0d796430ee1bf0e9",
-        "type": "sha1_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-11 00:31:09 UTC"
+        "ioc": "567825.xyz",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 07:09:28 UTC"
       },
       {
-        "ioc": "c4951903f2f05d62a0a450cade2116743829ffdba41b60fe7fd12afc09a4d0d2",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-11 00:31:09 UTC"
+        "ioc": "567829.xyz",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 07:09:28 UTC"
       },
       {
-        "ioc": "40cb00179e887b2283b936b100bfab0f24265c0e8e6527ce7ad8b5001d886325",
-        "type": "sha256_hash",
-        "confidence": 90,
-        "first_seen": "2026-12-09 03:03:14 UTC"
+        "ioc": "586665.xyz",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 07:09:28 UTC"
       },
       {
-        "ioc": "273d519897e3e2802f43811ad526b41dcf4f7cf1b6af5c7d9ce40491f5ef9feb",
-        "type": "sha256_hash",
-        "confidence": 90,
-        "first_seen": "2026-12-09 03:03:13 UTC"
+        "ioc": "658882.xyz",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 07:09:28 UTC"
       },
       {
-        "ioc": "a62bebb3491a77a3b64e722c3cf283488ff28ceb22b6e8276c8ed9fe963032f6",
-        "type": "sha256_hash",
-        "confidence": 90,
-        "first_seen": "2026-12-09 03:03:12 UTC"
+        "ioc": "685151.xyz",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 07:09:28 UTC"
       },
       {
-        "ioc": "b90cf748cfd0604d98e514fa7cd6c4ed",
-        "type": "md5_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-06 16:45:54 UTC"
+        "ioc": "685333.xyz",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 07:09:28 UTC"
       },
       {
-        "ioc": "8e76eac62b8c6def63fee7d389e1d6ab088618a3",
-        "type": "sha1_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-06 16:45:54 UTC"
+        "ioc": "699191.xyz",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-12 07:09:28 UTC"
       }
     ]
   }
