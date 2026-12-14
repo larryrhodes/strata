@@ -1,8 +1,8 @@
 {
   "malware_id": "win.cobalt_strike",
   "family": "Cobalt Strike",
-  "generated": "2026-12-13T05:20:04.540286+00:00",
-  "recent_window_ioc_count": 316,
+  "generated": "2026-12-14T04:30:57.542025+00:00",
+  "recent_window_ioc_count": 307,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike",
   "description": "Cobalt Strike is a paid penetration testing product that allows an attacker to deploy an agent named 'Beacon' on the victim machine. Beacon includes a wealth of functionality to the attacker, including, but not limited to command execution, key logging, file transfer, SOCKS proxying, privilege escalation, mimikatz, port scanning and lateral movement. Beacon is in-memory/file-less, in that it consists of stageless or multi-stage shellcode that once loaded by exploiting a vulnerability or executing a shellcode loader, will reflectively load itself into the memory of a process without touching the disk. It supports C2 and staging over HTTP, HTTPS, DNS, SMB named pipes as well as forward and reverse TCP; Beacons can be daisy-chained. Cobalt Strike comes with a toolkit for developing shellcode loaders, called Artifact Kit.\r\n\r\nThe Beacon implant has become popular amongst targeted attackers and criminal users as it is well written, stable, and highly customizable.",
   "alt_names": [
@@ -54,7 +54,7 @@
       "low": 30
     },
     "activity_timeline": {
-      "2026-12-01": 19,
+      "2026-12-01": 3,
       "2026-12-02": 18,
       "2026-12-03": 13,
       "2026-12-04": 108,
@@ -66,20 +66,20 @@
       "2026-12-10": 31,
       "2026-12-11": 176,
       "2026-12-12": 23,
-      "2026-12-13": 13
+      "2026-12-13": 29
     },
     "top_ports": [
       {
         "port": "80",
-        "count": 169
+        "count": 170
       },
       {
         "port": "8080",
-        "count": 36
+        "count": 37
       },
       {
         "port": "443",
-        "count": 36
+        "count": 37
       },
       {
         "port": "50050",
@@ -87,7 +87,7 @@
       },
       {
         "port": "22",
-        "count": 16
+        "count": 15
       },
       {
         "port": "8443",
@@ -112,94 +112,94 @@
     ],
     "sample_iocs": [
       {
-        "ioc": "168.100.8.190:52210",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-13 05:11:20 UTC"
-      },
-      {
-        "ioc": "38.76.210.37:50010",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-13 05:10:58 UTC"
-      },
-      {
-        "ioc": "23.27.28.147:22",
+        "ioc": "103.115.56.12:8080",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-12-13 05:05:08 UTC"
+        "first_seen": "2026-12-13 21:05:05 UTC"
       },
       {
-        "ioc": "191.124.123.43:41670",
+        "ioc": "23.27.28.147:1433",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-12-13 05:05:07 UTC"
+        "first_seen": "2026-12-13 20:05:07 UTC"
       },
       {
-        "ioc": "191.124.123.43:21281",
+        "ioc": "103.115.56.12:443",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-12-13 05:05:07 UTC"
+        "first_seen": "2026-12-13 20:05:06 UTC"
       },
       {
-        "ioc": "191.124.123.43:8082",
+        "ioc": "103.115.56.12:80",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-12-13 05:05:05 UTC"
+        "first_seen": "2026-12-13 20:05:05 UTC"
       },
       {
-        "ioc": "191.124.123.43:8081",
+        "ioc": "212.111.80.151:6001",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-12-13 05:05:05 UTC"
+        "first_seen": "2026-12-13 14:05:06 UTC"
       },
       {
-        "ioc": "191.124.123.43:8080",
+        "ioc": "212.111.80.151:8080",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-12-13 04:05:07 UTC"
+        "first_seen": "2026-12-13 13:05:06 UTC"
       },
       {
-        "ioc": "191.124.123.43:443",
+        "ioc": "212.111.80.151:80",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-12-13 04:05:06 UTC"
+        "first_seen": "2026-12-13 13:05:06 UTC"
       },
       {
-        "ioc": "191.124.123.43:80",
+        "ioc": "212.111.80.151:443",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-12-13 04:05:06 UTC"
+        "first_seen": "2026-12-13 13:05:06 UTC"
       },
       {
-        "ioc": "38.127.8.37:8080",
+        "ioc": "212.111.80.151:22",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-12-13 01:05:07 UTC"
+        "first_seen": "2026-12-13 13:05:06 UTC"
       },
       {
-        "ioc": "38.127.8.37:80",
+        "ioc": "152.136.30.242:8082",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-12-13 01:05:06 UTC"
+        "first_seen": "2026-12-13 13:05:05 UTC"
       },
       {
-        "ioc": "38.127.8.37:443",
+        "ioc": "213.111.149.219:8080",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-12-13 01:05:05 UTC"
+        "first_seen": "2026-12-13 07:34:17 UTC"
       },
       {
-        "ioc": "keepscience.st",
-        "type": "domain",
-        "confidence": 75,
-        "first_seen": "2026-12-12 13:46:12 UTC"
-      },
-      {
-        "ioc": "45.76.216.220:22",
+        "ioc": "191.40.41.46:9000",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-12-12 10:05:08 UTC"
+        "first_seen": "2026-12-13 07:34:12 UTC"
+      },
+      {
+        "ioc": "191.124.123.43:888",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-13 07:05:07 UTC"
+      },
+      {
+        "ioc": "23.27.28.147:8080",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-13 07:05:05 UTC"
+      },
+      {
+        "ioc": "23.27.28.147:80",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-13 06:05:08 UTC"
       }
     ]
   }

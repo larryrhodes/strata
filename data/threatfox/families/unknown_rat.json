@@ -1,8 +1,8 @@
 {
   "malware_id": "unknown_rat",
   "family": "Unknown RAT",
-  "generated": "2026-12-13T05:20:12.261897+00:00",
-  "recent_window_ioc_count": 194,
+  "generated": "2026-12-14T04:31:08.754463+00:00",
+  "recent_window_ioc_count": 154,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat",
   "description": null,
   "alt_names": [],
@@ -10,24 +10,22 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-11-06",
-      "latest": "2026-12-12"
+      "earliest": "2026-11-08",
+      "latest": "2026-12-13"
     },
     "ioc_type_breakdown": {
-      "url": 235,
-      "ip:port": 101,
-      "domain": 98,
-      "sha256_hash": 66
+      "url": 233,
+      "ip:port": 102,
+      "domain": 97,
+      "sha256_hash": 68
     },
     "confidence_distribution": {
-      "high": 482,
-      "medium": 18,
+      "high": 483,
+      "medium": 17,
       "low": 0
     },
     "activity_timeline": {
-      "2026-11-06": 1,
-      "2026-11-07": 3,
-      "2026-11-08": 18,
+      "2026-11-08": 15,
       "2026-11-09": 3,
       "2026-11-10": 4,
       "2026-11-11": 5,
@@ -60,12 +58,13 @@
       "2026-12-09": 7,
       "2026-12-10": 12,
       "2026-12-11": 21,
-      "2026-12-12": 7
+      "2026-12-12": 7,
+      "2026-12-13": 7
     },
     "top_ports": [
       {
         "port": "443",
-        "count": 19
+        "count": 20
       },
       {
         "port": "8041",
@@ -73,7 +72,7 @@
       },
       {
         "port": "8080",
-        "count": 11
+        "count": 10
       },
       {
         "port": "43592",
@@ -100,11 +99,53 @@
         "count": 2
       },
       {
-        "port": "7777",
+        "port": "955",
         "count": 1
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "addwfdf.jkiuy.shop",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-13 12:04:41 UTC"
+      },
+      {
+        "ioc": "bleakmidnight.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-13 12:04:41 UTC"
+      },
+      {
+        "ioc": "b1b5a3ff3273704555d84176a1009ff4ffe126c268c4d8500ffcfc7d42e30181",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-13 07:16:47 UTC"
+      },
+      {
+        "ioc": "167.99.220.84:443",
+        "type": "ip:port",
+        "confidence": 95,
+        "first_seen": "2026-12-13 07:16:47 UTC"
+      },
+      {
+        "ioc": "1a9eff9afc9dfff3e3f0e7abac3b2411ed317b0acd3c6e3dafa9b81393e1aaa3",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-13 07:16:46 UTC"
+      },
+      {
+        "ioc": "137.23.39.229:955",
+        "type": "ip:port",
+        "confidence": 95,
+        "first_seen": "2026-12-13 07:16:46 UTC"
+      },
+      {
+        "ioc": "48.102.134.216:21112",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-13 07:16:35 UTC"
+      },
       {
         "ioc": "85.137.252.13:7777",
         "type": "ip:port",
@@ -152,48 +193,6 @@
         "type": "sha256_hash",
         "confidence": 90,
         "first_seen": "2026-12-11 17:44:27 UTC"
-      },
-      {
-        "ioc": "http://89.110.111.68:44444/poseidon-val-net",
-        "type": "url",
-        "confidence": 90,
-        "first_seen": "2026-12-11 17:44:23 UTC"
-      },
-      {
-        "ioc": "https://www.gbvft.com/api/build/download/svchost.exe-windows-amd64-d660fab8.exe",
-        "type": "url",
-        "confidence": 95,
-        "first_seen": "2026-12-11 17:44:22 UTC"
-      },
-      {
-        "ioc": "https://179.43.175.22.nip.io/dl/v8agent.exe",
-        "type": "url",
-        "confidence": 90,
-        "first_seen": "2026-12-11 14:22:52 UTC"
-      },
-      {
-        "ioc": "f7ad94dd80c54168eb486024dd143143543c0e930e4d6789d37b49c3d4088579",
-        "type": "sha256_hash",
-        "confidence": 90,
-        "first_seen": "2026-12-11 14:22:52 UTC"
-      },
-      {
-        "ioc": "7fa20980ca4f347dd9eed3c34fd2d42cca60dc609196634d2f9868349d189fef",
-        "type": "sha256_hash",
-        "confidence": 90,
-        "first_seen": "2026-12-11 14:22:51 UTC"
-      },
-      {
-        "ioc": "https://179.43.175.22/dl/credscan6.ps1",
-        "type": "url",
-        "confidence": 90,
-        "first_seen": "2026-12-11 14:22:50 UTC"
-      },
-      {
-        "ioc": "8d127820722ae65a8843d20d0dc251977a028b845a2dfae6d5ba0e1a1b891fc0",
-        "type": "sha256_hash",
-        "confidence": 85,
-        "first_seen": "2026-12-11 14:20:43 UTC"
       }
     ]
   }

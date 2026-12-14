@@ -1,8 +1,8 @@
 {
   "malware_id": "js.iclickfix",
   "family": "IClickFix",
-  "generated": "2026-12-13T05:20:18.972492+00:00",
-  "recent_window_ioc_count": 80,
+  "generated": "2026-12-14T04:31:24.242971+00:00",
+  "recent_window_ioc_count": 66,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix",
   "description": "IClickFix is a malicious JavaScript framework deployed on compromised WordPress sites to deliver further malware using the ClickFix social engineering tactic and fake Cloudflare Turnstile CAPTCHA challenge.",
   "alt_names": [],
@@ -10,12 +10,14 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-11-22",
-      "latest": "2026-12-10"
+      "earliest": "2026-11-15",
+      "latest": "2026-12-14"
     },
     "ioc_type_breakdown": {
-      "domain": 495,
-      "ip:port": 5
+      "domain": 484,
+      "url": 8,
+      "ip:port": 7,
+      "sha256_hash": 1
     },
     "confidence_distribution": {
       "high": 496,
@@ -23,7 +25,14 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-11-22": 18,
+      "2026-11-15": 32,
+      "2026-11-16": 22,
+      "2026-11-17": 42,
+      "2026-11-18": 60,
+      "2026-11-19": 11,
+      "2026-11-20": 15,
+      "2026-11-21": 9,
+      "2026-11-22": 39,
       "2026-11-23": 26,
       "2026-11-24": 24,
       "2026-11-25": 33,
@@ -32,32 +41,52 @@
       "2026-11-28": 23,
       "2026-11-29": 18,
       "2026-11-30": 23,
-      "2026-12-01": 209,
+      "2026-12-01": 9,
       "2026-12-02": 3,
       "2026-12-03": 1,
       "2026-12-04": 3,
-      "2026-12-05": 5,
-      "2026-12-06": 16,
+      "2026-12-05": 3,
+      "2026-12-06": 3,
       "2026-12-07": 18,
       "2026-12-08": 22,
       "2026-12-09": 16,
-      "2026-12-10": 7
+      "2026-12-10": 7,
+      "2026-12-13": 2,
+      "2026-12-14": 1
     },
     "top_ports": [
       {
         "port": "443",
-        "count": 3
+        "count": 4
+      },
+      {
+        "port": "80",
+        "count": 2
       },
       {
         "port": "8443",
         "count": 1
-      },
-      {
-        "port": "80",
-        "count": 1
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "browse.older-codes.beer",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-14 00:48:12 UTC"
+      },
+      {
+        "ioc": "sslyytocx22.cc",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-13 09:09:18 UTC"
+      },
+      {
+        "ioc": "sslrdszcp02.cc",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-13 09:09:18 UTC"
+      },
       {
         "ioc": "billpro.in",
         "type": "domain",
@@ -129,24 +158,6 @@
         "type": "domain",
         "confidence": 75,
         "first_seen": "2026-12-09 12:34:32 UTC"
-      },
-      {
-        "ioc": "www.asso-audrey.org",
-        "type": "domain",
-        "confidence": 75,
-        "first_seen": "2026-12-09 12:34:30 UTC"
-      },
-      {
-        "ioc": "flippingscriptelaine.xyz",
-        "type": "domain",
-        "confidence": 75,
-        "first_seen": "2026-12-09 08:16:13 UTC"
-      },
-      {
-        "ioc": "pcupdate.click",
-        "type": "domain",
-        "confidence": 75,
-        "first_seen": "2026-12-09 08:16:12 UTC"
       }
     ]
   }

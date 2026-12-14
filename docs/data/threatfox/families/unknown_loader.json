@@ -1,8 +1,8 @@
 {
   "malware_id": "unknown_loader",
   "family": "Unknown Loader",
-  "generated": "2026-12-13T05:19:57.243362+00:00",
-  "recent_window_ioc_count": 759,
+  "generated": "2026-12-14T04:30:56.261276+00:00",
+  "recent_window_ioc_count": 334,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader",
   "description": null,
   "alt_names": [],
@@ -11,30 +11,47 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-12-06",
-      "latest": "2026-12-13"
+      "latest": "2026-12-14"
     },
     "ioc_type_breakdown": {
-      "domain": 193,
-      "sha256_hash": 174,
+      "sha256_hash": 182,
+      "domain": 173,
       "url": 125,
-      "ip:port": 8
+      "ip:port": 20
     },
     "confidence_distribution": {
-      "high": 499,
-      "medium": 1,
+      "high": 496,
+      "medium": 4,
       "low": 0
     },
     "activity_timeline": {
-      "2026-12-06": 183,
+      "2026-12-06": 161,
       "2026-12-07": 34,
       "2026-12-08": 25,
       "2026-12-09": 33,
       "2026-12-10": 23,
       "2026-12-11": 159,
       "2026-12-12": 29,
-      "2026-12-13": 14
+      "2026-12-13": 29,
+      "2026-12-14": 7
     },
     "top_ports": [
+      {
+        "port": "8082",
+        "count": 3
+      },
+      {
+        "port": "8081",
+        "count": 3
+      },
+      {
+        "port": "8090",
+        "count": 3
+      },
+      {
+        "port": "8000",
+        "count": 3
+      },
       {
         "port": "8098",
         "count": 1
@@ -58,106 +75,98 @@
       {
         "port": "2086",
         "count": 1
-      },
-      {
-        "port": "8880",
-        "count": 1
-      },
-      {
-        "port": "2095",
-        "count": 1
       }
     ],
     "sample_iocs": [
       {
-        "ioc": "e9326d1936e97e12c04699921541c41cb3a355e5c0f4b250af3202570d410688",
+        "ioc": "52836fe256e0c34e804e6de177e3c542e9e5f0354600e9934bd62460b1765c1c",
         "type": "sha256_hash",
         "confidence": 80,
-        "first_seen": "2026-12-13 04:03:54 UTC"
+        "first_seen": "2026-12-14 03:04:17 UTC"
       },
       {
-        "ioc": "090edf9c38dc3027da0057538d0e9e8dd0f5cd9ff49a0b565e0b4c9ab03f411c",
+        "ioc": "ed4777a32ee18825699ec7552b353e8a4adbe7e4934c57088aee1e213f44aaca",
+        "type": "sha256_hash",
+        "confidence": 80,
+        "first_seen": "2026-12-14 03:04:16 UTC"
+      },
+      {
+        "ioc": "3f79224a077b70130bc31de5fba5820eb977dbd8d6b26ac9d67cdb43475ddbb4",
+        "type": "sha256_hash",
+        "confidence": 80,
+        "first_seen": "2026-12-14 03:04:15 UTC"
+      },
+      {
+        "ioc": "0414834751060cfa63baa7b6d82972731bac69cdccdb9c8680645be6252f5d72",
+        "type": "sha256_hash",
+        "confidence": 80,
+        "first_seen": "2026-12-14 03:04:14 UTC"
+      },
+      {
+        "ioc": "4bbbcad5f2067e5d3d5caf454e7a7f1ad25567473143c6f5e7cdb8f9f18e171a",
         "type": "sha256_hash",
         "confidence": 85,
-        "first_seen": "2026-12-13 04:03:53 UTC"
+        "first_seen": "2026-12-14 03:04:13 UTC"
       },
       {
-        "ioc": "1cdb28a5851b9c7479cef9b5d59e5bdcf053bcd50551c7d7c26f49dbc93a4601",
+        "ioc": "61e7a1cc10d1efd88ca5f27f39d641db53172b81538a2c1f56cd68c5a68fc0c7",
         "type": "sha256_hash",
         "confidence": 85,
-        "first_seen": "2026-12-13 04:03:52 UTC"
+        "first_seen": "2026-12-14 03:04:12 UTC"
       },
       {
-        "ioc": "c45edec6b17071ba62014469ccf44856a85e143a20bb2958c205ef9cf5d4ed2a",
+        "ioc": "caaa1d76b6cbf55ae1f4a7433895f8a09e7b43205e3e1b8ea4450fcc3cdc345c",
         "type": "sha256_hash",
         "confidence": 85,
-        "first_seen": "2026-12-13 04:03:51 UTC"
+        "first_seen": "2026-12-14 03:04:11 UTC"
       },
       {
-        "ioc": "f5cd2a60e94502f48cc4affccd61b35c144068e7177e5166c1953675c4843ddb",
-        "type": "sha256_hash",
-        "confidence": 85,
-        "first_seen": "2026-12-13 04:03:50 UTC"
-      },
-      {
-        "ioc": "8f788f2ee23ba5e08c837f83ac3865cb6161299599a603e37ec842f090cba141",
-        "type": "sha256_hash",
-        "confidence": 85,
-        "first_seen": "2026-12-13 04:03:49 UTC"
-      },
-      {
-        "ioc": "ee1ff4232bded7894b89f7597fb249d91887817cfd2a0e39a67f283f540394cf",
-        "type": "sha256_hash",
-        "confidence": 85,
-        "first_seen": "2026-12-13 04:03:48 UTC"
-      },
-      {
-        "ioc": "5c2460bc4303893a41b8d6e96240050c914579e4e5f1cee28c387ef1cdd48df2",
-        "type": "sha256_hash",
-        "confidence": 85,
-        "first_seen": "2026-12-13 04:03:47 UTC"
-      },
-      {
-        "ioc": "0add25e1c7bee4ffaf6324f2da34223b533f4d220555b551001dc1dc18a3674b",
-        "type": "sha256_hash",
-        "confidence": 85,
-        "first_seen": "2026-12-13 04:03:46 UTC"
-      },
-      {
-        "ioc": "4b1feb7ff65c3711fd5c62533a7095341363e1a17a3ef5fcd152ba31ec3135cf",
-        "type": "sha256_hash",
-        "confidence": 85,
-        "first_seen": "2026-12-13 04:03:45 UTC"
-      },
-      {
-        "ioc": "a17be68954f3c7bc2f2d5c3feb3ed779a891a91ab086e20ca7d63def7b474c91",
-        "type": "sha256_hash",
-        "confidence": 85,
-        "first_seen": "2026-12-13 04:03:44 UTC"
-      },
-      {
-        "ioc": "9ea935819d577d71ff917d4978ea3f0d5dbc2216cf8d64924adbac2745957bbe",
-        "type": "sha256_hash",
-        "confidence": 85,
-        "first_seen": "2026-12-13 04:03:43 UTC"
-      },
-      {
-        "ioc": "0afa7210b67ab4399c53bf8816b541cbb45d422f4458a4d40b96463c32611d1b",
-        "type": "sha256_hash",
-        "confidence": 85,
-        "first_seen": "2026-12-13 04:03:42 UTC"
-      },
-      {
-        "ioc": "0fbe45f5b0eda8fb07e312b5dfef222db016ecad9d2ed1e02e1f96e2a0f8671f",
-        "type": "sha256_hash",
-        "confidence": 85,
-        "first_seen": "2026-12-13 04:03:41 UTC"
-      },
-      {
-        "ioc": "aae9b51fad9cea8ae4b69229bcd3623341b6af6687b4a68ec422778b96fb7216",
-        "type": "sha256_hash",
+        "ioc": "31.59.41.155:8082",
+        "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-12 12:03:33 UTC"
+        "first_seen": "2026-12-13 15:31:49 UTC"
+      },
+      {
+        "ioc": "31.58.209.241:8082",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-13 15:31:49 UTC"
+      },
+      {
+        "ioc": "31.56.146.71:8082",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-13 15:31:49 UTC"
+      },
+      {
+        "ioc": "31.59.41.155:8081",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-13 15:31:49 UTC"
+      },
+      {
+        "ioc": "31.58.209.241:8081",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-13 15:31:49 UTC"
+      },
+      {
+        "ioc": "31.56.146.71:8081",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-13 15:31:49 UTC"
+      },
+      {
+        "ioc": "31.59.41.155:8090",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-13 12:37:01 UTC"
+      },
+      {
+        "ioc": "31.58.209.241:8090",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-13 12:37:01 UTC"
       }
     ]
   }

@@ -1,25 +1,25 @@
 {
   "malware_id": "elf.potassium",
   "family": "Potassium",
-  "generated": "2026-12-13T05:20:16.870143+00:00",
-  "recent_window_ioc_count": 118,
+  "generated": "2026-12-14T04:31:12.338423+00:00",
+  "recent_window_ioc_count": 124,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.potassium",
   "description": "Mirai-derived DDoS bot for Android and Linux IoT devices, spread through exposed ADB, telnet, and command injection in router and DVR web interfaces. It stands apart from other Mirai forks through a ChaCha20-encrypted config table whose static key and nonce are shared by every build, and a reverse shell (SHELL/SHOUT) carried over the C2 connection.",
   "alt_names": [],
   "associated_groups": [],
   "stats": {
-    "total_iocs": 366,
+    "total_iocs": 372,
     "date_range": {
       "earliest": "2026-09-26",
-      "latest": "2026-12-12"
+      "latest": "2026-12-13"
     },
     "ioc_type_breakdown": {
-      "ip:port": 363,
+      "ip:port": 369,
       "sha256_hash": 2,
       "domain": 1
     },
     "confidence_distribution": {
-      "high": 364,
+      "high": 370,
       "medium": 2,
       "low": 0
     },
@@ -62,7 +62,8 @@
       "2026-12-09": 9,
       "2026-12-10": 19,
       "2026-12-11": 49,
-      "2026-12-12": 33
+      "2026-12-12": 33,
+      "2026-12-13": 6
     },
     "top_ports": [
       {
@@ -75,7 +76,7 @@
       },
       {
         "port": "50217",
-        "count": 45
+        "count": 47
       },
       {
         "port": "23789",
@@ -87,15 +88,15 @@
       },
       {
         "port": "50341",
-        "count": 12
+        "count": 13
+      },
+      {
+        "port": "50488",
+        "count": 9
       },
       {
         "port": "32876",
         "count": 9
-      },
-      {
-        "port": "50488",
-        "count": 8
       },
       {
         "port": "42061",
@@ -107,6 +108,42 @@
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "94.183.151.123:50217",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-13 21:54:47 UTC"
+      },
+      {
+        "ioc": "94.183.151.123:50488",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-13 21:23:45 UTC"
+      },
+      {
+        "ioc": "94.183.151.117:50341",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-13 21:23:45 UTC"
+      },
+      {
+        "ioc": "94.183.151.123:50613",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-13 21:05:41 UTC"
+      },
+      {
+        "ioc": "94.183.151.117:52645",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-13 21:05:41 UTC"
+      },
+      {
+        "ioc": "94.183.151.117:50217",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-13 16:29:01 UTC"
+      },
       {
         "ioc": "91.142.77.227:50341",
         "type": "ip:port",
@@ -160,42 +197,6 @@
         "type": "ip:port",
         "confidence": 100,
         "first_seen": "2026-12-12 22:11:47 UTC"
-      },
-      {
-        "ioc": "62.60.226.186:50217",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-12 21:56:05 UTC"
-      },
-      {
-        "ioc": "196.251.107.146:50217",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-12 21:56:05 UTC"
-      },
-      {
-        "ioc": "192.162.199.191:50217",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-12 21:56:05 UTC"
-      },
-      {
-        "ioc": "192.162.199.184:50217",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-12 21:56:05 UTC"
-      },
-      {
-        "ioc": "192.162.199.170:50217",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-12 21:56:05 UTC"
-      },
-      {
-        "ioc": "91.142.77.227:51603",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-12 18:45:00 UTC"
       }
     ]
   }
