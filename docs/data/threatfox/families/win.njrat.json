@@ -1,8 +1,8 @@
 {
   "malware_id": "win.njrat",
   "family": "NjRAT",
-  "generated": "2026-12-14T04:31:22.734328+00:00",
-  "recent_window_ioc_count": 68,
+  "generated": "2026-12-15T10:57:21.418212+00:00",
+  "recent_window_ioc_count": 69,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.njrat",
   "description": "RedPacket Security describes NJRat as \"a remote access trojan (RAT) has capabilities to log keystrokes, access the victim's camera, steal credentials stored in browsers, open a reverse shell, upload/download files, view the victim's desktop, perform process, file, and registry manipulations, and capabilities to let the attacker update, uninstall, restart, close, disconnect the RAT and rename its campaign ID. Through the Command & Control (CnC) server software, the attacker has capabilities to create and configure the malware to spread through USB drives.\"\r\n\r\nIt is supposedly popular with actors in the Middle East. Similar to other RATs, many leaked builders may be backdoored.",
   "alt_names": [
@@ -18,16 +18,16 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-10-14",
-      "latest": "2026-12-12"
+      "earliest": "2026-10-15",
+      "latest": "2026-12-15"
     },
     "ioc_type_breakdown": {
-      "sha256_hash": 131,
-      "md5_hash": 128,
-      "sha1_hash": 128,
-      "ip:port": 85,
-      "domain": 17,
-      "url": 11
+      "sha256_hash": 130,
+      "md5_hash": 127,
+      "sha1_hash": 127,
+      "ip:port": 86,
+      "domain": 18,
+      "url": 12
     },
     "confidence_distribution": {
       "high": 473,
@@ -35,8 +35,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-10-14": 3,
-      "2026-10-15": 11,
+      "2026-10-15": 9,
       "2026-10-16": 8,
       "2026-10-17": 3,
       "2026-10-18": 2,
@@ -83,7 +82,9 @@
       "2026-12-09": 4,
       "2026-12-10": 35,
       "2026-12-11": 16,
-      "2026-12-12": 5
+      "2026-12-12": 5,
+      "2026-12-14": 1,
+      "2026-12-15": 4
     },
     "top_ports": [
       {
@@ -111,23 +112,53 @@
         "count": 2
       },
       {
+        "port": "13315",
+        "count": 1
+      },
+      {
+        "port": "888",
+        "count": 1
+      },
+      {
+        "port": "13986",
+        "count": 1
+      },
+      {
         "port": "13781",
-        "count": 1
-      },
-      {
-        "port": "18390",
-        "count": 1
-      },
-      {
-        "port": "7878",
-        "count": 1
-      },
-      {
-        "port": "17383",
         "count": 1
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "mndasl22.duckdns.org",
+        "type": "domain",
+        "confidence": 95,
+        "first_seen": "2026-12-15 00:50:56 UTC"
+      },
+      {
+        "ioc": "147.185.221.17:13315",
+        "type": "ip:port",
+        "confidence": 95,
+        "first_seen": "2026-12-15 00:50:36 UTC"
+      },
+      {
+        "ioc": "https://rt.pornhub.com/view_video.php?viewkey=ph62c78938284e0",
+        "type": "url",
+        "confidence": 95,
+        "first_seen": "2026-12-15 00:50:21 UTC"
+      },
+      {
+        "ioc": "188.120.233.104:888",
+        "type": "ip:port",
+        "confidence": 95,
+        "first_seen": "2026-12-15 00:50:08 UTC"
+      },
+      {
+        "ioc": "124.222.73.132:13986",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-14 20:50:03 UTC"
+      },
       {
         "ioc": "5b689cccfde24ca174697bad1fead5c108549c09d6aeb4917868db1e12b68e39",
         "type": "sha256_hash",
@@ -187,36 +218,6 @@
         "type": "md5_hash",
         "confidence": 95,
         "first_seen": "2026-12-11 00:31:14 UTC"
-      },
-      {
-        "ioc": "a1ef2136db6a4e87b8ea8de3875660d2f114b6e3",
-        "type": "sha1_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-11 00:31:14 UTC"
-      },
-      {
-        "ioc": "361ca6f14ade6c7e0f96d00f8485acdc8b7a9c8b5c1162db16a65bf582ed9a43",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-11 00:31:14 UTC"
-      },
-      {
-        "ioc": "0aeaafe39c45f838fff026eefcda5aff",
-        "type": "md5_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-11 00:31:14 UTC"
-      },
-      {
-        "ioc": "b8de1c82db5d8ff522f28e57c49dbb2f8c900f15",
-        "type": "sha1_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-11 00:31:13 UTC"
-      },
-      {
-        "ioc": "6c4d8c203e5c5b25540b852db05e6fa8de9e4998f3b4b62747df306785fa5d0b",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-11 00:31:13 UTC"
       }
     ]
   }

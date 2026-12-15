@@ -1,8 +1,8 @@
 {
   "malware_id": "win.salatstealer",
   "family": "SalatStealer",
-  "generated": "2026-12-12T06:41:48.190670+00:00",
-  "recent_window_ioc_count": 214,
+  "generated": "2026-12-15T10:57:25.711700+00:00",
+  "recent_window_ioc_count": 45,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.salatstealer",
   "description": "Crypto Stealer written in GO. Targets browsers, crypto wallets and telegram clients (Telegram Desktop, Kotatogram). Can capture webcam and microphone and stream it on to c2 server.",
   "alt_names": [],
@@ -10,15 +10,15 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-11-20",
-      "latest": "2026-12-11"
+      "earliest": "2026-11-21",
+      "latest": "2026-12-15"
     },
     "ioc_type_breakdown": {
-      "url": 203,
+      "url": 202,
       "domain": 154,
-      "sha256_hash": 53,
-      "md5_hash": 44,
-      "sha1_hash": 44,
+      "sha256_hash": 50,
+      "md5_hash": 46,
+      "sha1_hash": 46,
       "ip:port": 2
     },
     "confidence_distribution": {
@@ -27,7 +27,6 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-11-20": 7,
       "2026-11-21": 23,
       "2026-11-22": 1,
       "2026-11-23": 11,
@@ -41,7 +40,9 @@
       "2026-12-07": 1,
       "2026-12-08": 1,
       "2026-12-10": 36,
-      "2026-12-11": 1
+      "2026-12-11": 1,
+      "2026-12-14": 6,
+      "2026-12-15": 1
     },
     "top_ports": [
       {
@@ -54,6 +55,48 @@
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "a180dd0622e961a1a3eacfd2bb6903e7a1607579b9c9d99c389672f391e490e6",
+        "type": "sha256_hash",
+        "confidence": 90,
+        "first_seen": "2026-12-15 03:03:59 UTC"
+      },
+      {
+        "ioc": "1ee730183776f297ba16de85fb83c09a",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-14 16:30:31 UTC"
+      },
+      {
+        "ioc": "15a35670a88aeabdf89150cc6791828bf3b2312e",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-14 16:30:31 UTC"
+      },
+      {
+        "ioc": "2d6db6f22910e43b8395e074eae30c87368b0ed1250b5f6c7a396191e734d97a",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-14 16:30:31 UTC"
+      },
+      {
+        "ioc": "01ace8f9431fe71da20c76db33cdf6f6",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-14 16:30:29 UTC"
+      },
+      {
+        "ioc": "90b64075b062d241be20cf76cc40ed04c1bd7806",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-14 16:30:29 UTC"
+      },
+      {
+        "ioc": "b9e0277c4cfb2e7ec2eb005f393cb1c62e27871f4c0921f79d3b9c245d2900d0",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-14 16:30:29 UTC"
+      },
       {
         "ioc": "8ebefe82798df355b485ae382d72af7be4ef16c50f6a30a1118b9b853c6a8e73",
         "type": "sha256_hash",
@@ -101,48 +144,6 @@
         "type": "md5_hash",
         "confidence": 95,
         "first_seen": "2026-12-10 03:31:43 UTC"
-      },
-      {
-        "ioc": "3462894d480dd64f0d3bb4255d3d065daf3cc12e",
-        "type": "sha1_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-10 03:31:42 UTC"
-      },
-      {
-        "ioc": "e70ec13a7fbfd4a091ff0f79a20c01d6fdc4bc49e278560be6f6fb92ff71006a",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-10 03:31:42 UTC"
-      },
-      {
-        "ioc": "450cd94df801cdfd708c950eb6383c06",
-        "type": "md5_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-10 03:31:42 UTC"
-      },
-      {
-        "ioc": "9cffb75379487f7c41fc4675c57b416bd823358f",
-        "type": "sha1_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-10 03:31:41 UTC"
-      },
-      {
-        "ioc": "309b7c862a539946fb6483590eb4686402d09c0bbd516ec26287a52635a86d82",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-10 03:31:41 UTC"
-      },
-      {
-        "ioc": "27b706b4e9cd56e18f0f89314b3b447a",
-        "type": "md5_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-10 03:31:40 UTC"
-      },
-      {
-        "ioc": "52c2241bf63ffbf39cbe3f7e8be135a75f959d7e",
-        "type": "sha1_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-10 03:31:39 UTC"
       }
     ]
   }
