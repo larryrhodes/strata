@@ -1,7 +1,7 @@
 {
   "malware_id": "win.sliver",
   "family": "Sliver",
-  "generated": "2026-12-15T10:57:14.273250+00:00",
+  "generated": "2026-12-16T06:44:45.883510+00:00",
   "recent_window_ioc_count": 149,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.sliver",
   "description": "According to VK9 Seecurity, Sliver is a Command and Control (C2) system made for penetration testers, red teams, and advanced persistent threats. It generates implants (slivers) that can run on virtually every architecture out there, and securely manage these connections through a central server. Sliver supports multiple callback protocols including DNS, TCP, and HTTP(S) to make egress simple, even when those pesky blue teams block your domains. You can even have multiple operators (players) simultaneously commanding your sliver army.",
@@ -11,23 +11,23 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-11-06",
-      "latest": "2026-12-15"
+      "latest": "2026-12-16"
     },
     "ioc_type_breakdown": {
-      "ip:port": 448,
+      "ip:port": 440,
       "url": 31,
       "sha256_hash": 13,
+      "domain": 10,
       "md5_hash": 3,
-      "sha1_hash": 3,
-      "domain": 2
+      "sha1_hash": 3
     },
     "confidence_distribution": {
-      "high": 166,
-      "medium": 334,
+      "high": 156,
+      "medium": 344,
       "low": 0
     },
     "activity_timeline": {
-      "2026-11-06": 19,
+      "2026-11-06": 3,
       "2026-11-07": 11,
       "2026-11-08": 6,
       "2026-11-09": 8,
@@ -65,12 +65,13 @@
       "2026-12-12": 19,
       "2026-12-13": 27,
       "2026-12-14": 19,
-      "2026-12-15": 1
+      "2026-12-15": 10,
+      "2026-12-16": 7
     },
     "top_ports": [
       {
         "port": "31337",
-        "count": 321
+        "count": 310
       },
       {
         "port": "8443",
@@ -85,16 +86,16 @@
         "count": 11
       },
       {
-        "port": "8888",
-        "count": 5
-      },
-      {
         "port": "8080",
         "count": 5
       },
       {
         "port": "23343",
-        "count": 3
+        "count": 4
+      },
+      {
+        "port": "8888",
+        "count": 4
       },
       {
         "port": "8083",
@@ -111,94 +112,94 @@
     ],
     "sample_iocs": [
       {
-        "ioc": "https://45.76.236.183:8443/udl.exe",
-        "type": "url",
+        "ioc": "20.75.93.121:31337",
+        "type": "ip:port",
         "confidence": 50,
-        "first_seen": "2026-12-15 09:47:15 UTC"
+        "first_seen": "2026-12-16 05:10:35 UTC"
       },
       {
-        "ioc": "101.35.137.250:31337",
+        "ioc": "185.19.40.79:59298",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-16 05:09:58 UTC"
+      },
+      {
+        "ioc": "8.163.105.49:41234",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-16 05:09:08 UTC"
+      },
+      {
+        "ioc": "194.33.42.173:31439",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-16 05:08:10 UTC"
+      },
+      {
+        "ioc": "34.64.102.74:50050",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-16 05:07:07 UTC"
+      },
+      {
+        "ioc": "136.0.141.142:23343",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-16 05:06:57 UTC"
+      },
+      {
+        "ioc": "89.41.26.78:31337",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-16 05:06:43 UTC"
+      },
+      {
+        "ioc": "124.220.3.244:31337",
         "type": "ip:port",
         "confidence": 80,
-        "first_seen": "2026-12-14 13:01:13 UTC"
+        "first_seen": "2026-12-15 12:23:04 UTC"
       },
       {
-        "ioc": "136.176.68.227:6404",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-14 09:43:37 UTC"
+        "ioc": "www.yilenntest.top",
+        "type": "domain",
+        "confidence": 50,
+        "first_seen": "2026-12-15 12:16:50 UTC"
       },
       {
-        "ioc": "136.176.68.227:2080",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-14 09:43:37 UTC"
+        "ioc": "notifyme.calif-int.org",
+        "type": "domain",
+        "confidence": 50,
+        "first_seen": "2026-12-15 12:16:48 UTC"
       },
       {
-        "ioc": "101.35.134.9:31337",
-        "type": "ip:port",
+        "ioc": "fdtyun.com",
+        "type": "domain",
+        "confidence": 50,
+        "first_seen": "2026-12-15 12:16:47 UTC"
+      },
+      {
+        "ioc": "www.fanliwen123.xyz",
+        "type": "domain",
         "confidence": 80,
-        "first_seen": "2026-12-14 09:19:24 UTC"
+        "first_seen": "2026-12-15 12:16:44 UTC"
       },
       {
-        "ioc": "47.104.0.109:8443",
-        "type": "ip:port",
+        "ioc": "show.shield-wins.online",
+        "type": "domain",
         "confidence": 80,
-        "first_seen": "2026-12-14 09:19:18 UTC"
+        "first_seen": "2026-12-15 12:16:43 UTC"
       },
       {
-        "ioc": "130.61.220.193:31337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-14 05:21:42 UTC"
+        "ioc": "fanliwen123.xyz",
+        "type": "domain",
+        "confidence": 80,
+        "first_seen": "2026-12-15 12:16:41 UTC"
       },
       {
-        "ioc": "167.233.83.33:31337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-14 05:21:40 UTC"
-      },
-      {
-        "ioc": "38.246.73.29:23337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-14 05:17:08 UTC"
-      },
-      {
-        "ioc": "23.27.201.105:23337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-14 05:16:11 UTC"
-      },
-      {
-        "ioc": "193.108.56.154:31337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-14 05:11:46 UTC"
-      },
-      {
-        "ioc": "173.208.138.119:10017",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-14 05:11:34 UTC"
-      },
-      {
-        "ioc": "194.187.165.44:31337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-14 05:10:08 UTC"
-      },
-      {
-        "ioc": "178.62.74.153:31337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-14 05:09:31 UTC"
-      },
-      {
-        "ioc": "82.152.132.120:31337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-14 05:09:28 UTC"
+        "ioc": "df-proxy.dfcloud.space",
+        "type": "domain",
+        "confidence": 80,
+        "first_seen": "2026-12-15 12:16:40 UTC"
       }
     ]
   }

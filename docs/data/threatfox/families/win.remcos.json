@@ -1,8 +1,8 @@
 {
   "malware_id": "win.remcos",
   "family": "Remcos",
-  "generated": "2026-12-15T10:57:09.887279+00:00",
-  "recent_window_ioc_count": 192,
+  "generated": "2026-12-16T06:44:44.430433+00:00",
+  "recent_window_ioc_count": 184,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos",
   "description": "Remcos (acronym of Remote Control & Surveillance Software) is a commercial Remote Access Tool to remotely control computers.\r\n\r\nRemcos is advertised as legitimate software which can be used for surveillance and penetration testing purposes, but has been used in numerous hacking campaigns.\r\nRemcos, once installed, opens a backdoor on the computer, granting full access to the remote user.\r\nRemcos is developed by the cybersecurity company BreakingSecurity.",
   "alt_names": [
@@ -18,12 +18,12 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-11-30",
+      "earliest": "2026-12-01",
       "latest": "2026-12-15"
     },
     "ioc_type_breakdown": {
-      "ip:port": 463,
-      "domain": 19,
+      "ip:port": 462,
+      "domain": 20,
       "url": 14,
       "sha256_hash": 4
     },
@@ -33,8 +33,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-11-30": 1,
-      "2026-12-01": 66,
+      "2026-12-01": 57,
       "2026-12-02": 47,
       "2026-12-03": 36,
       "2026-12-04": 39,
@@ -48,16 +47,16 @@
       "2026-12-12": 28,
       "2026-12-13": 20,
       "2026-12-14": 21,
-      "2026-12-15": 15
+      "2026-12-15": 25
     },
     "top_ports": [
       {
         "port": "443",
-        "count": 17
+        "count": 16
       },
       {
         "port": "2404",
-        "count": 11
+        "count": 12
       },
       {
         "port": "3514",
@@ -94,6 +93,66 @@
     ],
     "sample_iocs": [
       {
+        "ioc": "hclsdr.duckdns.org",
+        "type": "domain",
+        "confidence": 75,
+        "first_seen": "2026-12-15 20:15:15 UTC"
+      },
+      {
+        "ioc": "64.205.179.88:21921",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-15 19:46:08 UTC"
+      },
+      {
+        "ioc": "46.183.221.112:8001",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-15 19:45:54 UTC"
+      },
+      {
+        "ioc": "43.142.141.201:21923",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-15 19:45:40 UTC"
+      },
+      {
+        "ioc": "43.129.87.131:21949",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-15 19:45:39 UTC"
+      },
+      {
+        "ioc": "216.9.224.168:2404",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-15 19:45:20 UTC"
+      },
+      {
+        "ioc": "211.159.223.14:22053",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-15 19:44:57 UTC"
+      },
+      {
+        "ioc": "20.204.61.204:21949",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-15 19:44:47 UTC"
+      },
+      {
+        "ioc": "199.190.45.20:21913",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-15 19:44:42 UTC"
+      },
+      {
+        "ioc": "162.128.165.11:21983",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-15 19:44:10 UTC"
+      },
+      {
         "ioc": "192.210.236.179:2404",
         "type": "ip:port",
         "confidence": 75,
@@ -122,66 +181,6 @@
         "type": "ip:port",
         "confidence": 75,
         "first_seen": "2026-12-15 09:45:11 UTC"
-      },
-      {
-        "ioc": "20.204.61.204:21967",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-15 09:44:57 UTC"
-      },
-      {
-        "ioc": "199.190.45.20:21969",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-15 09:44:53 UTC"
-      },
-      {
-        "ioc": "188.190.9.32:6881",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-15 09:44:40 UTC"
-      },
-      {
-        "ioc": "162.128.165.11:21899",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-15 09:44:16 UTC"
-      },
-      {
-        "ioc": "123.207.71.183:21915",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-15 09:43:25 UTC"
-      },
-      {
-        "ioc": "123.207.71.183:21881",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-15 09:43:24 UTC"
-      },
-      {
-        "ioc": "u001elastore7kajp5.duckdns.org",
-        "type": "domain",
-        "confidence": 95,
-        "first_seen": "2026-12-15 00:50:08 UTC"
-      },
-      {
-        "ioc": "u001elastore7kajp4.duckdns.org",
-        "type": "domain",
-        "confidence": 95,
-        "first_seen": "2026-12-15 00:50:07 UTC"
-      },
-      {
-        "ioc": "u001elastore7kajp3.duckdns.org",
-        "type": "domain",
-        "confidence": 95,
-        "first_seen": "2026-12-15 00:50:06 UTC"
-      },
-      {
-        "ioc": "u001elastore7kajp2.duckdns.org",
-        "type": "domain",
-        "confidence": 95,
-        "first_seen": "2026-12-15 00:50:06 UTC"
       }
     ]
   }

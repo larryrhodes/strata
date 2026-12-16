@@ -1,8 +1,8 @@
 {
   "malware_id": "unknown_rat",
   "family": "Unknown RAT",
-  "generated": "2026-12-15T10:57:20.098278+00:00",
-  "recent_window_ioc_count": 77,
+  "generated": "2026-12-16T06:44:51.511616+00:00",
+  "recent_window_ioc_count": 83,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat",
   "description": null,
   "alt_names": [],
@@ -10,25 +10,22 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-11-09",
-      "latest": "2026-12-14"
+      "earliest": "2026-11-13",
+      "latest": "2026-12-16"
     },
     "ioc_type_breakdown": {
-      "url": 235,
-      "ip:port": 104,
-      "domain": 90,
-      "sha256_hash": 71
+      "url": 238,
+      "ip:port": 103,
+      "domain": 85,
+      "sha256_hash": 74
     },
     "confidence_distribution": {
-      "high": 483,
-      "medium": 17,
+      "high": 484,
+      "medium": 16,
       "low": 0
     },
     "activity_timeline": {
-      "2026-11-09": 3,
-      "2026-11-10": 4,
-      "2026-11-11": 5,
-      "2026-11-13": 10,
+      "2026-11-13": 8,
       "2026-11-14": 9,
       "2026-11-15": 10,
       "2026-11-16": 11,
@@ -59,7 +56,9 @@
       "2026-12-11": 21,
       "2026-12-12": 7,
       "2026-12-13": 7,
-      "2026-12-14": 15
+      "2026-12-14": 15,
+      "2026-12-15": 2,
+      "2026-12-16": 12
     },
     "top_ports": [
       {
@@ -72,19 +71,27 @@
       },
       {
         "port": "8080",
-        "count": 10
+        "count": 9
       },
       {
         "port": "43592",
-        "count": 6
+        "count": 5
       },
       {
         "port": "47443",
         "count": 5
       },
       {
+        "port": "80",
+        "count": 3
+      },
+      {
         "port": "8443",
         "count": 3
+      },
+      {
+        "port": "9999",
+        "count": 2
       },
       {
         "port": "22333",
@@ -93,106 +100,98 @@
       {
         "port": "4437",
         "count": 2
-      },
-      {
-        "port": "80",
-        "count": 2
-      },
-      {
-        "port": "9000",
-        "count": 2
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "http://168.138.147.21:8080/zk_bridge_arm_9005",
+        "type": "url",
+        "confidence": 92,
+        "first_seen": "2026-12-16 06:14:00 UTC"
+      },
+      {
+        "ioc": "963deaacfb27be539c080df2f7f6b131e9da02e202f60997c7e211754659e6e5",
+        "type": "sha256_hash",
+        "confidence": 92,
+        "first_seen": "2026-12-16 06:13:59 UTC"
+      },
+      {
+        "ioc": "102.220.162.131:443",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-16 06:09:22 UTC"
+      },
+      {
+        "ioc": "https://wearsilent.com/gateway.php",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-12-16 06:09:01 UTC"
+      },
+      {
+        "ioc": "146.88.26.87:80",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-16 06:08:32 UTC"
+      },
+      {
+        "ioc": "https://212.129.4.209/c2.ashx",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-12-16 06:08:32 UTC"
+      },
+      {
+        "ioc": "https://212.129.4.209/c2.ashx?op=getbuild&name=p10t.ps1.txt",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-12-16 06:08:29 UTC"
+      },
+      {
+        "ioc": "https://212.129.4.209/c2.ashx?op=getbuild&name=p13_sys.ps1.txt",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-12-16 06:08:28 UTC"
+      },
+      {
+        "ioc": "https://212.129.4.209/c2.ashx?op=getbuild&name=c2node.ashx.txt",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-12-16 06:08:26 UTC"
+      },
+      {
+        "ioc": "2039e37c0f06591c67496482050983c19ca62b7004c17df45b7bb0e87825532f",
+        "type": "sha256_hash",
+        "confidence": 100,
+        "first_seen": "2026-12-16 06:08:24 UTC"
+      },
+      {
+        "ioc": "61e8398f7f317051f25c708d1534a995d5432f1474d66a6d6e31fac07aeb32db",
+        "type": "sha256_hash",
+        "confidence": 100,
+        "first_seen": "2026-12-16 06:08:23 UTC"
+      },
+      {
+        "ioc": "346a75f9089c6cd5dc0c25c44bc2a80494db2b35e438bb075290dd234eae6c9d",
+        "type": "sha256_hash",
+        "confidence": 100,
+        "first_seen": "2026-12-16 06:08:21 UTC"
+      },
+      {
+        "ioc": "87.120.219.146:9999",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-15 14:22:07 UTC"
+      },
+      {
+        "ioc": "hapciuhapciu.com",
+        "type": "domain",
+        "confidence": 75,
+        "first_seen": "2026-12-15 14:22:07 UTC"
+      },
       {
         "ioc": "agent.microsoftsigner.net",
         "type": "domain",
         "confidence": 90,
         "first_seen": "2026-12-14 13:01:25 UTC"
-      },
-      {
-        "ioc": "91.124.98.63:8041",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-14 13:01:24 UTC"
-      },
-      {
-        "ioc": "adms.microsoftsigner.net",
-        "type": "domain",
-        "confidence": 90,
-        "first_seen": "2026-12-14 13:01:24 UTC"
-      },
-      {
-        "ioc": "d490c15c2a4bbd02a0e1ed52d7952e3a2374e1aae221a3800e774334905e5f02",
-        "type": "sha256_hash",
-        "confidence": 90,
-        "first_seen": "2026-12-14 13:01:22 UTC"
-      },
-      {
-        "ioc": "http://31.76.240.150:8099/agent-small-mipsel.bin",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-14 06:17:45 UTC"
-      },
-      {
-        "ioc": "31.76.240.150:747",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-14 06:17:45 UTC"
-      },
-      {
-        "ioc": "http://31.76.240.150:8099/alld",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-14 06:17:44 UTC"
-      },
-      {
-        "ioc": "5ee58a8554411c2adf9bfdeb8729d0d97795f102026efcc2ad42abfd7d76510c",
-        "type": "sha256_hash",
-        "confidence": 100,
-        "first_seen": "2026-12-14 06:17:43 UTC"
-      },
-      {
-        "ioc": "065376da349175ce1819732a7c1f1ddb30ca16483568e5ffa1cc417eec4f7694",
-        "type": "sha256_hash",
-        "confidence": 100,
-        "first_seen": "2026-12-14 06:17:43 UTC"
-      },
-      {
-        "ioc": "172.86.113.219:22333",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-14 06:15:36 UTC"
-      },
-      {
-        "ioc": "153.75.91.5:22333",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-14 06:15:35 UTC"
-      },
-      {
-        "ioc": "linuxcore.space",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-14 06:15:34 UTC"
-      },
-      {
-        "ioc": "linuxsystem.xyz",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-14 06:15:32 UTC"
-      },
-      {
-        "ioc": "updatelinux.org",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-14 06:15:31 UTC"
-      },
-      {
-        "ioc": "syslinux365.xyz",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-14 06:15:29 UTC"
       }
     ]
   }
