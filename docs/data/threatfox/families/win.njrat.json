@@ -1,8 +1,8 @@
 {
   "malware_id": "win.njrat",
   "family": "NjRAT",
-  "generated": "2026-12-16T06:44:54.387892+00:00",
-  "recent_window_ioc_count": 68,
+  "generated": "2026-12-16T21:53:45.619946+00:00",
+  "recent_window_ioc_count": 65,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.njrat",
   "description": "RedPacket Security describes NJRat as \"a remote access trojan (RAT) has capabilities to log keystrokes, access the victim's camera, steal credentials stored in browsers, open a reverse shell, upload/download files, view the victim's desktop, perform process, file, and registry manipulations, and capabilities to let the attacker update, uninstall, restart, close, disconnect the RAT and rename its campaign ID. Through the Command & Control (CnC) server software, the attacker has capabilities to create and configure the malware to spread through USB drives.\"\r\n\r\nIt is supposedly popular with actors in the Middle East. Similar to other RATs, many leaked builders may be backdoored.",
   "alt_names": [
@@ -25,9 +25,9 @@
       "sha256_hash": 128,
       "md5_hash": 126,
       "sha1_hash": 126,
-      "ip:port": 90,
+      "ip:port": 91,
       "domain": 18,
-      "url": 12
+      "url": 11
     },
     "confidence_distribution": {
       "high": 471,
@@ -84,8 +84,8 @@
       "2026-12-11": 16,
       "2026-12-12": 5,
       "2026-12-14": 1,
-      "2026-12-15": 6,
-      "2026-12-16": 2
+      "2026-12-15": 5,
+      "2026-12-16": 3
     },
     "top_ports": [
       {
@@ -117,19 +117,25 @@
         "count": 2
       },
       {
+        "port": "13369",
+        "count": 1
+      },
+      {
         "port": "6662",
         "count": 1
       },
       {
         "port": "26024",
         "count": 1
-      },
-      {
-        "port": "49439",
-        "count": 1
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "8.148.27.183:13369",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-16 18:15:02 UTC"
+      },
       {
         "ioc": "197.0.204.19:6662",
         "type": "ip:port",
@@ -165,12 +171,6 @@
         "type": "ip:port",
         "confidence": 95,
         "first_seen": "2026-12-15 00:50:36 UTC"
-      },
-      {
-        "ioc": "https://rt.pornhub.com/view_video.php?viewkey=ph62c78938284e0",
-        "type": "url",
-        "confidence": 95,
-        "first_seen": "2026-12-15 00:50:21 UTC"
       },
       {
         "ioc": "188.120.233.104:888",

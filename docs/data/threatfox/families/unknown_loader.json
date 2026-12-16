@@ -1,8 +1,8 @@
 {
   "malware_id": "unknown_loader",
   "family": "Unknown Loader",
-  "generated": "2026-12-16T06:44:37.649605+00:00",
-  "recent_window_ioc_count": 323,
+  "generated": "2026-12-16T21:53:21.240116+00:00",
+  "recent_window_ioc_count": 321,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader",
   "description": null,
   "alt_names": [],
@@ -14,9 +14,9 @@
       "latest": "2026-12-16"
     },
     "ioc_type_breakdown": {
-      "sha256_hash": 217,
-      "url": 144,
-      "domain": 117,
+      "sha256_hash": 218,
+      "url": 148,
+      "domain": 112,
       "ip:port": 22
     },
     "confidence_distribution": {
@@ -25,7 +25,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-12-06": 97,
+      "2026-12-06": 92,
       "2026-12-07": 34,
       "2026-12-08": 25,
       "2026-12-09": 33,
@@ -35,7 +35,7 @@
       "2026-12-13": 29,
       "2026-12-14": 15,
       "2026-12-15": 22,
-      "2026-12-16": 34
+      "2026-12-16": 39
     },
     "top_ports": [
       {
@@ -80,6 +80,36 @@
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "http://8.212.44.57/c2.ashx?op=getbuild&name=boot.ps1.txt",
+        "type": "url",
+        "confidence": 93,
+        "first_seen": "2026-12-16 16:59:26 UTC"
+      },
+      {
+        "ioc": "http://149.245.193.90:8080/x86_64?rig=a3f7665045b5",
+        "type": "url",
+        "confidence": 92,
+        "first_seen": "2026-12-16 15:58:02 UTC"
+      },
+      {
+        "ioc": "http://149.245.193.90:8080/x86_64?rig=a3f748057c56",
+        "type": "url",
+        "confidence": 92,
+        "first_seen": "2026-12-16 15:58:01 UTC"
+      },
+      {
+        "ioc": "http://91.197.98.188:9047/download/http.exe",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-12-16 10:55:22 UTC"
+      },
+      {
+        "ioc": "998e132e59e1aab66ab86c403162f81f6196e9d8f3b6b7fdd51169b50af2a5ad",
+        "type": "sha256_hash",
+        "confidence": 100,
+        "first_seen": "2026-12-16 10:55:21 UTC"
+      },
       {
         "ioc": "http://160.119.71.127/bins/win.exe",
         "type": "url",
@@ -139,36 +169,6 @@
         "type": "url",
         "confidence": 95,
         "first_seen": "2026-12-16 06:08:58 UTC"
-      },
-      {
-        "ioc": "minevortex.com",
-        "type": "domain",
-        "confidence": 75,
-        "first_seen": "2026-12-16 06:08:54 UTC"
-      },
-      {
-        "ioc": "15989d56e7ff732bdac826a44a48cb4b1f82576bc5741394529a5f3b05ce339c",
-        "type": "sha256_hash",
-        "confidence": 75,
-        "first_seen": "2026-12-16 06:08:53 UTC"
-      },
-      {
-        "ioc": "80fb44373e36678a8296e3c418d0d61cee3b9d9e44fc63dae3efb35e6949225e",
-        "type": "sha256_hash",
-        "confidence": 75,
-        "first_seen": "2026-12-16 06:08:52 UTC"
-      },
-      {
-        "ioc": "1abd0daa3d6e7728995620896abcd755c4571100c71235cae6da56d6e7b430a2",
-        "type": "sha256_hash",
-        "confidence": 75,
-        "first_seen": "2026-12-16 06:08:51 UTC"
-      },
-      {
-        "ioc": "http://168.138.147.21:8080/zk_bridge",
-        "type": "url",
-        "confidence": 93,
-        "first_seen": "2026-12-16 06:08:42 UTC"
       }
     ]
   }

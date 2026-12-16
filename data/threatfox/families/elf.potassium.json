@@ -1,25 +1,25 @@
 {
   "malware_id": "elf.potassium",
   "family": "Potassium",
-  "generated": "2026-12-16T06:44:47.211621+00:00",
-  "recent_window_ioc_count": 140,
+  "generated": "2026-12-16T21:53:30.564194+00:00",
+  "recent_window_ioc_count": 152,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.potassium",
   "description": "Mirai-derived DDoS bot for Android and Linux IoT devices, spread through exposed ADB, telnet, and command injection in router and DVR web interfaces. It stands apart from other Mirai forks through a ChaCha20-encrypted config table whose static key and nonce are shared by every build, and a reverse shell (SHELL/SHOUT) carried over the C2 connection.",
   "alt_names": [],
   "associated_groups": [],
   "stats": {
-    "total_iocs": 404,
+    "total_iocs": 417,
     "date_range": {
       "earliest": "2026-09-26",
-      "latest": "2026-12-15"
+      "latest": "2026-12-16"
     },
     "ioc_type_breakdown": {
-      "ip:port": 401,
+      "ip:port": 414,
       "sha256_hash": 2,
       "domain": 1
     },
     "confidence_distribution": {
-      "high": 402,
+      "high": 415,
       "medium": 2,
       "low": 0
     },
@@ -65,7 +65,8 @@
       "2026-12-12": 33,
       "2026-12-13": 6,
       "2026-12-14": 15,
-      "2026-12-15": 17
+      "2026-12-15": 17,
+      "2026-12-16": 13
     },
     "top_ports": [
       {
@@ -73,11 +74,11 @@
         "count": 129
       },
       {
-        "port": "15987",
-        "count": 59
+        "port": "50217",
+        "count": 70
       },
       {
-        "port": "50217",
+        "port": "15987",
         "count": 59
       },
       {
@@ -90,11 +91,11 @@
       },
       {
         "port": "50341",
-        "count": 20
+        "count": 21
       },
       {
         "port": "50488",
-        "count": 9
+        "count": 10
       },
       {
         "port": "32876",
@@ -111,6 +112,84 @@
     ],
     "sample_iocs": [
       {
+        "ioc": "46.151.182.80:50341",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-16 15:01:19 UTC"
+      },
+      {
+        "ioc": "46.151.182.75:50488",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-16 15:01:19 UTC"
+      },
+      {
+        "ioc": "46.151.182.80:50217",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-16 14:49:43 UTC"
+      },
+      {
+        "ioc": "46.151.182.76:50217",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-16 14:49:43 UTC"
+      },
+      {
+        "ioc": "46.151.182.75:50217",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-16 14:49:43 UTC"
+      },
+      {
+        "ioc": "46.151.182.68:50217",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-16 14:49:43 UTC"
+      },
+      {
+        "ioc": "46.151.182.56:50217",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-16 14:49:43 UTC"
+      },
+      {
+        "ioc": "46.151.182.216:50217",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-16 14:49:43 UTC"
+      },
+      {
+        "ioc": "46.151.182.215:50217",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-16 14:49:43 UTC"
+      },
+      {
+        "ioc": "46.151.182.200:50217",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-16 14:49:43 UTC"
+      },
+      {
+        "ioc": "46.151.182.168:50217",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-16 14:49:43 UTC"
+      },
+      {
+        "ioc": "46.151.182.137:50217",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-16 14:49:43 UTC"
+      },
+      {
+        "ioc": "46.151.182.135:50217",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-16 14:49:43 UTC"
+      },
+      {
         "ioc": "64.89.162.99:7193",
         "type": "ip:port",
         "confidence": 100,
@@ -121,84 +200,6 @@
         "type": "ip:port",
         "confidence": 100,
         "first_seen": "2026-12-15 04:49:53 UTC"
-      },
-      {
-        "ioc": "64.89.162.99:15987",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-15 04:38:47 UTC"
-      },
-      {
-        "ioc": "64.89.162.103:15987",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-15 03:49:59 UTC"
-      },
-      {
-        "ioc": "82.25.46.166:50341",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-15 02:59:37 UTC"
-      },
-      {
-        "ioc": "64.89.162.99:23789",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-15 02:59:37 UTC"
-      },
-      {
-        "ioc": "64.89.162.104:7193",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-15 02:59:37 UTC"
-      },
-      {
-        "ioc": "64.89.162.103:23789",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-15 02:59:37 UTC"
-      },
-      {
-        "ioc": "64.89.162.102:15987",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-15 02:59:37 UTC"
-      },
-      {
-        "ioc": "64.89.162.101:15987",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-15 02:59:37 UTC"
-      },
-      {
-        "ioc": "64.89.162.100:15987",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-15 02:59:37 UTC"
-      },
-      {
-        "ioc": "64.89.162.103:50217",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-15 02:19:08 UTC"
-      },
-      {
-        "ioc": "64.89.162.102:7193",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-15 01:49:41 UTC"
-      },
-      {
-        "ioc": "64.89.162.101:7193",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-15 01:42:49 UTC"
-      },
-      {
-        "ioc": "64.89.162.100:7193",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-15 01:33:41 UTC"
       }
     ]
   }

@@ -1,8 +1,8 @@
 {
   "malware_id": "win.strelastealer",
   "family": "StrelaStealer",
-  "generated": "2026-12-16T06:44:48.633923+00:00",
-  "recent_window_ioc_count": 122,
+  "generated": "2026-12-16T21:53:33.716750+00:00",
+  "recent_window_ioc_count": 128,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer",
   "description": "According to PCRisk, StrelaStealer seeks to extract email account log-in credentials. At the time of writing, this program targets Microsoft Outlook and Mozilla Thunderbird email clients.\r\n\r\nFollowing successful infiltration, StrelaStealer searches for \"logins.json\" (account/password) and \"key4.db\" (password database) within the \"%APPDATA%\\Thunderbird\\Profiles\\\" directory - by doing so, it can acquire the credentials for Thunderbird.\r\n\r\nAlternatively, if Outlook credentials are targeted - StrelaStealer seeks out the Windows Registry from where it can retrieve the program's key and \"IMAP User\", \"IMAP Server\", as well as the \"IMAP Password\" values. Since the latter is kept in an encrypted form, the malicious program employs the Windows CryptUnprotectData feature to decrypt it prior to exfiltration.",
   "alt_names": [],
@@ -23,7 +23,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-12-06": 146,
+      "2026-12-06": 140,
       "2026-12-07": 135,
       "2026-12-08": 88,
       "2026-12-09": 9,
@@ -32,10 +32,46 @@
       "2026-12-13": 44,
       "2026-12-14": 21,
       "2026-12-15": 18,
-      "2026-12-16": 5
+      "2026-12-16": 11
     },
     "top_ports": [],
     "sample_iocs": [
+      {
+        "ioc": "www.northwest-gardening.wickerpallet.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-16 21:03:05 UTC"
+      },
+      {
+        "ioc": "www.krekuged.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-16 20:22:43 UTC"
+      },
+      {
+        "ioc": "www.chivor.de",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-16 19:17:56 UTC"
+      },
+      {
+        "ioc": "www.successfulfathering.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-16 17:56:07 UTC"
+      },
+      {
+        "ioc": "smafg.sch.id",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-16 16:24:26 UTC"
+      },
+      {
+        "ioc": "present.yupacino.net",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-16 14:43:57 UTC"
+      },
       {
         "ioc": "wajbatravel.com.my",
         "type": "domain",
@@ -89,42 +125,6 @@
         "type": "domain",
         "confidence": 100,
         "first_seen": "2026-12-15 21:41:52 UTC"
-      },
-      {
-        "ioc": "pogrebalen-transport.eu",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-15 20:04:03 UTC"
-      },
-      {
-        "ioc": "jetsmarkjudoklub.dk",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-15 18:57:11 UTC"
-      },
-      {
-        "ioc": "ironpigmedia.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-15 17:52:18 UTC"
-      },
-      {
-        "ioc": "www.flexartam.com.br",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-15 17:43:50 UTC"
-      },
-      {
-        "ioc": "immodeal.ag",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-15 16:58:24 UTC"
-      },
-      {
-        "ioc": "hearts4hemophilia.609design.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-15 15:49:57 UTC"
       }
     ]
   }

@@ -1,8 +1,8 @@
 {
   "malware_id": "elf.bashlite",
   "family": "Bashlite",
-  "generated": "2026-10-30T18:46:39.758221+00:00",
-  "recent_window_ioc_count": 46,
+  "generated": "2026-12-16T21:53:41.144321+00:00",
+  "recent_window_ioc_count": 75,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.bashlite",
   "description": "Bashlite is a malware family which infects Linux systems in order to launch distributed denial-of-service attacks (DDoS). Originally it was also known under the name Bashdoor, but this term now refers to the exploit method used by the malware. It has been used to launch attacks of up to 400 Gbps.",
   "alt_names": [
@@ -14,24 +14,23 @@
   ],
   "associated_groups": [],
   "stats": {
-    "total_iocs": 272,
+    "total_iocs": 420,
     "date_range": {
-      "earliest": "2026-05-01",
-      "latest": "2026-10-27"
+      "earliest": "2026-06-27",
+      "latest": "2026-12-16"
     },
     "ioc_type_breakdown": {
-      "sha256_hash": 222,
-      "url": 26,
-      "ip:port": 23,
+      "sha256_hash": 302,
+      "url": 80,
+      "ip:port": 37,
       "domain": 1
     },
     "confidence_distribution": {
-      "high": 272,
+      "high": 420,
       "medium": 0,
       "low": 0
     },
     "activity_timeline": {
-      "2026-05-01": 1,
       "2026-06-27": 1,
       "2026-07-01": 1,
       "2026-07-15": 1,
@@ -78,9 +77,46 @@
       "2026-10-24": 27,
       "2026-10-25": 2,
       "2026-10-26": 1,
-      "2026-10-27": 16
+      "2026-10-27": 16,
+      "2026-11-01": 1,
+      "2026-11-04": 14,
+      "2026-11-06": 3,
+      "2026-11-07": 2,
+      "2026-11-08": 4,
+      "2026-11-09": 1,
+      "2026-11-13": 1,
+      "2026-11-16": 1,
+      "2026-11-17": 2,
+      "2026-11-20": 2,
+      "2026-11-21": 1,
+      "2026-11-22": 3,
+      "2026-11-24": 1,
+      "2026-11-27": 2,
+      "2026-11-28": 2,
+      "2026-11-29": 10,
+      "2026-11-30": 3,
+      "2026-12-01": 2,
+      "2026-12-02": 1,
+      "2026-12-03": 6,
+      "2026-12-04": 9,
+      "2026-12-05": 1,
+      "2026-12-06": 2,
+      "2026-12-15": 11,
+      "2026-12-16": 64
     },
     "top_ports": [
+      {
+        "port": "3338",
+        "count": 2
+      },
+      {
+        "port": "1337",
+        "count": 2
+      },
+      {
+        "port": "6969",
+        "count": 2
+      },
       {
         "port": "19191",
         "count": 2
@@ -94,124 +130,112 @@
         "count": 2
       },
       {
-        "port": "443",
+        "port": "839",
         "count": 1
       },
       {
-        "port": "55487",
+        "port": "257",
         "count": 1
       },
       {
-        "port": "576",
+        "port": "514",
         "count": 1
       },
       {
-        "port": "3778",
-        "count": 1
-      },
-      {
-        "port": "21",
-        "count": 1
-      },
-      {
-        "port": "23004",
-        "count": 1
-      },
-      {
-        "port": "6881",
+        "port": "14408",
         "count": 1
       }
     ],
     "sample_iocs": [
       {
-        "ioc": "7723fe4b9f33a9e9cf1e7476977ee0e1de56f23a55e83a20678122d0a281332e",
-        "type": "sha256_hash",
-        "confidence": 90,
-        "first_seen": "2026-10-27 06:55:56 UTC"
+        "ioc": "81.180.93.53:839",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-16 07:21:03 UTC"
       },
       {
-        "ioc": "14de1483c40d257672b0d6e27ee54f40993e4a36ecec6524b4f3f5adf636f477",
-        "type": "sha256_hash",
+        "ioc": "http://81.180.93.53:7070/run.sh",
+        "type": "url",
         "confidence": 90,
-        "first_seen": "2026-10-27 06:55:55 UTC"
+        "first_seen": "2026-12-16 07:21:02 UTC"
       },
       {
-        "ioc": "dd61a80a94b53298c128dee18789890100bda578421fe23f338e8c1a5e912623",
-        "type": "sha256_hash",
+        "ioc": "http://81.180.93.53:7070/bot.x86_64.gz",
+        "type": "url",
         "confidence": 90,
-        "first_seen": "2026-10-27 06:55:54 UTC"
+        "first_seen": "2026-12-16 07:21:02 UTC"
       },
       {
-        "ioc": "4396a451ebd0e7ae8eba7f6772dc2db2aba1e3af0ed9391d7910ba2ef3670925",
-        "type": "sha256_hash",
+        "ioc": "http://81.180.93.53:7070/bot.x86_64",
+        "type": "url",
         "confidence": 90,
-        "first_seen": "2026-10-27 06:55:53 UTC"
+        "first_seen": "2026-12-16 07:21:02 UTC"
       },
       {
-        "ioc": "2037e7ee9390ba2bf6374abb4cc6566e061bcd6ee5ae1150e04f69780ac8f3e2",
-        "type": "sha256_hash",
+        "ioc": "http://81.180.93.53:7070/bot.sparc",
+        "type": "url",
         "confidence": 90,
-        "first_seen": "2026-10-27 06:55:52 UTC"
+        "first_seen": "2026-12-16 07:21:02 UTC"
       },
       {
-        "ioc": "15594bc2f1025894a2d4c68f3b5ed2b534a68f6432d7e0b7294874dade64d469",
-        "type": "sha256_hash",
+        "ioc": "http://81.180.93.53:7070/bot.sh4",
+        "type": "url",
         "confidence": 90,
-        "first_seen": "2026-10-27 06:55:51 UTC"
+        "first_seen": "2026-12-16 07:21:02 UTC"
       },
       {
-        "ioc": "0cc07de47a1a074ae09fdf70456b64a132c6f1e8e52a1bfdc930c951fa213abe",
-        "type": "sha256_hash",
+        "ioc": "http://81.180.93.53:7070/bot.s390x",
+        "type": "url",
         "confidence": 90,
-        "first_seen": "2026-10-27 06:55:50 UTC"
+        "first_seen": "2026-12-16 07:21:02 UTC"
       },
       {
-        "ioc": "3dbe2072303d871e102fcc57a015f88ae766347e743a43ced5f465342f940a18",
-        "type": "sha256_hash",
+        "ioc": "http://81.180.93.53:7070/bot.riscv",
+        "type": "url",
         "confidence": 90,
-        "first_seen": "2026-10-27 06:55:48 UTC"
+        "first_seen": "2026-12-16 07:21:01 UTC"
       },
       {
-        "ioc": "5c0c39f265c03b449feba975f5cb7c11ed989ff367124d5a4d48a9ce3181e55c",
-        "type": "sha256_hash",
+        "ioc": "http://81.180.93.53:7070/bot.ppc64",
+        "type": "url",
         "confidence": 90,
-        "first_seen": "2026-10-27 06:55:47 UTC"
+        "first_seen": "2026-12-16 07:21:01 UTC"
       },
       {
-        "ioc": "36745739244692e943a6901ac68125e267e5c850ffd07b216368d8eb652a610b",
-        "type": "sha256_hash",
+        "ioc": "http://81.180.93.53:7070/bot.ppc",
+        "type": "url",
         "confidence": 90,
-        "first_seen": "2026-10-27 06:55:46 UTC"
+        "first_seen": "2026-12-16 07:21:01 UTC"
       },
       {
-        "ioc": "f02978fb9ffc83f201f4492816e3208f1b190c89d01e9635ecd69b102825cdd1",
-        "type": "sha256_hash",
+        "ioc": "http://81.180.93.53:7070/bot.native",
+        "type": "url",
         "confidence": 90,
-        "first_seen": "2026-10-27 06:55:45 UTC"
+        "first_seen": "2026-12-16 07:21:01 UTC"
       },
       {
-        "ioc": "fbbaf33e8a5539c8842d3e5584a7814eaba87ff7b8ce75f2f04da91269a795f4",
-        "type": "sha256_hash",
+        "ioc": "http://81.180.93.53:7070/bot.mipsel",
+        "type": "url",
         "confidence": 90,
-        "first_seen": "2026-10-27 05:55:50 UTC"
+        "first_seen": "2026-12-16 07:21:01 UTC"
       },
       {
-        "ioc": "72187a9ba1aab85d981b40ba2f9283c39c49de08d4c87a571325220b5c4f6a3c",
-        "type": "sha256_hash",
+        "ioc": "http://81.180.93.53:7070/bot.mips",
+        "type": "url",
         "confidence": 90,
-        "first_seen": "2026-10-27 05:55:49 UTC"
+        "first_seen": "2026-12-16 07:21:01 UTC"
       },
       {
-        "ioc": "ec4ff73358e7bf2430874bd72f6c87f631e3ac4ebe73d39e3ec2f97c11589b06",
-        "type": "sha256_hash",
+        "ioc": "http://81.180.93.53:7070/bot.i386.gz",
+        "type": "url",
         "confidence": 90,
-        "first_seen": "2026-10-27 05:55:48 UTC"
+        "first_seen": "2026-12-16 07:21:01 UTC"
       },
       {
-        "ioc": "ee1d3addb823b8c9f41be9da813465e396e1236d8e2f2d1db5f09c2ea78f47d9",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-10-27 05:55:45 UTC"
+        "ioc": "http://81.180.93.53:7070/bot.i386",
+        "type": "url",
+        "confidence": 90,
+        "first_seen": "2026-12-16 07:21:01 UTC"
       }
     ]
   }
