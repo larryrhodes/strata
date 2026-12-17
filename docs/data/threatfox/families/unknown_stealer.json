@@ -1,8 +1,8 @@
 {
   "malware_id": "unknown_stealer",
   "family": "Unknown Stealer",
-  "generated": "2026-12-16T21:53:44.138576+00:00",
-  "recent_window_ioc_count": 66,
+  "generated": "2026-12-17T18:35:11.051596+00:00",
+  "recent_window_ioc_count": 84,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer",
   "description": null,
   "alt_names": [],
@@ -10,14 +10,14 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-11-30",
-      "latest": "2026-12-16"
+      "earliest": "2026-12-01",
+      "latest": "2026-12-17"
     },
     "ioc_type_breakdown": {
-      "sha256_hash": 235,
-      "url": 158,
-      "domain": 82,
-      "ip:port": 25
+      "sha256_hash": 221,
+      "url": 174,
+      "domain": 79,
+      "ip:port": 26
     },
     "confidence_distribution": {
       "high": 492,
@@ -25,8 +25,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-11-30": 4,
-      "2026-12-01": 52,
+      "2026-12-01": 36,
       "2026-12-02": 87,
       "2026-12-03": 86,
       "2026-12-04": 34,
@@ -40,7 +39,8 @@
       "2026-12-13": 7,
       "2026-12-14": 2,
       "2026-12-15": 13,
-      "2026-12-16": 36
+      "2026-12-16": 36,
+      "2026-12-17": 20
     },
     "top_ports": [
       {
@@ -48,12 +48,12 @@
         "count": 9
       },
       {
-        "port": "8080",
+        "port": "80",
         "count": 5
       },
       {
-        "port": "80",
-        "count": 4
+        "port": "8080",
+        "count": 5
       },
       {
         "port": "9000",
@@ -86,94 +86,94 @@
     ],
     "sample_iocs": [
       {
-        "ioc": "https://cmcfd.cfd/",
+        "ioc": "169.40.142.144:80",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-17 14:12:47 UTC"
+      },
+      {
+        "ioc": "http://45.148.10.183:8899/recon3.sh",
+        "type": "url",
+        "confidence": 94,
+        "first_seen": "2026-12-17 14:06:59 UTC"
+      },
+      {
+        "ioc": "http://218.3.160.34:8081/at218.bat",
+        "type": "url",
+        "confidence": 96,
+        "first_seen": "2026-12-17 10:37:51 UTC"
+      },
+      {
+        "ioc": "http://218.3.160.34:8081/grab218.bat",
+        "type": "url",
+        "confidence": 95,
+        "first_seen": "2026-12-17 10:37:50 UTC"
+      },
+      {
+        "ioc": "http://218.3.160.34:8081/task218.bat",
+        "type": "url",
+        "confidence": 96,
+        "first_seen": "2026-12-17 10:37:44 UTC"
+      },
+      {
+        "ioc": "https://dcxd.lol/api/gw",
         "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-16 16:58:40 UTC"
+        "first_seen": "2026-12-17 10:32:55 UTC"
       },
       {
-        "ioc": "http://cmcfd.cfd/",
+        "ioc": "https://dcxd.lol/api/proxy/selfcheck",
         "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-16 16:58:40 UTC"
+        "first_seen": "2026-12-17 10:32:54 UTC"
       },
       {
-        "ioc": "cmcfd.cfd",
-        "type": "domain",
+        "ioc": "https://dcxd.lol/api/proxy/relay",
+        "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-16 16:58:39 UTC"
+        "first_seen": "2026-12-17 10:32:54 UTC"
       },
       {
-        "ioc": "unogame.fun",
-        "type": "domain",
+        "ioc": "https://dcxd.lol/ws",
+        "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-16 10:56:21 UTC"
+        "first_seen": "2026-12-17 10:32:53 UTC"
       },
       {
-        "ioc": "playgame.uno",
-        "type": "domain",
+        "ioc": "https://dcxd.lol/proxy/report/",
+        "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-16 10:56:21 UTC"
+        "first_seen": "2026-12-17 10:32:52 UTC"
       },
       {
-        "ioc": "playuno.fr",
-        "type": "domain",
+        "ioc": "https://dcxd.lol/api/gw?api_key=",
+        "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-16 10:56:20 UTC"
+        "first_seen": "2026-12-17 10:32:52 UTC"
       },
       {
-        "ioc": "fruitzmovies.com",
-        "type": "domain",
+        "ioc": "https://dcxd.lol/api/report/send",
+        "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-16 10:56:09 UTC"
+        "first_seen": "2026-12-17 10:32:51 UTC"
       },
       {
-        "ioc": "d6c9c34dd10086d08891e327324550d93d60794bb2f45be9ef43798d9a9c5a56",
-        "type": "sha256_hash",
+        "ioc": "https://dcxd.lol/api/chat/upload",
+        "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-16 10:56:06 UTC"
+        "first_seen": "2026-12-17 10:32:51 UTC"
       },
       {
-        "ioc": "b1148ff88923503766e64fd21458dced4526a222ab320a97525a6fc6931bcfad",
-        "type": "sha256_hash",
+        "ioc": "https://dcxd.lol/check/available/proxy",
+        "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-16 10:56:05 UTC"
+        "first_seen": "2026-12-17 10:32:50 UTC"
       },
       {
-        "ioc": "038a01ee61240bf3bef02e678135ab302e70785f3d2a2b0feb9c2193df26700d",
-        "type": "sha256_hash",
+        "ioc": "https://dcxd.lol/api/admin/token_check_mode",
+        "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-16 10:56:04 UTC"
-      },
-      {
-        "ioc": "32d7ea3fdaeb7d47888d0c58c263853ef2e685f0ebcec2ea9e1b3a79f33fe13f",
-        "type": "sha256_hash",
-        "confidence": 100,
-        "first_seen": "2026-12-16 10:56:04 UTC"
-      },
-      {
-        "ioc": "8f116f4fcf53957be0375d946045f59499542d1fc218607e26f37ea619858519",
-        "type": "sha256_hash",
-        "confidence": 100,
-        "first_seen": "2026-12-16 10:56:03 UTC"
-      },
-      {
-        "ioc": "373ebb6a5cf24f9ffcc95fccb45e279d6641dcc181b47f2880044132adcb4446",
-        "type": "sha256_hash",
-        "confidence": 100,
-        "first_seen": "2026-12-16 10:56:01 UTC"
-      },
-      {
-        "ioc": "621b73e02f3fa41d1022c90b5671eca1128880b4af34e3dcd6fafa211d0c257b",
-        "type": "sha256_hash",
-        "confidence": 100,
-        "first_seen": "2026-12-16 10:56:00 UTC"
-      },
-      {
-        "ioc": "e1d29ca0e1725d9bd1861dbc0adb9051406ed216cafd010cdde86874e223b29c",
-        "type": "sha256_hash",
-        "confidence": 100,
-        "first_seen": "2026-12-16 10:55:59 UTC"
+        "first_seen": "2026-12-17 10:32:50 UTC"
       }
     ]
   }

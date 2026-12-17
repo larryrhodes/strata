@@ -1,8 +1,8 @@
 {
   "malware_id": "win.adaptix_c2",
   "family": "AdaptixC2",
-  "generated": "2026-12-16T21:53:42.631953+00:00",
-  "recent_window_ioc_count": 73,
+  "generated": "2026-12-17T18:35:14.025488+00:00",
+  "recent_window_ioc_count": 76,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.adaptix_c2",
   "description": "AdaptixC2 is a open-source post-exploitation and adversarial emulation framework that lets penetration testers control compromised hosts and execute system actions. While being created for red-teaming it is also used by threat actors for attacks.",
   "alt_names": [],
@@ -11,22 +11,22 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-09-30",
-      "latest": "2026-12-16"
+      "latest": "2026-12-17"
     },
     "ioc_type_breakdown": {
-      "ip:port": 476,
-      "sha256_hash": 11,
+      "ip:port": 477,
+      "sha256_hash": 10,
       "md5_hash": 5,
       "sha1_hash": 5,
       "domain": 3
     },
     "confidence_distribution": {
-      "high": 468,
-      "medium": 32,
+      "high": 464,
+      "medium": 36,
       "low": 0
     },
     "activity_timeline": {
-      "2026-09-30": 157,
+      "2026-09-30": 152,
       "2026-10-01": 4,
       "2026-10-02": 3,
       "2026-10-03": 3,
@@ -80,7 +80,7 @@
       "2026-11-22": 1,
       "2026-11-23": 2,
       "2026-11-24": 1,
-      "2026-11-25": 5,
+      "2026-11-25": 3,
       "2026-11-26": 2,
       "2026-11-27": 4,
       "2026-11-29": 2,
@@ -98,16 +98,17 @@
       "2026-12-13": 16,
       "2026-12-14": 5,
       "2026-12-15": 12,
-      "2026-12-16": 8
+      "2026-12-16": 8,
+      "2026-12-17": 7
     },
     "top_ports": [
       {
         "port": "4321",
-        "count": 108
+        "count": 113
       },
       {
         "port": "443",
-        "count": 105
+        "count": 102
       },
       {
         "port": "80",
@@ -126,6 +127,10 @@
         "count": 5
       },
       {
+        "port": "9443",
+        "count": 4
+      },
+      {
         "port": "4322",
         "count": 4
       },
@@ -136,13 +141,51 @@
       {
         "port": "2096",
         "count": 4
-      },
-      {
-        "port": "9443",
-        "count": 3
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "62.109.29.150:4321",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-17 15:58:06 UTC"
+      },
+      {
+        "ioc": "106.75.30.247:4321",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-17 14:07:04 UTC"
+      },
+      {
+        "ioc": "65.20.70.170:443",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-17 10:32:35 UTC"
+      },
+      {
+        "ioc": "43.225.158.71:9443",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-17 05:30:12 UTC"
+      },
+      {
+        "ioc": "154.26.238.188:4321",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-17 05:30:11 UTC"
+      },
+      {
+        "ioc": "216.128.174.117:4321",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-17 05:30:10 UTC"
+      },
+      {
+        "ioc": "216.238.102.163:4321",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-17 05:30:09 UTC"
+      },
       {
         "ioc": "91.204.224.103:4321",
         "type": "ip:port",
@@ -190,48 +233,6 @@
         "type": "ip:port",
         "confidence": 75,
         "first_seen": "2026-12-16 09:44:22 UTC"
-      },
-      {
-        "ioc": "46.246.97.168:8080",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-15 22:05:09 UTC"
-      },
-      {
-        "ioc": "46.246.97.168:80",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-15 22:05:08 UTC"
-      },
-      {
-        "ioc": "46.246.97.168:443",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-15 22:05:07 UTC"
-      },
-      {
-        "ioc": "98.142.253.137:4321",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-15 19:46:33 UTC"
-      },
-      {
-        "ioc": "85.189.55.38:4321",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-15 19:46:22 UTC"
-      },
-      {
-        "ioc": "156.234.168.243:8080",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-15 19:28:39 UTC"
-      },
-      {
-        "ioc": "cdn.atlas-techservices.help",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-15 19:25:00 UTC"
       }
     ]
   }

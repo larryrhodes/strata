@@ -1,8 +1,8 @@
 {
   "malware_id": "win.strelastealer",
   "family": "StrelaStealer",
-  "generated": "2026-12-16T21:53:33.716750+00:00",
-  "recent_window_ioc_count": 128,
+  "generated": "2026-12-17T18:35:06.435214+00:00",
+  "recent_window_ioc_count": 135,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer",
   "description": "According to PCRisk, StrelaStealer seeks to extract email account log-in credentials. At the time of writing, this program targets Microsoft Outlook and Mozilla Thunderbird email clients.\r\n\r\nFollowing successful infiltration, StrelaStealer searches for \"logins.json\" (account/password) and \"key4.db\" (password database) within the \"%APPDATA%\\Thunderbird\\Profiles\\\" directory - by doing so, it can acquire the credentials for Thunderbird.\r\n\r\nAlternatively, if Outlook credentials are targeted - StrelaStealer seeks out the Windows Registry from where it can retrieve the program's key and \"IMAP User\", \"IMAP Server\", as well as the \"IMAP Password\" values. Since the latter is kept in an encrypted form, the malicious program employs the Windows CryptUnprotectData feature to decrypt it prior to exfiltration.",
   "alt_names": [],
@@ -11,7 +11,7 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-12-06",
-      "latest": "2026-12-16"
+      "latest": "2026-12-17"
     },
     "ioc_type_breakdown": {
       "domain": 499,
@@ -23,7 +23,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-12-06": 140,
+      "2026-12-06": 133,
       "2026-12-07": 135,
       "2026-12-08": 88,
       "2026-12-09": 9,
@@ -32,10 +32,53 @@
       "2026-12-13": 44,
       "2026-12-14": 21,
       "2026-12-15": 18,
-      "2026-12-16": 11
+      "2026-12-16": 12,
+      "2026-12-17": 6
     },
     "top_ports": [],
     "sample_iocs": [
+      {
+        "ioc": "ttg.com.ar",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-17 13:47:22 UTC"
+      },
+      {
+        "ioc": "treja.net",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-17 12:59:13 UTC"
+      },
+      {
+        "ioc": "sodyspokesac.southcastle.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-17 12:48:36 UTC"
+      },
+      {
+        "ioc": "corporate.4masgrooming.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-17 12:34:01 UTC"
+      },
+      {
+        "ioc": "lokey.gr",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-17 03:14:56 UTC"
+      },
+      {
+        "ioc": "lebanoninaglass.com.au",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-17 02:25:07 UTC"
+      },
+      {
+        "ioc": "yachtsnesebar.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-16 23:30:43 UTC"
+      },
       {
         "ioc": "www.northwest-gardening.wickerpallet.com",
         "type": "domain",
@@ -83,48 +126,6 @@
         "type": "domain",
         "confidence": 100,
         "first_seen": "2026-12-16 04:48:57 UTC"
-      },
-      {
-        "ioc": "trendygazebrasil.com.br",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-16 02:55:10 UTC"
-      },
-      {
-        "ioc": "tostaprediais.com.br",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-16 02:37:53 UTC"
-      },
-      {
-        "ioc": "thedentalstudio.co.za",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-16 01:52:17 UTC"
-      },
-      {
-        "ioc": "sparise.co.jp",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-15 23:54:15 UTC"
-      },
-      {
-        "ioc": "rosamatsas.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-15 23:10:28 UTC"
-      },
-      {
-        "ioc": "remont-himki.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-15 21:56:23 UTC"
-      },
-      {
-        "ioc": "quirkdigitalmarketing.net",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-15 21:41:52 UTC"
       }
     ]
   }
