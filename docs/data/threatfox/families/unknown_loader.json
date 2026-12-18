@@ -1,8 +1,8 @@
 {
   "malware_id": "unknown_loader",
   "family": "Unknown Loader",
-  "generated": "2026-12-17T18:34:51.981998+00:00",
-  "recent_window_ioc_count": 319,
+  "generated": "2026-12-18T18:18:28.876745+00:00",
+  "recent_window_ioc_count": 213,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader",
   "description": null,
   "alt_names": [],
@@ -11,21 +11,21 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-12-06",
-      "latest": "2026-12-17"
+      "latest": "2026-12-18"
     },
     "ioc_type_breakdown": {
-      "sha256_hash": 220,
-      "url": 168,
-      "domain": 89,
-      "ip:port": 23
+      "sha256_hash": 234,
+      "url": 196,
+      "domain": 41,
+      "ip:port": 29
     },
     "confidence_distribution": {
-      "high": 487,
-      "medium": 13,
+      "high": 483,
+      "medium": 17,
       "low": 0
     },
     "activity_timeline": {
-      "2026-12-06": 69,
+      "2026-12-06": 15,
       "2026-12-07": 34,
       "2026-12-08": 25,
       "2026-12-09": 33,
@@ -36,9 +36,14 @@
       "2026-12-14": 15,
       "2026-12-15": 22,
       "2026-12-16": 39,
-      "2026-12-17": 23
+      "2026-12-17": 23,
+      "2026-12-18": 54
     },
     "top_ports": [
+      {
+        "port": "8000",
+        "count": 4
+      },
       {
         "port": "8082",
         "count": 3
@@ -52,124 +57,120 @@
         "count": 3
       },
       {
-        "port": "8000",
-        "count": 3
+        "port": "21",
+        "count": 2
+      },
+      {
+        "port": "8080",
+        "count": 2
       },
       {
         "port": "443",
         "count": 2
       },
       {
-        "port": "21",
+        "port": "7878",
         "count": 1
       },
       {
-        "port": "8098",
+        "port": "8443",
         "count": 1
       },
       {
-        "port": "8086",
-        "count": 1
-      },
-      {
-        "port": "2082",
-        "count": 1
-      },
-      {
-        "port": "2052",
+        "port": "8088",
         "count": 1
       }
     ],
     "sample_iocs": [
       {
-        "ioc": "http://45.148.10.183:8899/recon.sh",
-        "type": "url",
-        "confidence": 93,
-        "first_seen": "2026-12-17 14:06:59 UTC"
-      },
-      {
-        "ioc": "https://filebin.net/zt0x7k1q9m2n4v5c/zz627.zip",
+        "ioc": "https://nrastar.com/sys/SyncHost.exe",
         "type": "url",
         "confidence": 50,
-        "first_seen": "2026-12-17 14:04:52 UTC"
+        "first_seen": "2026-12-18 17:18:30 UTC"
       },
       {
-        "ioc": "196.251.107.126:21",
-        "type": "ip:port",
+        "ioc": "http://103.151.53.149/images/SyncHost.exe",
+        "type": "url",
         "confidence": 50,
-        "first_seen": "2026-12-17 13:59:31 UTC"
+        "first_seen": "2026-12-18 17:18:29 UTC"
       },
       {
-        "ioc": "https://pomf2.lain.la/f/2qjy0l66.txt",
+        "ioc": "http://103.45.134.208:7878/aspnet_client/loot/acy.exe",
         "type": "url",
         "confidence": 95,
-        "first_seen": "2026-12-17 10:39:36 UTC"
+        "first_seen": "2026-12-18 17:18:20 UTC"
       },
       {
-        "ioc": "https://pomf2.lain.la/f/u9uma1bz.bin",
-        "type": "url",
-        "confidence": 92,
-        "first_seen": "2026-12-17 10:39:35 UTC"
-      },
-      {
-        "ioc": "http://fotxi-146-70-116-163.run.pinggy-free.link:34343/TrapKilla.vbs?r=344574845",
-        "type": "url",
-        "confidence": 94,
-        "first_seen": "2026-12-17 10:39:35 UTC"
-      },
-      {
-        "ioc": "https://pomf2.lain.la/f/o06ax056.bin",
-        "type": "url",
-        "confidence": 92,
-        "first_seen": "2026-12-17 10:39:34 UTC"
-      },
-      {
-        "ioc": "https://dl.hfgjjkrewjk.com/look/jvcfg_domain.json",
-        "type": "url",
-        "confidence": 50,
-        "first_seen": "2026-12-17 10:39:21 UTC"
-      },
-      {
-        "ioc": "http://156.246.93.111:8081/install.ps1?v=3",
-        "type": "url",
-        "confidence": 95,
-        "first_seen": "2026-12-17 10:38:54 UTC"
-      },
-      {
-        "ioc": "https://pomf2.lain.la/f/0y6ssbya.bin",
-        "type": "url",
-        "confidence": 92,
-        "first_seen": "2026-12-17 10:38:53 UTC"
-      },
-      {
-        "ioc": "http://65.121.139.7:8899/f/psk405.ps1",
-        "type": "url",
-        "confidence": 94,
-        "first_seen": "2026-12-17 10:38:52 UTC"
-      },
-      {
-        "ioc": "https://pomf2.lain.la/f/g9cm9e3o.bin",
-        "type": "url",
-        "confidence": 92,
-        "first_seen": "2026-12-17 10:38:52 UTC"
-      },
-      {
-        "ioc": "http://67.228.212.41/AspJpeg/c2.ashx",
-        "type": "url",
-        "confidence": 96,
-        "first_seen": "2026-12-17 10:38:51 UTC"
-      },
-      {
-        "ioc": "http://102.135.110.21:8080/sora.sh",
-        "type": "url",
-        "confidence": 96,
-        "first_seen": "2026-12-17 10:38:50 UTC"
-      },
-      {
-        "ioc": "61ac4d76e0e6e21ffcc72619fffba7f08622e4a2434906480042bf0c47efe1c2",
+        "ioc": "3a7c4e60e2f0e950ecde1138b9cdb38763c53e61059ea900b2a352449c6590aa",
         "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-18 17:18:20 UTC"
+      },
+      {
+        "ioc": "277ab9904d9be84b18e4601107118e0554e239da919dd87baf2ad2244525b2fe",
+        "type": "sha256_hash",
+        "confidence": 90,
+        "first_seen": "2026-12-18 17:18:19 UTC"
+      },
+      {
+        "ioc": "193.24.209.63:21",
+        "type": "ip:port",
+        "confidence": 95,
+        "first_seen": "2026-12-18 17:18:19 UTC"
+      },
+      {
+        "ioc": "103.45.134.208:7878",
+        "type": "ip:port",
+        "confidence": 95,
+        "first_seen": "2026-12-18 17:18:19 UTC"
+      },
+      {
+        "ioc": "13a5a00163bab17e702e0f98d3a181011ab4cb14ae2323479faa2ea5e9907e05",
+        "type": "sha256_hash",
+        "confidence": 90,
+        "first_seen": "2026-12-18 17:18:18 UTC"
+      },
+      {
+        "ioc": "8059856a728b7bb9390953cff681862866bc7e5080320b6891c869772815cfa8",
+        "type": "sha256_hash",
+        "confidence": 90,
+        "first_seen": "2026-12-18 17:18:18 UTC"
+      },
+      {
+        "ioc": "55c8f1216f309520eee4e73861c5c3b3bbb842111ff28b7f5e5b94d2a7de2d45",
+        "type": "sha256_hash",
+        "confidence": 90,
+        "first_seen": "2026-12-18 17:18:18 UTC"
+      },
+      {
+        "ioc": "fbb3f885c3a53a5d79469ff772d6bf69530146bf0350e9c6d893a16dbeef9de9",
+        "type": "sha256_hash",
+        "confidence": 90,
+        "first_seen": "2026-12-18 17:18:17 UTC"
+      },
+      {
+        "ioc": "546df711a5c58f28fc3717f0fbfeb4d0c030d917171d972604a5d3eceea0bdaf",
+        "type": "sha256_hash",
+        "confidence": 90,
+        "first_seen": "2026-12-18 17:18:17 UTC"
+      },
+      {
+        "ioc": "80d903de7b4385a228751a21d07fc16a4d255f065569478477b5df843e55edca",
+        "type": "sha256_hash",
+        "confidence": 90,
+        "first_seen": "2026-12-18 17:18:16 UTC"
+      },
+      {
+        "ioc": "efacd0334028c9be26ccc7184a077907e49ce21cde0ecdaae09c1b942b172f00",
+        "type": "sha256_hash",
+        "confidence": 90,
+        "first_seen": "2026-12-18 17:18:16 UTC"
+      },
+      {
+        "ioc": "http://149.245.193.90:8080/l64?rig=4195cac6d68a",
+        "type": "url",
         "confidence": 92,
-        "first_seen": "2026-12-17 10:38:50 UTC"
+        "first_seen": "2026-12-18 17:17:27 UTC"
       }
     ]
   }

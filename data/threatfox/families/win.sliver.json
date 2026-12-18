@@ -1,8 +1,8 @@
 {
   "malware_id": "win.sliver",
   "family": "Sliver",
-  "generated": "2026-12-17T18:35:00.298006+00:00",
-  "recent_window_ioc_count": 178,
+  "generated": "2026-12-18T18:18:37.175044+00:00",
+  "recent_window_ioc_count": 144,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.sliver",
   "description": "According to VK9 Seecurity, Sliver is a Command and Control (C2) system made for penetration testers, red teams, and advanced persistent threats. It generates implants (slivers) that can run on virtually every architecture out there, and securely manage these connections through a central server. Sliver supports multiple callback protocols including DNS, TCP, and HTTP(S) to make egress simple, even when those pesky blue teams block your domains. You can even have multiple operators (players) simultaneously commanding your sliver army.",
   "alt_names": [],
@@ -10,8 +10,8 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-11-10",
-      "latest": "2026-12-17"
+      "earliest": "2026-11-11",
+      "latest": "2026-12-18"
     },
     "ioc_type_breakdown": {
       "ip:port": 442,
@@ -22,13 +22,12 @@
       "sha1_hash": 2
     },
     "confidence_distribution": {
-      "high": 159,
-      "medium": 341,
+      "high": 165,
+      "medium": 335,
       "low": 0
     },
     "activity_timeline": {
-      "2026-11-10": 7,
-      "2026-11-11": 7,
+      "2026-11-11": 1,
       "2026-11-12": 20,
       "2026-11-13": 6,
       "2026-11-14": 4,
@@ -63,32 +62,37 @@
       "2026-12-14": 19,
       "2026-12-15": 10,
       "2026-12-16": 21,
-      "2026-12-17": 23
+      "2026-12-17": 23,
+      "2026-12-18": 13
     },
     "top_ports": [
       {
         "port": "31337",
-        "count": 307
+        "count": 302
       },
       {
         "port": "443",
-        "count": 19
+        "count": 20
       },
       {
         "port": "8443",
-        "count": 15
+        "count": 16
       },
       {
         "port": "80",
-        "count": 14
+        "count": 15
       },
       {
         "port": "8080",
-        "count": 5
+        "count": 6
       },
       {
         "port": "8888",
         "count": 4
+      },
+      {
+        "port": "23337",
+        "count": 3
       },
       {
         "port": "23343",
@@ -101,13 +105,87 @@
       {
         "port": "31338",
         "count": 3
-      },
-      {
-        "port": "8088",
-        "count": 2
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "178.214.120.91:80",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-18 17:18:25 UTC"
+      },
+      {
+        "ioc": "101.37.195.157:8443",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-18 17:17:17 UTC"
+      },
+      {
+        "ioc": "45.154.246.157:8080",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-18 17:16:46 UTC"
+      },
+      {
+        "ioc": "45.76.159.118:443",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-18 13:27:05 UTC"
+      },
+      {
+        "ioc": "222.186.21.23:31337",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-18 13:26:25 UTC"
+      },
+      {
+        "ioc": "204.57.41.13:8444",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-18 09:45:09 UTC"
+      },
+      {
+        "ioc": "204.57.41.13:31337",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-18 09:45:09 UTC"
+      },
+      {
+        "ioc": "156.235.89.61:23337",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-18 05:54:07 UTC"
+      },
+      {
+        "ioc": "144.225.33.234:31337",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-18 05:08:00 UTC"
+      },
+      {
+        "ioc": "95.182.118.198:31337",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-18 05:07:41 UTC"
+      },
+      {
+        "ioc": "77.216.129.54:31337",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-18 05:07:25 UTC"
+      },
+      {
+        "ioc": "167.104.110.206:31337",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-18 05:07:21 UTC"
+      },
+      {
+        "ioc": "135.125.177.3:31337",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-18 05:07:14 UTC"
+      },
       {
         "ioc": "46.250.231.233:443",
         "type": "ip:port",
@@ -119,84 +197,6 @@
         "type": "ip:port",
         "confidence": 50,
         "first_seen": "2026-12-17 05:30:02 UTC"
-      },
-      {
-        "ioc": "20.119.232.79:31337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-17 05:29:59 UTC"
-      },
-      {
-        "ioc": "45.141.235.34:31337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-17 05:29:57 UTC"
-      },
-      {
-        "ioc": "103.16.231.43:31337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-17 05:29:55 UTC"
-      },
-      {
-        "ioc": "216.245.184.31:31337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-17 05:29:54 UTC"
-      },
-      {
-        "ioc": "69.67.172.92:31337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-17 05:29:53 UTC"
-      },
-      {
-        "ioc": "203.160.52.214:31337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-17 05:29:53 UTC"
-      },
-      {
-        "ioc": "149.248.79.202:31337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-17 05:29:53 UTC"
-      },
-      {
-        "ioc": "166.0.132.74:31337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-17 05:29:52 UTC"
-      },
-      {
-        "ioc": "161.97.98.83:31337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-17 05:29:52 UTC"
-      },
-      {
-        "ioc": "198.44.116.69:31337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-17 05:29:51 UTC"
-      },
-      {
-        "ioc": "2.27.62.91:31337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-17 05:29:50 UTC"
-      },
-      {
-        "ioc": "202.61.138.97:31337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-17 05:29:50 UTC"
-      },
-      {
-        "ioc": "84.243.185.9:31337",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-17 05:29:48 UTC"
       }
     ]
   }

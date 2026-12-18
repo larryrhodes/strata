@@ -1,8 +1,8 @@
 {
   "malware_id": "win.cobalt_strike",
   "family": "Cobalt Strike",
-  "generated": "2026-12-17T18:34:42.197485+00:00",
-  "recent_window_ioc_count": 810,
+  "generated": "2026-12-18T18:18:17.181689+00:00",
+  "recent_window_ioc_count": 652,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike",
   "description": "Cobalt Strike is a paid penetration testing product that allows an attacker to deploy an agent named 'Beacon' on the victim machine. Beacon includes a wealth of functionality to the attacker, including, but not limited to command execution, key logging, file transfer, SOCKS proxying, privilege escalation, mimikatz, port scanning and lateral movement. Beacon is in-memory/file-less, in that it consists of stageless or multi-stage shellcode that once loaded by exploiting a vulnerability or executing a shellcode loader, will reflectively load itself into the memory of a process without touching the disk. It supports C2 and staging over HTTP, HTTPS, DNS, SMB named pipes as well as forward and reverse TCP; Beacons can be daisy-chained. Cobalt Strike comes with a toolkit for developing shellcode loaders, called Artifact Kit.\r\n\r\nThe Beacon implant has become popular amongst targeted attackers and criminal users as it is well written, stable, and highly customizable.",
   "alt_names": [
@@ -38,29 +38,26 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-12-17",
-      "latest": "2026-12-17"
+      "latest": "2026-12-18"
     },
     "ioc_type_breakdown": {
-      "url": 485,
-      "ip:port": 14,
+      "url": 484,
+      "ip:port": 15,
       "domain": 1
     },
     "confidence_distribution": {
-      "high": 499,
-      "medium": 1,
+      "high": 496,
+      "medium": 4,
       "low": 0
     },
     "activity_timeline": {
-      "2026-12-17": 500
+      "2026-12-17": 489,
+      "2026-12-18": 11
     },
     "top_ports": [
       {
-        "port": "22",
-        "count": 3
-      },
-      {
         "port": "50050",
-        "count": 2
+        "count": 3
       },
       {
         "port": "8080",
@@ -75,19 +72,103 @@
         "count": 2
       },
       {
+        "port": "54321",
+        "count": 1
+      },
+      {
+        "port": "8082",
+        "count": 1
+      },
+      {
+        "port": "44446",
+        "count": 1
+      },
+      {
+        "port": "123",
+        "count": 1
+      },
+      {
+        "port": "22",
+        "count": 1
+      },
+      {
         "port": "5432",
-        "count": 1
-      },
-      {
-        "port": "10002",
-        "count": 1
-      },
-      {
-        "port": "7000",
         "count": 1
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "8.134.167.76:50050",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-18 17:17:43 UTC"
+      },
+      {
+        "ioc": "195.242.119.123:8080",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-18 11:05:08 UTC"
+      },
+      {
+        "ioc": "195.242.119.123:80",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-18 11:05:06 UTC"
+      },
+      {
+        "ioc": "107.170.76.91:8080",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-18 10:05:08 UTC"
+      },
+      {
+        "ioc": "107.170.76.91:443",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-18 10:05:06 UTC"
+      },
+      {
+        "ioc": "195.242.119.123:443",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-18 06:31:27 UTC"
+      },
+      {
+        "ioc": "43.132.124.219:54321",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-18 06:31:26 UTC"
+      },
+      {
+        "ioc": "107.170.76.91:80",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-18 05:07:41 UTC"
+      },
+      {
+        "ioc": "64.118.154.106:50050",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-18 05:07:33 UTC"
+      },
+      {
+        "ioc": "8.163.98.217:8082",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-18 05:05:07 UTC"
+      },
+      {
+        "ioc": "104.251.181.244:44446",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-18 05:05:06 UTC"
+      },
+      {
+        "ioc": "43.167.221.204:123",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-17 19:05:06 UTC"
+      },
       {
         "ioc": "106.53.127.42:50050",
         "type": "ip:port",
@@ -105,78 +186,6 @@
         "type": "ip:port",
         "confidence": 100,
         "first_seen": "2026-12-17 14:05:06 UTC"
-      },
-      {
-        "ioc": "pss.bdstatic.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-17 13:54:29 UTC"
-      },
-      {
-        "ioc": "http://23.95.41.58/submit.php",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-17 13:54:28 UTC"
-      },
-      {
-        "ioc": "http://23.95.41.58/fwlink",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-17 13:54:27 UTC"
-      },
-      {
-        "ioc": "http://23.95.41.58:80/fwlink",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-17 13:54:26 UTC"
-      },
-      {
-        "ioc": "http://192.168.106.178:443/static/js/vendor.min.js",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-17 13:54:25 UTC"
-      },
-      {
-        "ioc": "http://192.168.0.53:4444/g.pixel",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-17 13:54:24 UTC"
-      },
-      {
-        "ioc": "http://207.180.236.247:443/ca",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-17 13:54:23 UTC"
-      },
-      {
-        "ioc": "http://207.180.236.247:443/cx",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-17 13:54:22 UTC"
-      },
-      {
-        "ioc": "https://207.180.236.247:88/pixel",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-17 13:54:21 UTC"
-      },
-      {
-        "ioc": "https://207.180.236.247:88/pixel.gif",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-17 13:54:20 UTC"
-      },
-      {
-        "ioc": "https://207.180.236.247:88/visit.js",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-17 13:54:19 UTC"
-      },
-      {
-        "ioc": "http://207.180.236.247:443/dpixel",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-17 13:54:18 UTC"
       }
     ]
   }
