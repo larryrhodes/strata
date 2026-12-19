@@ -1,8 +1,8 @@
 {
   "malware_id": "win.strelastealer",
   "family": "StrelaStealer",
-  "generated": "2026-12-18T18:18:34.319011+00:00",
-  "recent_window_ioc_count": 153,
+  "generated": "2026-12-19T17:47:58.616432+00:00",
+  "recent_window_ioc_count": 141,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer",
   "description": "According to PCRisk, StrelaStealer seeks to extract email account log-in credentials. At the time of writing, this program targets Microsoft Outlook and Mozilla Thunderbird email clients.\r\n\r\nFollowing successful infiltration, StrelaStealer searches for \"logins.json\" (account/password) and \"key4.db\" (password database) within the \"%APPDATA%\\Thunderbird\\Profiles\\\" directory - by doing so, it can acquire the credentials for Thunderbird.\r\n\r\nAlternatively, if Outlook credentials are targeted - StrelaStealer seeks out the Windows Registry from where it can retrieve the program's key and \"IMAP User\", \"IMAP Server\", as well as the \"IMAP Password\" values. Since the latter is kept in an encrypted form, the malicious program employs the Windows CryptUnprotectData feature to decrypt it prior to exfiltration.",
   "alt_names": [],
@@ -11,7 +11,7 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-12-06",
-      "latest": "2026-12-18"
+      "latest": "2026-12-19"
     },
     "ioc_type_breakdown": {
       "domain": 499,
@@ -23,7 +23,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-12-06": 115,
+      "2026-12-06": 103,
       "2026-12-07": 135,
       "2026-12-08": 88,
       "2026-12-09": 9,
@@ -34,10 +34,83 @@
       "2026-12-15": 18,
       "2026-12-16": 12,
       "2026-12-17": 12,
-      "2026-12-18": 12
+      "2026-12-18": 19,
+      "2026-12-19": 5
     },
     "top_ports": [],
     "sample_iocs": [
+      {
+        "ioc": "openminddrums.ca",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-19 11:35:01 UTC"
+      },
+      {
+        "ioc": "saki.ikuyama.net",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-19 06:09:54 UTC"
+      },
+      {
+        "ioc": "theevidentials.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-19 05:54:58 UTC"
+      },
+      {
+        "ioc": "zareennaqiyah.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-19 01:31:28 UTC"
+      },
+      {
+        "ioc": "www.sioglabolserver.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-19 00:10:08 UTC"
+      },
+      {
+        "ioc": "stories.guyanalive.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-18 23:55:38 UTC"
+      },
+      {
+        "ioc": "www.oticavipaespecialista.com.br",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-18 23:02:54 UTC"
+      },
+      {
+        "ioc": "www.provmec.com.br",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-18 22:49:26 UTC"
+      },
+      {
+        "ioc": "www.mikeajonesonline.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-18 22:15:33 UTC"
+      },
+      {
+        "ioc": "www.hhba.arterydesign.com.au",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-18 21:25:11 UTC"
+      },
+      {
+        "ioc": "www.congelados.mariamariarestaurante.com.br",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-18 20:33:20 UTC"
+      },
+      {
+        "ioc": "www.anderle2000.lima-city.de",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-18 19:56:48 UTC"
+      },
       {
         "ioc": "recantoastral.com.br",
         "type": "domain",
@@ -55,78 +128,6 @@
         "type": "domain",
         "confidence": 100,
         "first_seen": "2026-12-18 06:04:34 UTC"
-      },
-      {
-        "ioc": "greenandhealthnews.info",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-18 05:54:52 UTC"
-      },
-      {
-        "ioc": "goldengrovehomesteadccc.com.au",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-18 05:40:15 UTC"
-      },
-      {
-        "ioc": "diskoid.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-18 04:22:20 UTC"
-      },
-      {
-        "ioc": "eevolveauto.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-18 01:56:58 UTC"
-      },
-      {
-        "ioc": "ecoconsult.com.ar",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-18 01:50:33 UTC"
-      },
-      {
-        "ioc": "www.menstrainers.net",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-18 01:00:16 UTC"
-      },
-      {
-        "ioc": "drhnatic.ru",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-18 00:57:24 UTC"
-      },
-      {
-        "ioc": "doceocienciaycultura.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-18 00:30:38 UTC"
-      },
-      {
-        "ioc": "digitalsnowmad.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-18 00:08:16 UTC"
-      },
-      {
-        "ioc": "dazmeluz.org",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-17 23:26:48 UTC"
-      },
-      {
-        "ioc": "curriculum.pontcomp.co.uk",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-17 23:06:33 UTC"
-      },
-      {
-        "ioc": "covid.hoffmanngroup.mx",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-17 22:40:17 UTC"
       }
     ]
   }

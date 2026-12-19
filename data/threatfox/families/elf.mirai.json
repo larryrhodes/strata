@@ -1,8 +1,8 @@
 {
   "malware_id": "elf.mirai",
   "family": "Mirai",
-  "generated": "2026-12-18T18:18:19.922378+00:00",
-  "recent_window_ioc_count": 515,
+  "generated": "2026-12-19T17:47:45.135085+00:00",
+  "recent_window_ioc_count": 535,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai",
   "description": "Mirai is one of the first significant botnets targeting exposed networking devices running Linux. Found in August 2016 by MalwareMustDie, its name means \"future\" in Japanese. Nowadays it targets a wide range of networked embedded devices such as IP cameras, home routers (many vendors involved), and other IoT devices. Since the source code was published on \"Hack Forums\" many variants of the Mirai family appeared, infecting mostly home networks all around the world.",
   "alt_names": [
@@ -12,48 +12,36 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-12-12",
-      "latest": "2026-12-18"
+      "earliest": "2026-12-13",
+      "latest": "2026-12-19"
     },
     "ioc_type_breakdown": {
-      "sha256_hash": 182,
-      "url": 172,
-      "ip:port": 134,
-      "domain": 12
+      "url": 173,
+      "sha256_hash": 172,
+      "ip:port": 140,
+      "domain": 15
     },
     "confidence_distribution": {
-      "high": 446,
-      "medium": 54,
+      "high": 433,
+      "medium": 67,
       "low": 0
     },
     "activity_timeline": {
-      "2026-12-12": 26,
-      "2026-12-13": 72,
+      "2026-12-13": 44,
       "2026-12-14": 70,
       "2026-12-15": 93,
       "2026-12-16": 68,
       "2026-12-17": 65,
-      "2026-12-18": 106
+      "2026-12-18": 118,
+      "2026-12-19": 42
     },
     "top_ports": [
       {
         "port": "80",
-        "count": 13
+        "count": 14
       },
       {
         "port": "8080",
-        "count": 5
-      },
-      {
-        "port": "1995",
-        "count": 4
-      },
-      {
-        "port": "9443",
-        "count": 4
-      },
-      {
-        "port": "18129",
         "count": 4
       },
       {
@@ -69,104 +57,116 @@
         "count": 3
       },
       {
+        "port": "1995",
+        "count": 3
+      },
+      {
         "port": "60195",
+        "count": 3
+      },
+      {
+        "port": "18129",
         "count": 3
       },
       {
         "port": "4444",
         "count": 3
+      },
+      {
+        "port": "3778",
+        "count": 2
       }
     ],
     "sample_iocs": [
       {
-        "ioc": "e6243dc0ce6f80fdcda39ae0b6eae64c8517d2ca6c0dfaae465729eaa034072f",
+        "ioc": "4ad9a5ff1cd65e37392172dff04e449d910531efae5f9e421a90109293fc6f9b",
         "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-18 17:18:30 UTC"
+        "confidence": 75,
+        "first_seen": "2026-12-19 16:52:20 UTC"
       },
       {
-        "ioc": "http://45.152.65.39:8001/mirai.mipsel.v3",
-        "type": "url",
-        "confidence": 95,
-        "first_seen": "2026-12-18 17:18:30 UTC"
-      },
-      {
-        "ioc": "45.198.224.76:1875",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-18 16:45:43 UTC"
-      },
-      {
-        "ioc": "http://31.76.240.150:9099/qv3-bot-m68k",
-        "type": "url",
-        "confidence": 96,
-        "first_seen": "2026-12-18 13:27:04 UTC"
-      },
-      {
-        "ioc": "e65f8db080c4245caf9c0a2a795091a70af1ac831cb9219e12f526b5d82544bb",
+        "ioc": "c74eef3977b0cd644ac384aaf8e9ed06e012b17dbf58c4a546ca177a73c2ac43",
         "type": "sha256_hash",
-        "confidence": 94,
-        "first_seen": "2026-12-18 13:27:04 UTC"
+        "confidence": 75,
+        "first_seen": "2026-12-19 16:52:03 UTC"
       },
       {
-        "ioc": "http://45.152.65.39:8001/nom_mirai.mipsel",
-        "type": "url",
-        "confidence": 94,
-        "first_seen": "2026-12-18 13:27:04 UTC"
-      },
-      {
-        "ioc": "http://31.76.240.150:9099/qv3-bot-i486",
-        "type": "url",
-        "confidence": 96,
-        "first_seen": "2026-12-18 13:27:03 UTC"
-      },
-      {
-        "ioc": "d31806e34315eaf0d5cdebca9d26ebb730d482c206878fdd5edd77c6f40e264e",
-        "type": "sha256_hash",
-        "confidence": 96,
-        "first_seen": "2026-12-18 13:27:03 UTC"
-      },
-      {
-        "ioc": "d89d48157fda598038814136d6c110d0a0be13023263ec0868b7efab2d6162e0",
-        "type": "sha256_hash",
-        "confidence": 96,
-        "first_seen": "2026-12-18 13:27:02 UTC"
-      },
-      {
-        "ioc": "162.255.251.91:52841",
+        "ioc": "105.184.34.165:47593",
         "type": "ip:port",
         "confidence": 50,
-        "first_seen": "2026-12-18 13:26:21 UTC"
+        "first_seen": "2026-12-19 16:27:50 UTC"
       },
       {
-        "ioc": "f11cf5efca11aed7e0ff07559eafee05f0347a961152f4bf299d130ddf9f6594",
+        "ioc": "64.118.145.54:80",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-19 16:26:46 UTC"
+      },
+      {
+        "ioc": "aa3ccd282f281c193a26902df0c1cc2c7701b8d92f06cb31a4a79d3b4939064d",
         "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-18 13:26:19 UTC"
+        "confidence": 75,
+        "first_seen": "2026-12-19 16:26:45 UTC"
       },
       {
-        "ioc": "http://45.152.65.39:8001/mirai.x86_64",
-        "type": "url",
-        "confidence": 95,
-        "first_seen": "2026-12-18 13:26:19 UTC"
+        "ioc": "171.81.102.223:45183",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-19 16:26:42 UTC"
       },
       {
-        "ioc": "d5309db0b711d195fa8c68904c851f79492d56a1089cef851df9f054624922dd",
+        "ioc": "102.135.110.39:8443",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-19 16:26:37 UTC"
+      },
+      {
+        "ioc": "be302004679a6e73a3e82a3cb7c01ae020ebbfc5ae4f4beb736efec3d18705f8",
         "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-18 13:26:18 UTC"
+        "confidence": 75,
+        "first_seen": "2026-12-19 16:26:36 UTC"
       },
       {
-        "ioc": "http://45.152.65.39:8001/mirai.x86_64.v3",
-        "type": "url",
-        "confidence": 95,
-        "first_seen": "2026-12-18 13:26:18 UTC"
+        "ioc": "45.198.224.75:3778",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-19 16:26:32 UTC"
       },
       {
-        "ioc": "http://112.250.200.50:53913/i",
+        "ioc": "net.zongkun.cc",
+        "type": "domain",
+        "confidence": 50,
+        "first_seen": "2026-12-19 16:26:31 UTC"
+      },
+      {
+        "ioc": "http://115.53.27.7:41431/bin.sh",
         "type": "url",
         "confidence": 75,
-        "first_seen": "2026-12-18 12:19:24 UTC"
+        "first_seen": "2026-12-19 12:19:49 UTC"
+      },
+      {
+        "ioc": "http://115.53.27.7:41431/i",
+        "type": "url",
+        "confidence": 75,
+        "first_seen": "2026-12-19 12:19:49 UTC"
+      },
+      {
+        "ioc": "ce1d46acb98d07a62752eb36a96e730827c14c2ace464bc93969de0f6ab24524",
+        "type": "sha256_hash",
+        "confidence": 75,
+        "first_seen": "2026-12-19 09:05:10 UTC"
+      },
+      {
+        "ioc": "175.161.215.10:44185",
+        "type": "ip:port",
+        "confidence": 50,
+        "first_seen": "2026-12-19 07:58:51 UTC"
+      },
+      {
+        "ioc": "qtm524qy.yummycandybar.st",
+        "type": "domain",
+        "confidence": 90,
+        "first_seen": "2026-12-19 07:58:49 UTC"
       }
     ]
   }

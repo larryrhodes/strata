@@ -1,8 +1,8 @@
 {
   "malware_id": "unknown_loader",
   "family": "Unknown Loader",
-  "generated": "2026-12-18T18:18:28.876745+00:00",
-  "recent_window_ioc_count": 213,
+  "generated": "2026-12-19T17:47:49.387339+00:00",
+  "recent_window_ioc_count": 228,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader",
   "description": null,
   "alt_names": [],
@@ -10,23 +10,22 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-12-06",
-      "latest": "2026-12-18"
+      "earliest": "2026-12-07",
+      "latest": "2026-12-19"
     },
     "ioc_type_breakdown": {
       "sha256_hash": 234,
-      "url": 196,
-      "domain": 41,
-      "ip:port": 29
+      "url": 211,
+      "ip:port": 32,
+      "domain": 23
     },
     "confidence_distribution": {
-      "high": 483,
-      "medium": 17,
+      "high": 482,
+      "medium": 18,
       "low": 0
     },
     "activity_timeline": {
-      "2026-12-06": 15,
-      "2026-12-07": 34,
+      "2026-12-07": 3,
       "2026-12-08": 25,
       "2026-12-09": 33,
       "2026-12-10": 23,
@@ -37,12 +36,17 @@
       "2026-12-15": 22,
       "2026-12-16": 39,
       "2026-12-17": 23,
-      "2026-12-18": 54
+      "2026-12-18": 78,
+      "2026-12-19": 22
     },
     "top_ports": [
       {
         "port": "8000",
         "count": 4
+      },
+      {
+        "port": "443",
+        "count": 3
       },
       {
         "port": "8082",
@@ -57,15 +61,15 @@
         "count": 3
       },
       {
+        "port": "80",
+        "count": 2
+      },
+      {
         "port": "21",
         "count": 2
       },
       {
         "port": "8080",
-        "count": 2
-      },
-      {
-        "port": "443",
         "count": 2
       },
       {
@@ -75,102 +79,98 @@
       {
         "port": "8443",
         "count": 1
-      },
-      {
-        "port": "8088",
-        "count": 1
       }
     ],
     "sample_iocs": [
       {
-        "ioc": "https://nrastar.com/sys/SyncHost.exe",
+        "ioc": "582ecfab306f6f9d93967dd382f363a3157dd4da3ad74b43e65487ee3625ede4",
+        "type": "sha256_hash",
+        "confidence": 91,
+        "first_seen": "2026-12-19 16:27:35 UTC"
+      },
+      {
+        "ioc": "bdfab7a35690885dbacc242f283971187aa27a87862d0cd12e1fec925738397b",
+        "type": "sha256_hash",
+        "confidence": 93,
+        "first_seen": "2026-12-19 16:26:52 UTC"
+      },
+      {
+        "ioc": "http://103.149.182.231:19465/q.b64",
+        "type": "url",
+        "confidence": 96,
+        "first_seen": "2026-12-19 16:26:30 UTC"
+      },
+      {
+        "ioc": "http://167.88.170.207/g.bin",
         "type": "url",
         "confidence": 50,
-        "first_seen": "2026-12-18 17:18:30 UTC"
+        "first_seen": "2026-12-19 16:26:27 UTC"
       },
       {
-        "ioc": "http://103.151.53.149/images/SyncHost.exe",
-        "type": "url",
-        "confidence": 50,
-        "first_seen": "2026-12-18 17:18:29 UTC"
-      },
-      {
-        "ioc": "http://103.45.134.208:7878/aspnet_client/loot/acy.exe",
-        "type": "url",
-        "confidence": 95,
-        "first_seen": "2026-12-18 17:18:20 UTC"
-      },
-      {
-        "ioc": "3a7c4e60e2f0e950ecde1138b9cdb38763c53e61059ea900b2a352449c6590aa",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-18 17:18:20 UTC"
-      },
-      {
-        "ioc": "277ab9904d9be84b18e4601107118e0554e239da919dd87baf2ad2244525b2fe",
-        "type": "sha256_hash",
-        "confidence": 90,
-        "first_seen": "2026-12-18 17:18:19 UTC"
-      },
-      {
-        "ioc": "193.24.209.63:21",
-        "type": "ip:port",
-        "confidence": 95,
-        "first_seen": "2026-12-18 17:18:19 UTC"
-      },
-      {
-        "ioc": "103.45.134.208:7878",
-        "type": "ip:port",
-        "confidence": 95,
-        "first_seen": "2026-12-18 17:18:19 UTC"
-      },
-      {
-        "ioc": "13a5a00163bab17e702e0f98d3a181011ab4cb14ae2323479faa2ea5e9907e05",
-        "type": "sha256_hash",
-        "confidence": 90,
-        "first_seen": "2026-12-18 17:18:18 UTC"
-      },
-      {
-        "ioc": "8059856a728b7bb9390953cff681862866bc7e5080320b6891c869772815cfa8",
-        "type": "sha256_hash",
-        "confidence": 90,
-        "first_seen": "2026-12-18 17:18:18 UTC"
-      },
-      {
-        "ioc": "55c8f1216f309520eee4e73861c5c3b3bbb842111ff28b7f5e5b94d2a7de2d45",
-        "type": "sha256_hash",
-        "confidence": 90,
-        "first_seen": "2026-12-18 17:18:18 UTC"
-      },
-      {
-        "ioc": "fbb3f885c3a53a5d79469ff772d6bf69530146bf0350e9c6d893a16dbeef9de9",
-        "type": "sha256_hash",
-        "confidence": 90,
-        "first_seen": "2026-12-18 17:18:17 UTC"
-      },
-      {
-        "ioc": "546df711a5c58f28fc3717f0fbfeb4d0c030d917171d972604a5d3eceea0bdaf",
-        "type": "sha256_hash",
-        "confidence": 90,
-        "first_seen": "2026-12-18 17:18:17 UTC"
-      },
-      {
-        "ioc": "80d903de7b4385a228751a21d07fc16a4d255f065569478477b5df843e55edca",
-        "type": "sha256_hash",
-        "confidence": 90,
-        "first_seen": "2026-12-18 17:18:16 UTC"
-      },
-      {
-        "ioc": "efacd0334028c9be26ccc7184a077907e49ce21cde0ecdaae09c1b942b172f00",
-        "type": "sha256_hash",
-        "confidence": 90,
-        "first_seen": "2026-12-18 17:18:16 UTC"
-      },
-      {
-        "ioc": "http://149.245.193.90:8080/l64?rig=4195cac6d68a",
+        "ioc": "http://194.165.16.156:19480/nemesiis",
         "type": "url",
         "confidence": 92,
-        "first_seen": "2026-12-18 17:17:27 UTC"
+        "first_seen": "2026-12-19 08:18:13 UTC"
+      },
+      {
+        "ioc": "syslog.sbs",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-19 07:19:45 UTC"
+      },
+      {
+        "ioc": "135.126.63.96:80",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-19 07:19:45 UTC"
+      },
+      {
+        "ioc": "http://168.138.147.21:8080/zk_bridge_arm_9003",
+        "type": "url",
+        "confidence": 88,
+        "first_seen": "2026-12-19 07:16:18 UTC"
+      },
+      {
+        "ioc": "http://168.138.147.21:8080/zk_bridge_arm_9002",
+        "type": "url",
+        "confidence": 92,
+        "first_seen": "2026-12-19 07:16:17 UTC"
+      },
+      {
+        "ioc": "3e77b222a93c1b6dbefac58d711ac45c97d62138cd26b36410f5467157633b83",
+        "type": "sha256_hash",
+        "confidence": 88,
+        "first_seen": "2026-12-19 07:16:17 UTC"
+      },
+      {
+        "ioc": "1334fcf7fad5bd46482039ab5a15608d2078b5e5c5e255c2fe226c2a52068393",
+        "type": "sha256_hash",
+        "confidence": 92,
+        "first_seen": "2026-12-19 07:16:16 UTC"
+      },
+      {
+        "ioc": "http://154.83.85.63:47991/t_ppc.sh",
+        "type": "url",
+        "confidence": 95,
+        "first_seen": "2026-12-19 07:16:15 UTC"
+      },
+      {
+        "ioc": "http://183.23.41.31:8000/sssss/authorized_keys",
+        "type": "url",
+        "confidence": 88,
+        "first_seen": "2026-12-19 07:16:04 UTC"
+      },
+      {
+        "ioc": "http://14.153.144.233:8000/sssss/authorized_keys",
+        "type": "url",
+        "confidence": 90,
+        "first_seen": "2026-12-19 07:16:03 UTC"
+      },
+      {
+        "ioc": "http://195.178.110.70:8081/agent-bin/winscan.exe?token=a9f3c71d4e82b056739ad1e4c8f52b9a0d6e71f3b48c2a15&cb=2ac0b0",
+        "type": "url",
+        "confidence": 94,
+        "first_seen": "2026-12-19 04:05:14 UTC"
       }
     ]
   }

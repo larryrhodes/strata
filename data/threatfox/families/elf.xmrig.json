@@ -1,26 +1,26 @@
 {
   "malware_id": "elf.xmrig",
   "family": "XMRIG",
-  "generated": "2026-12-18T18:18:41.319412+00:00",
-  "recent_window_ioc_count": 108,
+  "generated": "2026-12-19T17:47:59.660070+00:00",
+  "recent_window_ioc_count": 130,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.xmrig",
   "description": null,
   "alt_names": [],
   "associated_groups": [],
   "stats": {
-    "total_iocs": 379,
+    "total_iocs": 380,
     "date_range": {
       "earliest": "2026-02-06",
-      "latest": "2026-12-18"
+      "latest": "2026-12-19"
     },
     "ioc_type_breakdown": {
-      "ip:port": 193,
-      "domain": 74,
-      "sha256_hash": 62,
-      "url": 50
+      "ip:port": 187,
+      "domain": 75,
+      "sha256_hash": 63,
+      "url": 55
     },
     "confidence_distribution": {
-      "high": 360,
+      "high": 361,
       "medium": 19,
       "low": 0
     },
@@ -31,7 +31,6 @@
       "2026-05-23": 1,
       "2026-06-05": 2,
       "2026-06-14": 1,
-      "2026-06-18": 6,
       "2026-06-19": 6,
       "2026-06-20": 10,
       "2026-06-21": 3,
@@ -86,12 +85,13 @@
       "2026-12-15": 1,
       "2026-12-16": 4,
       "2026-12-17": 6,
-      "2026-12-18": 75
+      "2026-12-18": 77,
+      "2026-12-19": 5
     },
     "top_ports": [
       {
         "port": "6379",
-        "count": 42
+        "count": 41
       },
       {
         "port": "80",
@@ -110,10 +110,6 @@
         "count": 9
       },
       {
-        "port": "2375",
-        "count": 9
-      },
-      {
         "port": "53535",
         "count": 6
       },
@@ -128,9 +124,55 @@
       {
         "port": "3129",
         "count": 5
+      },
+      {
+        "port": "8080",
+        "count": 4
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "951918811ba3b77adf2053499b7cc443725bbef88452cd40457e0476513cd41d",
+        "type": "sha256_hash",
+        "confidence": 96,
+        "first_seen": "2026-12-19 09:05:10 UTC"
+      },
+      {
+        "ioc": "http://198.44.5.198/xm64",
+        "type": "url",
+        "confidence": 96,
+        "first_seen": "2026-12-19 09:05:10 UTC"
+      },
+      {
+        "ioc": "http://111.90.143.21/v?n=4-1797103410580249578&h=elf-sandbox&chmod=/tmp/work/l64",
+        "type": "url",
+        "confidence": 80,
+        "first_seen": "2026-12-19 07:19:55 UTC"
+      },
+      {
+        "ioc": "http://206.245.152.217/xmrig",
+        "type": "url",
+        "confidence": 95,
+        "first_seen": "2026-12-19 07:16:15 UTC"
+      },
+      {
+        "ioc": "http://149.245.193.90:8080/l64?rig=9b8e5de6e2c4",
+        "type": "url",
+        "confidence": 95,
+        "first_seen": "2026-12-19 07:16:04 UTC"
+      },
+      {
+        "ioc": "cdn.ghost-relay.net",
+        "type": "domain",
+        "confidence": 95,
+        "first_seen": "2026-12-18 19:49:52 UTC"
+      },
+      {
+        "ioc": "http://45.152.65.39:8001/mrun",
+        "type": "url",
+        "confidence": 97,
+        "first_seen": "2026-12-18 19:49:41 UTC"
+      },
       {
         "ioc": "1076070761-1-5.9l7k4i259h64ucb9h4hrejkv3llg000000d1dceev72mtq0g2hpkrfik303a.t1.ghost-relay.net",
         "type": "domain",
@@ -178,48 +220,6 @@
         "type": "domain",
         "confidence": 80,
         "first_seen": "2026-12-18 17:49:22 UTC"
-      },
-      {
-        "ioc": "1076070762-4-4.00ivinr1kibi2h7dc4eh2vnslbp7hiaihartr7hu0uhhrjp0i.t1.ghost-relay.net",
-        "type": "domain",
-        "confidence": 80,
-        "first_seen": "2026-12-18 17:49:22 UTC"
-      },
-      {
-        "ioc": "1076070762-3-4.nocal9qqb7b7drt2elabcenhf5mouf8bp1vmej9a5n7glfkmuu5n2sr1r1q2.t1.ghost-relay.net",
-        "type": "domain",
-        "confidence": 80,
-        "first_seen": "2026-12-18 17:49:22 UTC"
-      },
-      {
-        "ioc": "1076070763-2-6.4b12dpnm8p9278pj0dpi6kqjid1m6km24q3gcch3kc1c49hmusj5ech3kchc.t1.ghost-relay.net",
-        "type": "domain",
-        "confidence": 80,
-        "first_seen": "2026-12-18 17:49:20 UTC"
-      },
-      {
-        "ioc": "1076070763-1-6.9l7k4kq385732qc94erl77otdc000000gc07m8j5eoh3k8jedti6anr3c5o2.t1.ghost-relay.net",
-        "type": "domain",
-        "confidence": 80,
-        "first_seen": "2026-12-18 17:49:20 UTC"
-      },
-      {
-        "ioc": "1076070763-4-6.iprebthn0t9278o2sc1h68m24tbjclp768hq60m24t3j48t32dpp6soj0cpk.t1.ghost-relay.net",
-        "type": "domain",
-        "confidence": 80,
-        "first_seen": "2026-12-18 17:49:19 UTC"
-      },
-      {
-        "ioc": "1076070763-3-6.49mmaravdlkm48hq64sjed1c49pmar36bthn0t9278o2sc1g60m24pjfe9im.t1.ghost-relay.net",
-        "type": "domain",
-        "confidence": 80,
-        "first_seen": "2026-12-18 17:49:19 UTC"
-      },
-      {
-        "ioc": "1076070763-6-6.m56p8edqvuo7k4bh88jdtpovlscg63e5g193bh8isguqtg0g.t1.ghost-relay.net",
-        "type": "domain",
-        "confidence": 80,
-        "first_seen": "2026-12-18 17:49:18 UTC"
       }
     ]
   }

@@ -1,8 +1,8 @@
 {
   "malware_id": "win.asyncrat",
   "family": "AsyncRAT",
-  "generated": "2026-12-18T18:18:38.591924+00:00",
-  "recent_window_ioc_count": 124,
+  "generated": "2026-12-19T17:48:01.989860+00:00",
+  "recent_window_ioc_count": 112,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.asyncrat",
   "description": "AsyncRAT is a Remote Access Tool (RAT) designed to remotely monitor and control other computers through a secure encrypted connection. It is an open source remote administration tool, however, it could also be used maliciously because it provides functionality such as keylogger, remote desktop control, and many other functions that may cause harm to the victim\u2019s computer. In addition, AsyncRAT can be delivered via various methods such as spear-phishing, malvertising, exploit kit and other techniques.",
   "alt_names": [],
@@ -41,7 +41,7 @@
       "2026-11-24": 14,
       "2026-11-25": 12,
       "2026-11-26": 11,
-      "2026-11-27": 39,
+      "2026-11-27": 38,
       "2026-11-28": 5,
       "2026-11-29": 23,
       "2026-11-30": 7,
@@ -62,7 +62,7 @@
       "2026-12-15": 33,
       "2026-12-16": 15,
       "2026-12-17": 40,
-      "2026-12-18": 7
+      "2026-12-18": 8
     },
     "top_ports": [
       {
@@ -71,7 +71,7 @@
       },
       {
         "port": "8808",
-        "count": 23
+        "count": 22
       },
       {
         "port": "7707",
@@ -107,6 +107,12 @@
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "3.142.138.81:3303",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-18 19:45:28 UTC"
+      },
       {
         "ioc": "C42007DC13A2184CFC281A62CF228767",
         "type": "md5_hash",
@@ -190,12 +196,6 @@
         "type": "sha1_hash",
         "confidence": 95,
         "first_seen": "2026-12-17 16:29:10 UTC"
-      },
-      {
-        "ioc": "1f7f79237a724a55dd118725b39ec4068c5a66ada570f89110965b78c9a8d630",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-17 16:29:09 UTC"
       }
     ]
   }
