@@ -1,8 +1,8 @@
 {
   "malware_id": "win.strelastealer",
   "family": "StrelaStealer",
-  "generated": "2026-12-19T17:47:58.616432+00:00",
-  "recent_window_ioc_count": 141,
+  "generated": "2026-12-20T17:53:57.227493+00:00",
+  "recent_window_ioc_count": 101,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer",
   "description": "According to PCRisk, StrelaStealer seeks to extract email account log-in credentials. At the time of writing, this program targets Microsoft Outlook and Mozilla Thunderbird email clients.\r\n\r\nFollowing successful infiltration, StrelaStealer searches for \"logins.json\" (account/password) and \"key4.db\" (password database) within the \"%APPDATA%\\Thunderbird\\Profiles\\\" directory - by doing so, it can acquire the credentials for Thunderbird.\r\n\r\nAlternatively, if Outlook credentials are targeted - StrelaStealer seeks out the Windows Registry from where it can retrieve the program's key and \"IMAP User\", \"IMAP Server\", as well as the \"IMAP Password\" values. Since the latter is kept in an encrypted form, the malicious program employs the Windows CryptUnprotectData feature to decrypt it prior to exfiltration.",
   "alt_names": [],
@@ -23,7 +23,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-12-06": 103,
+      "2026-12-06": 101,
       "2026-12-07": 135,
       "2026-12-08": 88,
       "2026-12-09": 9,
@@ -35,10 +35,22 @@
       "2026-12-16": 12,
       "2026-12-17": 12,
       "2026-12-18": 19,
-      "2026-12-19": 5
+      "2026-12-19": 7
     },
     "top_ports": [],
     "sample_iocs": [
+      {
+        "ioc": "offis16.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-19 20:57:35 UTC"
+      },
+      {
+        "ioc": "mkservice.info",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-19 19:05:35 UTC"
+      },
       {
         "ioc": "openminddrums.ca",
         "type": "domain",
@@ -116,18 +128,6 @@
         "type": "domain",
         "confidence": 100,
         "first_seen": "2026-12-18 12:00:00 UTC"
-      },
-      {
-        "ioc": "puretheme.purecreations.pl",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-18 11:24:20 UTC"
-      },
-      {
-        "ioc": "hanno.topicsjp.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-18 06:04:34 UTC"
       }
     ]
   }

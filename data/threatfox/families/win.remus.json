@@ -1,8 +1,8 @@
 {
   "malware_id": "win.remus",
   "family": "Remus",
-  "generated": "2026-12-19T17:47:55.405936+00:00",
-  "recent_window_ioc_count": 157,
+  "generated": "2026-12-20T17:53:44.663313+00:00",
+  "recent_window_ioc_count": 160,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remus",
   "description": "According to Gen, this is most likely the 64bit evolution of Lumma Stealer. It is capable of stealing stored browser passwords, cookies, cryptocurrency, and much more. It also uses EtherHiding to resolve C2s, replacing the traditional use of Steam and Telegram dead drop resolvers, and has additional anti-analysis checks.",
   "alt_names": [],
@@ -11,21 +11,21 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-10-20",
-      "latest": "2026-12-19"
+      "latest": "2026-12-20"
     },
     "ioc_type_breakdown": {
-      "url": 386,
-      "domain": 86,
+      "url": 385,
+      "domain": 87,
       "sha256_hash": 16,
       "ip:port": 12
     },
     "confidence_distribution": {
-      "high": 498,
-      "medium": 2,
+      "high": 497,
+      "medium": 3,
       "low": 0
     },
     "activity_timeline": {
-      "2026-10-20": 151,
+      "2026-10-20": 148,
       "2026-10-21": 27,
       "2026-10-22": 13,
       "2026-10-23": 4,
@@ -62,7 +62,8 @@
       "2026-12-15": 1,
       "2026-12-16": 139,
       "2026-12-18": 7,
-      "2026-12-19": 10
+      "2026-12-19": 10,
+      "2026-12-20": 3
     },
     "top_ports": [
       {
@@ -91,6 +92,24 @@
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "m1xed.onl",
+        "type": "domain",
+        "confidence": 50,
+        "first_seen": "2026-12-20 11:27:50 UTC"
+      },
+      {
+        "ioc": "http://smaring.shop:9895/imports",
+        "type": "url",
+        "confidence": 75,
+        "first_seen": "2026-12-20 06:23:03 UTC"
+      },
+      {
+        "ioc": "http://clouven.click:8527/contacts",
+        "type": "url",
+        "confidence": 75,
+        "first_seen": "2026-12-20 06:23:03 UTC"
+      },
       {
         "ioc": "wolf7.tattoo",
         "type": "domain",
@@ -162,24 +181,6 @@
         "type": "domain",
         "confidence": 100,
         "first_seen": "2026-12-18 06:32:47 UTC"
-      },
-      {
-        "ioc": "fl4vour.onl",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-18 06:32:46 UTC"
-      },
-      {
-        "ioc": "http://93.115.172.133/lm/lmr.enc",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-18 06:32:45 UTC"
-      },
-      {
-        "ioc": "http://93.115.172.133/lm/verification.vrf",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-18 06:32:45 UTC"
       }
     ]
   }
