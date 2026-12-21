@@ -1,8 +1,8 @@
 {
   "malware_id": "unknown_loader",
   "family": "Unknown Loader",
-  "generated": "2026-12-20T17:53:41.067436+00:00",
-  "recent_window_ioc_count": 285,
+  "generated": "2026-12-21T21:47:30.982985+00:00",
+  "recent_window_ioc_count": 352,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader",
   "description": null,
   "alt_names": [],
@@ -11,21 +11,21 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-12-11",
-      "latest": "2026-12-20"
+      "latest": "2026-12-21"
     },
     "ioc_type_breakdown": {
-      "url": 254,
-      "sha256_hash": 180,
-      "ip:port": 38,
-      "domain": 28
+      "url": 264,
+      "sha256_hash": 171,
+      "domain": 34,
+      "ip:port": 31
     },
     "confidence_distribution": {
-      "high": 481,
-      "medium": 19,
+      "high": 480,
+      "medium": 20,
       "low": 0
     },
     "activity_timeline": {
-      "2026-12-11": 157,
+      "2026-12-11": 82,
       "2026-12-12": 29,
       "2026-12-13": 29,
       "2026-12-14": 15,
@@ -34,7 +34,8 @@
       "2026-12-17": 23,
       "2026-12-18": 78,
       "2026-12-19": 28,
-      "2026-12-20": 80
+      "2026-12-20": 82,
+      "2026-12-21": 73
     },
     "top_ports": [
       {
@@ -47,7 +48,7 @@
       },
       {
         "port": "8080",
-        "count": 4
+        "count": 3
       },
       {
         "port": "443",
@@ -80,94 +81,94 @@
     ],
     "sample_iocs": [
       {
-        "ioc": "http://182.16.104.245/google/dll.bat",
+        "ioc": "http://149.245.193.189:8000/run.sh.orig",
+        "type": "url",
+        "confidence": 93,
+        "first_seen": "2026-12-21 19:11:25 UTC"
+      },
+      {
+        "ioc": "35c27676a48d10a48c6e83d35bdb33228d2a4d307b92a5d84bb80ecfaaeb388a",
+        "type": "sha256_hash",
+        "confidence": 100,
+        "first_seen": "2026-12-21 19:10:42 UTC"
+      },
+      {
+        "ioc": "508569b8ffd9966f3066dbabbb618db2a69f8e708f7c5e34370684995fa01442",
+        "type": "sha256_hash",
+        "confidence": 100,
+        "first_seen": "2026-12-21 19:10:42 UTC"
+      },
+      {
+        "ioc": "4d7cdc4df8dd70cec442749d6d9979c3f557f045ac72130766ca6847d64d9b01",
+        "type": "sha256_hash",
+        "confidence": 100,
+        "first_seen": "2026-12-21 19:10:41 UTC"
+      },
+      {
+        "ioc": "http://149.245.193.189:8000/beacon.sh.old",
+        "type": "url",
+        "confidence": 97,
+        "first_seen": "2026-12-21 19:10:37 UTC"
+      },
+      {
+        "ioc": "http://104.105.201.89:8080/sora/x86_64/loader?v=2",
+        "type": "url",
+        "confidence": 96,
+        "first_seen": "2026-12-21 19:10:33 UTC"
+      },
+      {
+        "ioc": "http://134.65.232.110:8080/deploy-vitimas-loop.sh",
+        "type": "url",
+        "confidence": 96,
+        "first_seen": "2026-12-21 15:15:11 UTC"
+      },
+      {
+        "ioc": "http://68.183.65.150:8080/beacon-public-staged.exe",
+        "type": "url",
+        "confidence": 91,
+        "first_seen": "2026-12-21 15:15:10 UTC"
+      },
+      {
+        "ioc": "361580e8b7e99ef00b1392c109ad66cc93c13f63a34ae39d1cbff1510d4cca98",
+        "type": "sha256_hash",
+        "confidence": 91,
+        "first_seen": "2026-12-21 15:15:09 UTC"
+      },
+      {
+        "ioc": "http://128.185.21.82:80/g.txt",
+        "type": "url",
+        "confidence": 50,
+        "first_seen": "2026-12-21 15:14:59 UTC"
+      },
+      {
+        "ioc": "http://149.245.193.189:8000/run.sh.old2",
         "type": "url",
         "confidence": 95,
-        "first_seen": "2026-12-20 14:38:49 UTC"
+        "first_seen": "2026-12-21 15:14:57 UTC"
       },
       {
-        "ioc": "http://162.33.178.206/rawwz.exe",
+        "ioc": "http://175.100.42.26:8080/api/v1/loader.sh",
         "type": "url",
-        "confidence": 93,
-        "first_seen": "2026-12-20 14:38:44 UTC"
+        "confidence": 95,
+        "first_seen": "2026-12-21 13:01:57 UTC"
       },
       {
-        "ioc": "c679d4af03bd40cc3852692e586481ab7c4373ef02d0815260d79e774d45c654",
+        "ioc": "http://109.123.230.43:18099/sp.exe",
+        "type": "url",
+        "confidence": 91,
+        "first_seen": "2026-12-21 13:01:55 UTC"
+      },
+      {
+        "ioc": "a4778d50307de4ab13e48de90d72b7c5e19b4f9356a611a9faf95cfda0523c46",
         "type": "sha256_hash",
-        "confidence": 93,
-        "first_seen": "2026-12-20 14:38:43 UTC"
+        "confidence": 95,
+        "first_seen": "2026-12-21 13:01:54 UTC"
       },
       {
-        "ioc": "https://ypnfeo.cc/assets/js/m.js",
+        "ioc": "http://109.123.230.43:18099/rp.exe",
         "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-20 14:38:22 UTC"
-      },
-      {
-        "ioc": "107857b19ae4b107a2f495ffeef787339965277b352c18422a07a10cbe162f6b",
-        "type": "sha256_hash",
-        "confidence": 100,
-        "first_seen": "2026-12-20 14:38:22 UTC"
-      },
-      {
-        "ioc": "b9d8fda6850e9fe1862c5a63f7437fd5bf5e2d66da501b309acda2c8db24aea3",
-        "type": "sha256_hash",
-        "confidence": 100,
-        "first_seen": "2026-12-20 14:38:22 UTC"
-      },
-      {
-        "ioc": "crytwk.top",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-20 14:38:21 UTC"
-      },
-      {
-        "ioc": "https://trx9527.eu.cc/assets/js/m.js",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-20 14:38:21 UTC"
-      },
-      {
-        "ioc": "trx9527.eu.cc",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-20 14:38:21 UTC"
-      },
-      {
-        "ioc": "https://0089.mywbe3.com/assets/js/m.js",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-20 14:38:20 UTC"
-      },
-      {
-        "ioc": "0089.mywbe3.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-20 14:38:20 UTC"
-      },
-      {
-        "ioc": "https://crytwk.top/assets/js/m.js",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-20 14:38:20 UTC"
-      },
-      {
-        "ioc": "ons.canimora.com",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-20 14:38:19 UTC"
-      },
-      {
-        "ioc": "https://assd3.xyz/assets/js/m.js",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-20 14:38:19 UTC"
-      },
-      {
-        "ioc": "assd3.xyz",
-        "type": "domain",
-        "confidence": 100,
-        "first_seen": "2026-12-20 14:38:19 UTC"
+        "confidence": 95,
+        "first_seen": "2026-12-21 13:01:54 UTC"
       }
     ]
   }
