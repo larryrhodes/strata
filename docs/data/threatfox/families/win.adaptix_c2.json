@@ -1,8 +1,8 @@
 {
   "malware_id": "win.adaptix_c2",
   "family": "AdaptixC2",
-  "generated": "2026-12-21T21:47:45.372733+00:00",
-  "recent_window_ioc_count": 89,
+  "generated": "2026-12-22T19:59:38.050249+00:00",
+  "recent_window_ioc_count": 87,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.adaptix_c2",
   "description": "AdaptixC2 is a open-source post-exploitation and adversarial emulation framework that lets penetration testers control compromised hosts and execute system actions. While being created for red-teaming it is also used by threat actors for attacks.",
   "alt_names": [],
@@ -11,7 +11,7 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-09-30",
-      "latest": "2026-12-21"
+      "latest": "2026-12-22"
     },
     "ioc_type_breakdown": {
       "ip:port": 471,
@@ -27,7 +27,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-09-30": 94,
+      "2026-09-30": 84,
       "2026-10-01": 4,
       "2026-10-02": 3,
       "2026-10-03": 3,
@@ -104,24 +104,25 @@
       "2026-12-18": 14,
       "2026-12-19": 10,
       "2026-12-20": 16,
-      "2026-12-21": 8
+      "2026-12-21": 11,
+      "2026-12-22": 7
     },
     "top_ports": [
       {
         "port": "4321",
-        "count": 131
+        "count": 133
       },
       {
         "port": "443",
-        "count": 82
+        "count": 81
       },
       {
         "port": "80",
-        "count": 42
+        "count": 44
       },
       {
         "port": "8080",
-        "count": 41
+        "count": 43
       },
       {
         "port": "8443",
@@ -129,10 +130,6 @@
       },
       {
         "port": "9443",
-        "count": 5
-      },
-      {
-        "port": "4443",
         "count": 5
       },
       {
@@ -144,11 +141,75 @@
         "count": 4
       },
       {
+        "port": "4443",
+        "count": 3
+      },
+      {
         "port": "34567",
         "count": 2
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "151.240.151.181:4321",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-22 19:43:51 UTC"
+      },
+      {
+        "ioc": "149.245.195.91:4321",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-22 19:43:47 UTC"
+      },
+      {
+        "ioc": "103.187.27.149:80",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-22 14:20:15 UTC"
+      },
+      {
+        "ioc": "185.193.125.54:8080",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-22 10:05:07 UTC"
+      },
+      {
+        "ioc": "185.193.125.54:80",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-22 10:05:06 UTC"
+      },
+      {
+        "ioc": "185.193.125.54:443",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-22 10:05:06 UTC"
+      },
+      {
+        "ioc": "80.78.27.185:57842",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-22 09:46:29 UTC"
+      },
+      {
+        "ioc": "212.52.0.9:8080",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-21 23:05:07 UTC"
+      },
+      {
+        "ioc": "212.52.0.9:80",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-21 22:05:07 UTC"
+      },
+      {
+        "ioc": "212.52.0.9:443",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-21 22:05:07 UTC"
+      },
       {
         "ioc": "8.222.238.217:4321",
         "type": "ip:port",
@@ -178,66 +239,6 @@
         "type": "ip:port",
         "confidence": 50,
         "first_seen": "2026-12-21 15:15:11 UTC"
-      },
-      {
-        "ioc": "8a5264d5fa794315d5318e298e2166a5c3db1cffb3c5fab95ef8fb7df821103d",
-        "type": "sha256_hash",
-        "confidence": 80,
-        "first_seen": "2026-12-21 15:15:11 UTC"
-      },
-      {
-        "ioc": "45.86.74.149:7979",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-21 09:46:12 UTC"
-      },
-      {
-        "ioc": "103.143.230.1:8080",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-21 09:43:07 UTC"
-      },
-      {
-        "ioc": "167.172.86.112:8443",
-        "type": "ip:port",
-        "confidence": 80,
-        "first_seen": "2026-12-20 22:43:33 UTC"
-      },
-      {
-        "ioc": "50.114.114.197:8080",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-20 22:05:08 UTC"
-      },
-      {
-        "ioc": "50.114.114.197:80",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-20 22:05:07 UTC"
-      },
-      {
-        "ioc": "50.114.114.197:443",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-20 22:05:05 UTC"
-      },
-      {
-        "ioc": "84.13.145.145:8080",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-20 21:05:08 UTC"
-      },
-      {
-        "ioc": "84.13.145.145:80",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-20 21:05:06 UTC"
-      },
-      {
-        "ioc": "23.248.230.195:4321",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-20 19:45:31 UTC"
       }
     ]
   }

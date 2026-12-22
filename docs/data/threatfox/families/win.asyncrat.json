@@ -1,8 +1,8 @@
 {
   "malware_id": "win.asyncrat",
   "family": "AsyncRAT",
-  "generated": "2026-12-21T21:47:42.038130+00:00",
-  "recent_window_ioc_count": 109,
+  "generated": "2026-12-22T19:59:40.943608+00:00",
+  "recent_window_ioc_count": 84,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.asyncrat",
   "description": "AsyncRAT is a Remote Access Tool (RAT) designed to remotely monitor and control other computers through a secure encrypted connection. It is an open source remote administration tool, however, it could also be used maliciously because it provides functionality such as keylogger, remote desktop control, and many other functions that may cause harm to the victim\u2019s computer. In addition, AsyncRAT can be delivered via various methods such as spear-phishing, malvertising, exploit kit and other techniques.",
   "alt_names": [],
@@ -10,13 +10,13 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-11-15",
-      "latest": "2026-12-21"
+      "earliest": "2026-11-16",
+      "latest": "2026-12-22"
     },
     "ioc_type_breakdown": {
-      "ip:port": 312,
-      "sha256_hash": 65,
-      "md5_hash": 46,
+      "ip:port": 309,
+      "sha256_hash": 67,
+      "md5_hash": 47,
       "sha1_hash": 45,
       "domain": 21,
       "url": 11
@@ -27,8 +27,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-11-15": 3,
-      "2026-11-16": 9,
+      "2026-11-16": 4,
       "2026-11-17": 17,
       "2026-11-18": 42,
       "2026-11-19": 19,
@@ -62,12 +61,13 @@
       "2026-12-17": 40,
       "2026-12-18": 8,
       "2026-12-20": 11,
-      "2026-12-21": 2
+      "2026-12-21": 2,
+      "2026-12-22": 8
     },
     "top_ports": [
       {
         "port": "6606",
-        "count": 29
+        "count": 26
       },
       {
         "port": "8808",
@@ -90,11 +90,11 @@
         "count": 7
       },
       {
-        "port": "9999",
-        "count": 6
+        "port": "7070",
+        "count": 7
       },
       {
-        "port": "7070",
+        "port": "9999",
         "count": 6
       },
       {
@@ -107,6 +107,54 @@
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "128.90.171.132:7777",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-22 19:43:30 UTC"
+      },
+      {
+        "ioc": "104.250.172.137:7070",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-22 19:43:14 UTC"
+      },
+      {
+        "ioc": "e6ebbcbcc4164096310796fe124c6735",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-22 19:30:18 UTC"
+      },
+      {
+        "ioc": "761767783bb28be78aeae927b0f63ef572691feb",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-22 19:30:18 UTC"
+      },
+      {
+        "ioc": "b5b83402e2c57c9374ff16857999df428c0b86d1e126010c5197c7141c32102f",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-22 19:30:18 UTC"
+      },
+      {
+        "ioc": "180.93.109.34:5555",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-22 09:44:31 UTC"
+      },
+      {
+        "ioc": "047789a2bfe09197bc3b8023d0ac23f932fe20d7d4db49cfd3f39a96988348ac",
+        "type": "sha256_hash",
+        "confidence": 50,
+        "first_seen": "2026-12-22 05:03:51 UTC"
+      },
+      {
+        "ioc": "c48104caf420b760048570b9d525b5ab2fb07c00c7c7bd83c6fca527004f94af",
+        "type": "sha256_hash",
+        "confidence": 50,
+        "first_seen": "2026-12-22 05:03:50 UTC"
+      },
       {
         "ioc": "74.208.203.141:52202",
         "type": "ip:port",
@@ -148,54 +196,6 @@
         "type": "ip:port",
         "confidence": 100,
         "first_seen": "2026-12-20 16:22:36 UTC"
-      },
-      {
-        "ioc": "dynamic.serveftp.net",
-        "type": "domain",
-        "confidence": 75,
-        "first_seen": "2026-12-20 16:22:35 UTC"
-      },
-      {
-        "ioc": "185.81.157.19:3326",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-20 16:22:35 UTC"
-      },
-      {
-        "ioc": "ns2.usaupload.co",
-        "type": "domain",
-        "confidence": 75,
-        "first_seen": "2026-12-20 16:22:34 UTC"
-      },
-      {
-        "ioc": "ns1.usaupload.co",
-        "type": "domain",
-        "confidence": 75,
-        "first_seen": "2026-12-20 16:22:34 UTC"
-      },
-      {
-        "ioc": "dynamic236922.serveftp.net",
-        "type": "domain",
-        "confidence": 75,
-        "first_seen": "2026-12-20 16:22:34 UTC"
-      },
-      {
-        "ioc": "23.27.49.122:5228",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-20 09:45:30 UTC"
-      },
-      {
-        "ioc": "3.142.138.81:3303",
-        "type": "ip:port",
-        "confidence": 75,
-        "first_seen": "2026-12-18 19:45:28 UTC"
-      },
-      {
-        "ioc": "C42007DC13A2184CFC281A62CF228767",
-        "type": "md5_hash",
-        "confidence": 75,
-        "first_seen": "2026-12-18 17:17:43 UTC"
       }
     ]
   }
