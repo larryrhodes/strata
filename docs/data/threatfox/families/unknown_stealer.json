@@ -1,8 +1,8 @@
 {
   "malware_id": "unknown_stealer",
   "family": "Unknown Stealer",
-  "generated": "2026-12-22T19:59:17.348837+00:00",
-  "recent_window_ioc_count": 398,
+  "generated": "2026-12-23T19:40:34.694291+00:00",
+  "recent_window_ioc_count": 393,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer",
   "description": null,
   "alt_names": [],
@@ -11,13 +11,13 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-12-07",
-      "latest": "2026-12-22"
+      "latest": "2026-12-23"
     },
     "ioc_type_breakdown": {
-      "sha256_hash": 284,
-      "url": 109,
-      "domain": 94,
-      "ip:port": 13
+      "sha256_hash": 285,
+      "url": 100,
+      "domain": 100,
+      "ip:port": 15
     },
     "confidence_distribution": {
       "high": 489,
@@ -25,7 +25,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-12-07": 58,
+      "2026-12-07": 28,
       "2026-12-08": 9,
       "2026-12-09": 8,
       "2026-12-10": 2,
@@ -39,16 +39,25 @@
       "2026-12-19": 72,
       "2026-12-20": 122,
       "2026-12-21": 78,
-      "2026-12-22": 34
+      "2026-12-22": 34,
+      "2026-12-23": 30
     },
     "top_ports": [
       {
         "port": "443",
-        "count": 5
+        "count": 6
       },
       {
         "port": "80",
         "count": 4
+      },
+      {
+        "port": "4444",
+        "count": 1
+      },
+      {
+        "port": "7943",
+        "count": 1
       },
       {
         "port": "8899",
@@ -61,102 +70,98 @@
       {
         "port": "8080",
         "count": 1
-      },
-      {
-        "port": "9000",
-        "count": 1
       }
     ],
     "sample_iocs": [
       {
-        "ioc": "https://panelfurshe.furshe.cloud/",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-22 18:36:59 UTC"
+        "ioc": "199.91.220.213:4444",
+        "type": "ip:port",
+        "confidence": 95,
+        "first_seen": "2026-12-23 19:21:21 UTC"
       },
       {
-        "ioc": "https://panelfurshe.furshe.cloud/api/downloads/host-js/exe",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-22 18:36:58 UTC"
+        "ioc": "84ee13ba870e2d0f13176cd52b74441f7ddace73c2a04ac334c2dce30e6fdace",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-23 19:21:20 UTC"
       },
       {
-        "ioc": "https://panelfurshe.furshe.cloud/ws/host",
-        "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-22 18:36:58 UTC"
+        "ioc": "41648c1d05fdc814c17fd73cb01ec8a996a7d7d40e5cc39d383bd3665e34b5f5",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-23 19:21:20 UTC"
       },
       {
-        "ioc": "https://panelfurshe.furshe.cloud/api/host/auth",
+        "ioc": "http://199.91.220.213:8090/sv.exe",
         "type": "url",
-        "confidence": 100,
-        "first_seen": "2026-12-22 18:36:57 UTC"
+        "confidence": 95,
+        "first_seen": "2026-12-23 19:21:20 UTC"
       },
       {
-        "ioc": "https://panelfurshe.furshe.cloud/api/downloads/host-js",
+        "ioc": "https://dokumenten-zustellung.com/r.ps1?c=d",
         "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-22 18:36:57 UTC"
+        "first_seen": "2026-12-23 09:05:35 UTC"
       },
       {
-        "ioc": "https://panelfurshe.furshe.cloud/api/host/challenge",
+        "ioc": "https://dokumenten-zustellung.com/m.sh",
         "type": "url",
         "confidence": 100,
-        "first_seen": "2026-12-22 18:36:56 UTC"
+        "first_seen": "2026-12-23 09:05:34 UTC"
       },
       {
-        "ioc": "avolize-sypengenering.mom",
+        "ioc": "https://dokumenten-zustellung.com/dl.php?f=win",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-12-23 09:05:34 UTC"
+      },
+      {
+        "ioc": "https://cs2-gift.com/dl.php?f=win&c=skins&name=CS2FreeSkins_Setup.exe",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-12-23 09:05:33 UTC"
+      },
+      {
+        "ioc": "https://dokumenten-zustellung.com/dl.php?f=mac",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-12-23 09:05:33 UTC"
+      },
+      {
+        "ioc": "cs2-gift.com",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-12-22 18:07:28 UTC"
+        "first_seen": "2026-12-23 09:05:32 UTC"
       },
       {
-        "ioc": "fckpolice-underground.mom",
+        "ioc": "https://gutschein-heute.com/dl.php?f=win&c=gutschein&name=Gutschein20_Setup.exe",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-12-23 09:05:32 UTC"
+      },
+      {
+        "ioc": "https://cs2-gift.com/dl.php?f=apk&c=skins&name=CS2FreeSkins.apk",
+        "type": "url",
+        "confidence": 100,
+        "first_seen": "2026-12-23 09:05:32 UTC"
+      },
+      {
+        "ioc": "gutschein-heute.com",
         "type": "domain",
         "confidence": 100,
-        "first_seen": "2026-12-22 18:07:27 UTC"
+        "first_seen": "2026-12-23 09:05:31 UTC"
       },
       {
-        "ioc": "38.76.144.1:80",
+        "ioc": "dokumenten-zustellung.com",
+        "type": "domain",
+        "confidence": 100,
+        "first_seen": "2026-12-23 09:05:31 UTC"
+      },
+      {
+        "ioc": "2.26.197.33:7943",
         "type": "ip:port",
         "confidence": 100,
-        "first_seen": "2026-12-22 10:34:45 UTC"
-      },
-      {
-        "ioc": "cbbc8001d4d2374e4b15054f9f2f398238482cc6b5f2dff6a458229a3b0a8e23",
-        "type": "sha256_hash",
-        "confidence": 100,
-        "first_seen": "2026-12-22 05:03:29 UTC"
-      },
-      {
-        "ioc": "92fba20fa672b02a1597648aae283ea336e93cbe34dc4ce819aab1cdd33dc79c",
-        "type": "sha256_hash",
-        "confidence": 100,
-        "first_seen": "2026-12-22 05:03:28 UTC"
-      },
-      {
-        "ioc": "cbcb7eaba2ca205affc8ae3950894548c38c295cfd5e3098d2fcddbf1f2b8a9a",
-        "type": "sha256_hash",
-        "confidence": 100,
-        "first_seen": "2026-12-22 05:03:28 UTC"
-      },
-      {
-        "ioc": "3a00d73ec5be73acec021fe7fa166d57cb0343aac7ca2f1dadff75e2556788b7",
-        "type": "sha256_hash",
-        "confidence": 100,
-        "first_seen": "2026-12-22 05:03:28 UTC"
-      },
-      {
-        "ioc": "d347a145bf353ea232534bbdfb939aa2ce7e5d9d150027e11dbcbbd38bbe4b3c",
-        "type": "sha256_hash",
-        "confidence": 100,
-        "first_seen": "2026-12-22 05:03:27 UTC"
-      },
-      {
-        "ioc": "bf5a87cda27d138c68f3ff5255161b356ac89ae98b0945bc92b472c637bdb26f",
-        "type": "sha256_hash",
-        "confidence": 100,
-        "first_seen": "2026-12-22 05:03:27 UTC"
+        "first_seen": "2026-12-23 09:05:30 UTC"
       }
     ]
   }

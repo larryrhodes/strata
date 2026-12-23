@@ -1,8 +1,8 @@
 {
   "malware_id": "win.quasar_rat",
   "family": "Quasar RAT",
-  "generated": "2026-12-16T06:45:02.361196+00:00",
-  "recent_window_ioc_count": 43,
+  "generated": "2026-12-23T19:40:59.147489+00:00",
+  "recent_window_ioc_count": 64,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.quasar_rat",
   "description": "Quasar RAT is a malware family written in .NET which is used by a variety of attackers. The malware is fully functional and open source, and is often packed to make analysis of the source more difficult.",
   "alt_names": [
@@ -19,40 +19,24 @@
   "stats": {
     "total_iocs": 500,
     "date_range": {
-      "earliest": "2026-07-04",
-      "latest": "2026-12-15"
+      "earliest": "2026-08-19",
+      "latest": "2026-12-23"
     },
     "ioc_type_breakdown": {
-      "ip:port": 245,
-      "sha256_hash": 90,
-      "md5_hash": 61,
-      "sha1_hash": 60,
-      "domain": 39,
+      "ip:port": 258,
+      "sha256_hash": 86,
+      "md5_hash": 58,
+      "sha1_hash": 58,
+      "domain": 35,
       "url": 5
     },
     "confidence_distribution": {
-      "high": 461,
-      "medium": 39,
+      "high": 433,
+      "medium": 67,
       "low": 0
     },
     "activity_timeline": {
-      "2026-07-04": 1,
-      "2026-07-06": 1,
-      "2026-07-07": 1,
-      "2026-07-09": 1,
-      "2026-07-12": 1,
-      "2026-07-16": 1,
-      "2026-07-18": 1,
-      "2026-07-22": 1,
-      "2026-07-24": 3,
-      "2026-07-25": 6,
-      "2026-07-28": 4,
-      "2026-08-09": 1,
-      "2026-08-13": 7,
-      "2026-08-15": 4,
-      "2026-08-16": 9,
-      "2026-08-18": 1,
-      "2026-08-19": 71,
+      "2026-08-19": 53,
       "2026-08-20": 22,
       "2026-08-21": 13,
       "2026-08-22": 1,
@@ -113,10 +97,9 @@
       "2026-11-19": 2,
       "2026-11-20": 6,
       "2026-11-23": 1,
-      "2026-11-25": 1,
       "2026-11-26": 7,
       "2026-11-27": 1,
-      "2026-11-28": 11,
+      "2026-11-28": 10,
       "2026-11-29": 30,
       "2026-11-30": 3,
       "2026-12-01": 1,
@@ -129,10 +112,16 @@
       "2026-12-08": 2,
       "2026-12-09": 4,
       "2026-12-10": 14,
-      "2026-12-11": 11,
+      "2026-12-11": 10,
       "2026-12-13": 4,
       "2026-12-14": 2,
-      "2026-12-15": 8
+      "2026-12-15": 8,
+      "2026-12-17": 2,
+      "2026-12-18": 41,
+      "2026-12-19": 2,
+      "2026-12-21": 1,
+      "2026-12-22": 3,
+      "2026-12-23": 15
     },
     "top_ports": [
       {
@@ -140,132 +129,132 @@
         "count": 93
       },
       {
-        "port": "8080",
-        "count": 8
+        "port": "8084",
+        "count": 25
       },
       {
-        "port": "1604",
-        "count": 8
+        "port": "8080",
+        "count": 6
+      },
+      {
+        "port": "14782",
+        "count": 5
+      },
+      {
+        "port": "443",
+        "count": 5
       },
       {
         "port": "4783",
         "count": 5
       },
       {
-        "port": "61543",
-        "count": 4
+        "port": "1604",
+        "count": 5
       },
       {
         "port": "4444",
         "count": 4
       },
       {
-        "port": "443",
+        "port": "80",
         "count": 4
       },
       {
-        "port": "1339",
-        "count": 3
-      },
-      {
-        "port": "80",
-        "count": 3
-      },
-      {
-        "port": "33223",
-        "count": 3
+        "port": "61543",
+        "count": 4
       }
     ],
     "sample_iocs": [
       {
-        "ioc": "fbb44da2d0860af30fc45116529832df",
+        "ioc": "68.183.65.150:4782",
+        "type": "ip:port",
+        "confidence": 95,
+        "first_seen": "2026-12-23 19:21:21 UTC"
+      },
+      {
+        "ioc": "1ebfce3da4920778628fdf5b467bcd19",
         "type": "md5_hash",
         "confidence": 95,
-        "first_seen": "2026-12-15 15:34:37 UTC"
+        "first_seen": "2026-12-23 17:33:23 UTC"
       },
       {
-        "ioc": "44377732b9959172cdb261d366069801adafd52a",
+        "ioc": "522bdb4a4586b686aa3ee9c20d0782f83a9eed92",
         "type": "sha1_hash",
         "confidence": 95,
-        "first_seen": "2026-12-15 15:34:37 UTC"
+        "first_seen": "2026-12-23 17:33:23 UTC"
       },
       {
-        "ioc": "3dc3c88ce100a2f6d16e8c0fbd096b622810bb62dd6dcf5719c657254129ec31",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-15 15:34:37 UTC"
-      },
-      {
-        "ioc": "8b2e0fa65ef1b87ffcc3ca43ddab5eb8",
+        "ioc": "5bd8d6aee46e5f5c5a8b20f52893e73b",
         "type": "md5_hash",
         "confidence": 95,
-        "first_seen": "2026-12-15 15:34:34 UTC"
+        "first_seen": "2026-12-23 17:33:22 UTC"
       },
       {
-        "ioc": "89c584fa347a1e9b9caa3205f37b67d4bdf47fcc",
+        "ioc": "e539cf264e539b85ec1a390b302b0792dceb7ca8",
         "type": "sha1_hash",
         "confidence": 95,
-        "first_seen": "2026-12-15 15:34:33 UTC"
+        "first_seen": "2026-12-23 17:33:22 UTC"
       },
       {
-        "ioc": "098f75d091ae6473dce8b06216ab154737468869375e35e5949e39904dbe71e6",
+        "ioc": "4c1fd22003d99f1c6daa9ae3cdb32a5b0a2a8251f2ab962627c64d21156f5fd8",
         "type": "sha256_hash",
         "confidence": 95,
-        "first_seen": "2026-12-15 15:34:33 UTC"
+        "first_seen": "2026-12-23 17:33:21 UTC"
       },
       {
-        "ioc": "iyldj.com",
-        "type": "domain",
-        "confidence": 80,
-        "first_seen": "2026-12-15 12:16:38 UTC"
+        "ioc": "2d74191626f4b49bb99abc5a6825e9e7",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-23 17:33:21 UTC"
       },
       {
-        "ioc": "185.234.72.13:8080",
+        "ioc": "124eec12adfa5a43e63e5586e17c8a094588a1ea",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-23 17:33:20 UTC"
+      },
+      {
+        "ioc": "69868a3cdcd0f602767342252347f54ff9372bba9a67e4b01d09be785d5048dc",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-23 17:33:20 UTC"
+      },
+      {
+        "ioc": "a78f7b7d72c2d19e90af9c398ab8ff41",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-23 17:33:12 UTC"
+      },
+      {
+        "ioc": "eb793ea8496a15a63aca08579beaced46a2879d1",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-23 17:33:12 UTC"
+      },
+      {
+        "ioc": "ba1d7abac0d46138528bd324a566e1ba",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-23 17:33:11 UTC"
+      },
+      {
+        "ioc": "45441bbae3ced9619d81415768809ae9eef62ce8",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-23 17:33:11 UTC"
+      },
+      {
+        "ioc": "3711b5a7aa15b4f0a1f7f8d919905384b77ced9112a548fffdae6c5a6222f6b9",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-23 17:33:11 UTC"
+      },
+      {
+        "ioc": "177.3.32.124:14782",
         "type": "ip:port",
         "confidence": 75,
-        "first_seen": "2026-12-15 02:01:02 UTC"
-      },
-      {
-        "ioc": "81.17.193.65:4782",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-14 19:35:02 UTC"
-      },
-      {
-        "ioc": "159.26.100.229:4782",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-14 05:27:19 UTC"
-      },
-      {
-        "ioc": "41.232.129.223:1339",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-13 14:05:07 UTC"
-      },
-      {
-        "ioc": "78.128.113.98:5751",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-13 08:05:07 UTC"
-      },
-      {
-        "ioc": "119.29.90.85:4782",
-        "type": "ip:port",
-        "confidence": 80,
-        "first_seen": "2026-12-13 07:16:33 UTC"
-      },
-      {
-        "ioc": "153.34.4.46:4782",
-        "type": "ip:port",
-        "confidence": 50,
-        "first_seen": "2026-12-13 07:11:32 UTC"
-      },
-      {
-        "ioc": "196.251.102.216:19132",
-        "type": "ip:port",
-        "confidence": 100,
-        "first_seen": "2026-12-11 20:05:08 UTC"
+        "first_seen": "2026-12-23 02:30:21 UTC"
       }
     ]
   }
