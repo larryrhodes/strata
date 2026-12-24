@@ -1,8 +1,8 @@
 {
   "malware_id": "win.ghost_rat",
   "family": "Ghost RAT",
-  "generated": "2026-12-21T21:47:50.493749+00:00",
-  "recent_window_ioc_count": 60,
+  "generated": "2026-12-24T19:38:32.517094+00:00",
+  "recent_window_ioc_count": 62,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.ghost_rat",
   "description": "According to Security Ninja, Gh0st RAT (Remote Access Terminal) is a trojan \u201cRemote Access Tool\u201d used on Windows platforms, and has been used to hack into some of the most sensitive computer networks on Earth.\r\n\r\nBelow is a list of Gh0st RAT capabilities.\r\nTake full control of the remote screen on the infected bot.\r\nProvide real time as well as offline keystroke logging.\r\nProvide live feed of webcam, microphone of infected host.\r\nDownload remote binaries on the infected remote host.\r\nTake control of remote shutdown and reboot of host.\r\nDisable infected computer remote pointer and keyboard input.\r\nEnter into shell of remote infected host with full control.\r\nProvide a list of all the active processes.\r\nClear all existing SSDT of all existing hooks.",
   "alt_names": [
@@ -22,7 +22,7 @@
     "total_iocs": 241,
     "date_range": {
       "earliest": "2025-01-05",
-      "latest": "2026-12-21"
+      "latest": "2026-12-24"
     },
     "ioc_type_breakdown": {
       "sha256_hash": 67,
@@ -47,7 +47,6 @@
       "2025-12-30": 1,
       "2026-02-10": 1,
       "2026-03-12": 1,
-      "2026-06-22": 3,
       "2026-06-24": 3,
       "2026-06-29": 6,
       "2026-07-04": 6,
@@ -102,7 +101,8 @@
       "2026-12-18": 51,
       "2026-12-19": 4,
       "2026-12-20": 3,
-      "2026-12-21": 1
+      "2026-12-21": 1,
+      "2026-12-24": 3
     },
     "top_ports": [
       {
@@ -147,6 +147,24 @@
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "92f3017795a99f3bba3e77d01b9b2fd8",
+        "type": "md5_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-24 16:34:23 UTC"
+      },
+      {
+        "ioc": "541090c23833d3444fa44b3e159e2ed807d96b2c",
+        "type": "sha1_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-24 16:34:22 UTC"
+      },
+      {
+        "ioc": "ff17b4a255cf8c648942f7b5f426e691d72d04aadf1dd51fda2b2745c48628c5",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-24 16:34:22 UTC"
+      },
       {
         "ioc": "server.vietnam852.com",
         "type": "domain",
@@ -218,24 +236,6 @@
         "type": "url",
         "confidence": 75,
         "first_seen": "2026-12-18 13:26:58 UTC"
-      },
-      {
-        "ioc": "https://wandaol.hkg.bcebos.com/maofha.eu.cc.bin",
-        "type": "url",
-        "confidence": 75,
-        "first_seen": "2026-12-18 13:26:58 UTC"
-      },
-      {
-        "ioc": "https://wandaol.hkg.bcebos.com/yqoweu.eu.cc.bin",
-        "type": "url",
-        "confidence": 75,
-        "first_seen": "2026-12-18 13:26:57 UTC"
-      },
-      {
-        "ioc": "https://daola.hkg.bcebos.com/poasud.eu.cc.bin",
-        "type": "url",
-        "confidence": 75,
-        "first_seen": "2026-12-18 13:26:56 UTC"
       }
     ]
   }

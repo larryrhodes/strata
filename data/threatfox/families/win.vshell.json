@@ -1,8 +1,8 @@
 {
   "malware_id": "win.vshell",
   "family": "VShell",
-  "generated": "2026-12-23T19:40:47.327716+00:00",
-  "recent_window_ioc_count": 134,
+  "generated": "2026-12-24T19:38:20.054739+00:00",
+  "recent_window_ioc_count": 131,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell",
   "description": "VShell is an OST framework written in Go, enabling availability of implants for multiple platforms (Windows, Linux, macOS).",
   "alt_names": [],
@@ -11,14 +11,14 @@
     "total_iocs": 500,
     "date_range": {
       "earliest": "2026-12-06",
-      "latest": "2026-12-23"
+      "latest": "2026-12-24"
     },
     "ioc_type_breakdown": {
-      "ip:port": 333,
+      "ip:port": 344,
       "url": 60,
-      "sha256_hash": 59,
-      "md5_hash": 24,
-      "sha1_hash": 24
+      "sha256_hash": 55,
+      "md5_hash": 21,
+      "sha1_hash": 20
     },
     "confidence_distribution": {
       "high": 500,
@@ -26,7 +26,7 @@
       "low": 0
     },
     "activity_timeline": {
-      "2026-12-06": 48,
+      "2026-12-06": 37,
       "2026-12-07": 91,
       "2026-12-08": 10,
       "2026-12-09": 10,
@@ -43,7 +43,8 @@
       "2026-12-20": 16,
       "2026-12-21": 16,
       "2026-12-22": 9,
-      "2026-12-23": 27
+      "2026-12-23": 28,
+      "2026-12-24": 10
     },
     "top_ports": [
       {
@@ -52,7 +53,7 @@
       },
       {
         "port": "443",
-        "count": 52
+        "count": 55
       },
       {
         "port": "80",
@@ -60,15 +61,15 @@
       },
       {
         "port": "8443",
+        "count": 17
+      },
+      {
+        "port": "8082",
         "count": 16
       },
       {
         "port": "8085",
         "count": 16
-      },
-      {
-        "port": "8082",
-        "count": 13
       },
       {
         "port": "8080",
@@ -83,11 +84,77 @@
         "count": 5
       },
       {
-        "port": "2086",
-        "count": 3
+        "port": "8848",
+        "count": 4
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "124.222.185.172:8900",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-24 19:05:07 UTC"
+      },
+      {
+        "ioc": "111.229.205.196:8099",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-24 19:05:06 UTC"
+      },
+      {
+        "ioc": "47.117.114.83:443",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-24 18:46:50 UTC"
+      },
+      {
+        "ioc": "106.75.71.95:443",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-24 16:25:39 UTC"
+      },
+      {
+        "ioc": "47.84.85.84:8082",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-24 09:46:23 UTC"
+      },
+      {
+        "ioc": "156.238.225.40:8082",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-24 09:44:16 UTC"
+      },
+      {
+        "ioc": "186.241.80.20:8443",
+        "type": "ip:port",
+        "confidence": 100,
+        "first_seen": "2026-12-24 07:05:08 UTC"
+      },
+      {
+        "ioc": "111.170.33.226:8848",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-24 06:21:11 UTC"
+      },
+      {
+        "ioc": "115.190.160.184:8082",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-24 04:45:37 UTC"
+      },
+      {
+        "ioc": "39.107.118.55:8001",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-24 03:45:56 UTC"
+      },
+      {
+        "ioc": "116.62.68.243:443",
+        "type": "ip:port",
+        "confidence": 80,
+        "first_seen": "2026-12-23 21:35:00 UTC"
+      },
       {
         "ioc": "150.158.86.86:10090",
         "type": "ip:port",
@@ -111,72 +178,6 @@
         "type": "md5_hash",
         "confidence": 95,
         "first_seen": "2026-12-23 17:33:28 UTC"
-      },
-      {
-        "ioc": "dba5146a6fec9a71d0816e6015d3aede9f775d3e",
-        "type": "sha1_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-23 17:33:28 UTC"
-      },
-      {
-        "ioc": "c4c249eab530abf9b5a450ca7d81b4cec5a80ef77c81b9a862cdeccba361b0d6",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-23 17:33:27 UTC"
-      },
-      {
-        "ioc": "777aec44c52d5c2858550ab6d5463054",
-        "type": "md5_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-23 17:33:26 UTC"
-      },
-      {
-        "ioc": "3c38d8a7bef06a103ff86e1d36dd22fd88ac53fa",
-        "type": "sha1_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-23 17:33:26 UTC"
-      },
-      {
-        "ioc": "5fa2b327befd611de8da6a8e046087f0ff420ea47a85283614fa0e943d3aa662",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-23 17:33:26 UTC"
-      },
-      {
-        "ioc": "8d68b02ef323e79d662253fd733936b7",
-        "type": "md5_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-23 17:33:25 UTC"
-      },
-      {
-        "ioc": "5d2b86d4360e4512c62ca602bc0a8f0cfd7cdb22",
-        "type": "sha1_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-23 17:33:25 UTC"
-      },
-      {
-        "ioc": "e322726365070cd3015ecbd25a9b45b03860bfe308111a6b3eeb6282364d141e",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-23 17:33:25 UTC"
-      },
-      {
-        "ioc": "11a383cafe4850c63eaaefaa7e4a92c1",
-        "type": "md5_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-23 17:33:24 UTC"
-      },
-      {
-        "ioc": "34952cd8a8ddc9c19df1bcecc84c3500133d53c6",
-        "type": "sha1_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-23 17:33:24 UTC"
-      },
-      {
-        "ioc": "937b8da87c3e6176c945e0e3033f61bee597cb59f2b780afab09c388e9d95226",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-23 17:33:23 UTC"
       }
     ]
   }

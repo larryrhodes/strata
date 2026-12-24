@@ -1,26 +1,26 @@
 {
   "malware_id": "elf.xmrig",
   "family": "XMRIG",
-  "generated": "2026-12-23T19:40:44.421156+00:00",
-  "recent_window_ioc_count": 147,
+  "generated": "2026-12-24T19:38:17.509705+00:00",
+  "recent_window_ioc_count": 150,
   "malpedia_url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.xmrig",
   "description": null,
   "alt_names": [],
   "associated_groups": [],
   "stats": {
-    "total_iocs": 418,
+    "total_iocs": 423,
     "date_range": {
       "earliest": "2026-02-06",
-      "latest": "2026-12-23"
+      "latest": "2026-12-24"
     },
     "ioc_type_breakdown": {
-      "ip:port": 169,
+      "ip:port": 171,
       "domain": 104,
-      "sha256_hash": 73,
-      "url": 72
+      "sha256_hash": 74,
+      "url": 74
     },
     "confidence_distribution": {
-      "high": 399,
+      "high": 404,
       "medium": 19,
       "low": 0
     },
@@ -87,7 +87,8 @@
       "2026-12-20": 26,
       "2026-12-21": 24,
       "2026-12-22": 5,
-      "2026-12-23": 4
+      "2026-12-23": 4,
+      "2026-12-24": 5
     },
     "top_ports": [
       {
@@ -96,7 +97,7 @@
       },
       {
         "port": "80",
-        "count": 25
+        "count": 26
       },
       {
         "port": "443",
@@ -123,15 +124,45 @@
         "count": 6
       },
       {
-        "port": "3129",
+        "port": "8080",
         "count": 5
       },
       {
-        "port": "8080",
-        "count": 4
+        "port": "3129",
+        "count": 5
       }
     ],
     "sample_iocs": [
+      {
+        "ioc": "10505754ef7318edc785b9cd66471cb1a4a422c3978184102350730df0f3d5fa",
+        "type": "sha256_hash",
+        "confidence": 95,
+        "first_seen": "2026-12-24 09:32:34 UTC"
+      },
+      {
+        "ioc": "http://67.209.187.103:8090/xmrig.exe",
+        "type": "url",
+        "confidence": 95,
+        "first_seen": "2026-12-24 09:32:34 UTC"
+      },
+      {
+        "ioc": "http://130.94.16.173/look/jvcfg_domain.json",
+        "type": "url",
+        "confidence": 96,
+        "first_seen": "2026-12-24 07:22:35 UTC"
+      },
+      {
+        "ioc": "169.58.201.145:8080",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-24 07:21:31 UTC"
+      },
+      {
+        "ioc": "196.251.102.210:80",
+        "type": "ip:port",
+        "confidence": 75,
+        "first_seen": "2026-12-24 07:21:30 UTC"
+      },
       {
         "ioc": "http://23.184.48.236:8080/c2.sh",
         "type": "url",
@@ -191,36 +222,6 @@
         "type": "url",
         "confidence": 98,
         "first_seen": "2026-12-21 19:11:26 UTC"
-      },
-      {
-        "ioc": "e86e78f63d013a521dfa71b51a1f677df9d94a2846c2c72a916f5180e2c6d2c3",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-21 19:10:51 UTC"
-      },
-      {
-        "ioc": "d1b6c040721b0818a295d3857294b24693bacdcaaea4bdbf95dd7a4d88f34a46",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-21 19:10:50 UTC"
-      },
-      {
-        "ioc": "b23de3290b31f6dce1196a7d1224b430f4da2d5124e965b80a8dbc1202dc685d",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-21 19:10:49 UTC"
-      },
-      {
-        "ioc": "726d72543203b8a3a83826099b28b426b6be636ab5f6cb43225d77c2d1692712",
-        "type": "sha256_hash",
-        "confidence": 95,
-        "first_seen": "2026-12-21 19:10:49 UTC"
-      },
-      {
-        "ioc": "http://23.184.48.236:8080/z.sh",
-        "type": "url",
-        "confidence": 95,
-        "first_seen": "2026-12-21 15:14:57 UTC"
       }
     ]
   }

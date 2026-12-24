@@ -722,7 +722,7 @@
     "associated_groups": [],
     "common_name": "Drifter",
     "description": "DDoS bot for Android TV boxes, delivered over exposed ADB as an APK that runs a native ARM ELF. Its C2 domains imitate IP-camera brands (hikvision-cctv[.]su, nvms9000[.]su), and its config table is encrypted with a custom RC4-derived cipher with AES MixColumns diffusion. It follows Mirai's design without Mirai code.",
-    "enriched_at": "2026-09-25T18:02:00.602729+00:00",
+    "enriched_at": "2026-12-24T19:38:03.647429+00:00",
     "source": "malpedia",
     "status": "ok"
   },
@@ -1018,7 +1018,7 @@
     "associated_groups": [],
     "common_name": "Potassium",
     "description": "Mirai-derived DDoS bot for Android and Linux IoT devices, spread through exposed ADB, telnet, and command injection in router and DVR web interfaces. It stands apart from other Mirai forks through a ChaCha20-encrypted config table whose static key and nonce are shared by every build, and a reverse shell (SHELL/SHOUT) carried over the C2 connection.",
-    "enriched_at": "2026-09-25T18:01:59.151030+00:00",
+    "enriched_at": "2026-12-24T19:37:54.698509+00:00",
     "source": "malpedia",
     "status": "ok"
   },
@@ -1028,6 +1028,18 @@
     "common_name": "Prometei",
     "description": null,
     "enriched_at": "2026-10-03T17:31:30.789623+00:00",
+    "source": "malpedia",
+    "status": "ok"
+  },
+  "elf.pumakit": {
+    "alt_names": [
+      "PUMA",
+      "Kitsune"
+    ],
+    "associated_groups": [],
+    "common_name": "PUMAKIT",
+    "description": "According to Elastic, PUMAKIT is a sophisticated loadable kernel module (LKM) rootkit that employs advanced stealth mechanisms to hide its presence and maintain communication with command-and-control servers. \r\n\r\nThe rootkit component, referenced by the malware authors as \u201cPUMA\", employs an internal Linux function tracer (ftrace) to hook 18 different syscalls and several kernel functions, enabling it to manipulate core system behaviors. Unique methods are used to interact with PUMA, including using the rmdir() syscall for privilege escalation and specialized commands for extracting configuration and runtime information. \r\n\r\nKey functionalities of the kernel module include privilege escalation, hiding files and directories, concealing itself from system tools, anti-debugging measures, and establishing communication with command-and-control (C2) servers.\r\n\r\nThere is also an accompanying userland SO rootkit internally referred to as Kitsune.",
+    "enriched_at": "2026-12-24T19:38:02.624759+00:00",
     "source": "malpedia",
     "status": "ok"
   },
@@ -1868,6 +1880,17 @@
     "source": "malpedia",
     "status": "ok"
   },
+  "py.anubisbackdoor": {
+    "alt_names": [],
+    "associated_groups": [
+      "FIN7"
+    ],
+    "common_name": "Anubis Backdoor",
+    "description": "According to Prodaft, this is a Python-based backdoor used by the Savage Ladybug (FIN7) group is developed to provide remote access, execute commands, and steal data. It is obfuscated to avoid detection.",
+    "enriched_at": "2026-12-24T19:37:57.115077+00:00",
+    "source": "malpedia",
+    "status": "ok"
+  },
   "py.ares": {
     "alt_names": [],
     "associated_groups": [],
@@ -2438,6 +2461,15 @@
     "common_name": "Beavertail",
     "description": null,
     "enriched_at": "2026-09-13T17:01:31.969954+00:00",
+    "source": "malpedia",
+    "status": "ok"
+  },
+  "win.bestkorea": {
+    "alt_names": [],
+    "associated_groups": [],
+    "common_name": "BestKorea",
+    "description": null,
+    "enriched_at": "2026-12-24T19:37:58.771506+00:00",
     "source": "malpedia",
     "status": "ok"
   },
@@ -3447,7 +3479,7 @@
     "associated_groups": [],
     "common_name": "Golroted",
     "description": null,
-    "enriched_at": "2026-09-01T17:23:16.941469+00:00",
+    "enriched_at": "2026-12-24T19:37:55.975318+00:00",
     "source": "malpedia",
     "status": "ok"
   },
@@ -4232,7 +4264,7 @@
     "associated_groups": [],
     "common_name": "MoonPeak",
     "description": "According to Cisco Talos, this RAT is derived from the open source XenoRAT.",
-    "enriched_at": "2026-08-14T14:31:16.771514+00:00",
+    "enriched_at": "2026-12-24T19:37:59.890691+00:00",
     "source": "malpedia",
     "status": "ok"
   },
@@ -4636,6 +4668,17 @@
     "common_name": "PoshC2",
     "description": "PoshC2 is a proxy aware C2 framework used to aid penetration testers with red teaming, post-exploitation and lateral movement.\r\n\r\nPoshC2 is primarily written in Python3 and follows a modular format to enable users to add their own modules and tools, allowing an extendible and flexible C2 framework. Out-of-the-box PoshC2 comes PowerShell/C# and Python3 implants with payloads written in PowerShell v2 and v4, C++ and C# source code, a variety of executables, DLLs and raw shellcode in addition to a Python3 payload. These enable C2 functionality on a wide range of devices and operating systems, including Windows, *nix and OSX.",
     "enriched_at": "2026-10-07T19:27:58.415023+00:00",
+    "source": "malpedia",
+    "status": "ok"
+  },
+  "win.powershellrunner": {
+    "alt_names": [],
+    "associated_groups": [
+      "Turla"
+    ],
+    "common_name": "PowerShellRunner",
+    "description": null,
+    "enriched_at": "2026-12-24T19:38:00.891026+00:00",
     "source": "malpedia",
     "status": "ok"
   },
